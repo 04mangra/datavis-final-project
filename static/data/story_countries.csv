@@ -1,0 +1,94 @@
+country_name,country_iso2,iso_numeric,region,top_film,top_weeks,top_reach,top_views,top_is_local,local_film,local_weeks,local_views,local_share,median_views,col,row
+Argentina,AR,032,Americas,Leave the World Behind,4,93,16774245,false,Mamá se fue de viaje,3,,0.040,3446068,5,11
+Australia,AU,036,Oceania,Paw Patrol: The Movie,21,77,28876935,false,Leo,4,15652793,0.047,7935819,18,10
+Austria,AT,040,Europe,Extraction 2,6,93,15703838,false,Austria 2 Australia,1,,0.002,5390864,11,2
+Bahamas,BS,044,Americas,The Mother,6,93,12816479,false,,,,0.000,3446068,4,4
+Bahrain,BH,048,Asia,F9: The Fast Saga,11,78,55911134,false,,,,0.000,7737452,12,6
+Bangladesh,BD,050,Asia,Jawan: Extended Cut,9,21,78706493,false,,,,0.000,17175824,15,4
+Belgium,BE,056,Europe,The Super Mario Bros. Movie,9,4,36605642,false,Smurfs: The Lost Village,4,6094068,0.026,7341220,9,2
+Bolivia,BO,068,Americas,Sing,27,40,35384146,false,,,,0.000,4333434,5,9
+Brazil,BR,076,Americas,Woody Woodpecker,6,4,1064612,false,Burning Betrayal,4,,0.047,3476498,6,8
+Bulgaria,BG,100,Europe,F9: The Fast Saga,16,78,55911134,false,The Hitman's Wife's Bodyguard,2,21720811,0.004,5512558,12,4
+Canada,CA,124,Americas,Reptile,5,92,5392453,false,Dungeons & Dragons: Honor Among Thieves,4,25923037,0.072,5462992,2,1
+Chile,CL,152,Americas,Sing,13,40,35384146,false,The Lulú Club,4,,0.019,3545424,4,11
+Colombia,CO,170,Americas,Leo,6,93,15652793,false,The Kings of the World,3,,0.013,3670309,5,7
+Costa Rica,CR,188,Americas,Leo,6,93,15652793,false,,,,0.000,3722422.5,2,6
+Croatia,HR,191,Europe,Dr. Seuss' The Grinch,17,58,52390377,false,The Diary of Paulina P.,7,,0.038,5465733,10,4
+Cyprus,CY,196,Asia,Dr. Seuss' The Grinch,13,58,52390377,false,,,,0.000,5895949,11,5
+Czech Republic,CZ,203,Europe,Paw Patrol: The Movie,40,77,28876935,false,Medieval,6,128972,0.092,4435776,11,1
+Denmark,DK,208,Europe,Paw Patrol: The Movie,30,77,28876935,false,Love You for Now,6,,0.055,4763963.5,8,0
+Dominican Republic,DO,214,Americas,Paw Patrol: The Movie,7,77,28876935,false,,,,0.000,3476498,5,6
+Ecuador,EC,218,Americas,Sing,10,40,35384146,false,,,,0.000,3667830,3,7
+Egypt,EG,818,Africa,F9: The Fast Saga,14,78,55911134,false,Marry Me Again?,15,,0.134,7468789,10,5
+El Salvador,SV,222,Americas,Shrek,20,11,1444764,false,,,,0.000,3545424,3,6
+Estonia,EE,233,Europe,Paw Patrol: The Movie,33,77,28876935,false,,,,0.000,10726321,13,1
+Finland,FI,246,Europe,Paw Patrol: The Movie,27,77,28876935,false,Ricky Rapper and the Strongman,3,32839,0.011,5390864,13,0
+France,FR,250,Europe,Glass Onion: A Knives Out Mystery,5,93,16509304,false,AKA,4,4333434,0.219,3588976,8,2
+Germany,DE,276,Europe,Paw Patrol: The Movie,9,77,28876935,false,All Quiet on the Western Front,10,14538091,0.108,5767866,10,2
+Greece,GR,300,Europe,Dr. Seuss' The Grinch,11,58,52390377,false,El Greco,2,,0.025,5895949,8,4
+Guadeloupe,GP,312,Americas,Leave the World Behind,4,93,16774245,false,Anna,1,10486567,0.002,3476498,6,5
+Guatemala,GT,320,Americas,Sing,17,40,35384146,false,,,,0.000,4407717.5,3,5
+Honduras,HN,340,Americas,Paw Patrol: The Movie,8,77,28876935,false,,,,0.000,3534965,4,5
+Hong Kong,HK,344,Asia,F9: The Fast Saga,10,78,55911134,false,Hand Rolled Cigarette,5,,0.057,5767866,17,5
+Hungary,HU,348,Europe,Paw Patrol: The Movie,29,77,28876935,false,Be My Dad!,4,,0.053,4333434,12,2
+Iceland,IS,352,Europe,Paw Patrol: The Movie,35,77,28876935,false,,,,0.000,5931990,7,0
+India,IN,356,Asia,Tu Jhoothi Main Makkaar,9,24,78172583,true,Mission Majnu,9,40302330,0.628,16661159,15,5
+Indonesia,ID,360,Asia,F9: The Fast Saga,9,78,55911134,false,Stealing Raden Saleh,13,2859354,0.243,3476498,17,7
+Ireland,IE,372,Europe,Dr. Seuss' The Grinch,14,58,52390377,false,The Deepest Breath,5,3296354,0.015,5392453,7,1
+Israel,IL,376,Asia,Paw Patrol: The Movie,20,77,28876935,false,44 Hours,3,,0.017,5627227.5,12,5
+Italy,IT,380,Europe,Heart of Stone,5,93,21198063,false,Still Time,5,275588,0.128,2830514,10,3
+Jamaica,JM,388,Americas,The Mother,6,93,12816479,false,,,,0.000,3550418.5,5,5
+Japan,JP,392,Asia,Harry Potter and the Sorcerer's Stone,26,5,690687,false,Jujutsu Kaisen 0: The Movie,12,19595563,0.330,2614328,18,3
+Jordan,JO,400,Asia,F9: The Fast Saga,15,78,55911134,false,The Alleys,7,69812,0.019,5968031,9,5
+Kenya,KE,404,Africa,The Mother,5,93,12816479,false,Disconnect: The Wedding Planner,4,181456,0.023,5986456,11,7
+Kuwait,KW,414,Asia,Luther: The Fallen Sun,9,93,11334794,false,Ashman,1,,0.002,7141071.5,13,5
+Latvia,LV,428,Europe,Paw Patrol: The Movie,36,77,28876935,false,,,,0.000,11298049,12,0
+Lebanon,LB,422,Asia,F9: The Fast Saga,12,78,55911134,false,Capernaum,3,3273826,0.006,5390864,13,4
+Lithuania,LT,440,Europe,Paw Patrol: The Movie,31,77,28876935,false,,,,0.000,10934899.5,11,0
+Luxembourg,LU,442,Europe,Luther: The Fallen Sun,9,93,11334794,false,,,,0.000,4515478,7,2
+Malaysia,MY,458,Asia,F9: The Fast Saga,9,78,55911134,false,Air Force The Movie: Danger Close,4,722908,0.079,7396848,16,6
+Maldives,MV,462,Asia,Tu Jhoothi Main Makkaar,8,24,78172583,false,,,,0.000,15309316,13,7
+Malta,MT,470,Europe,Dr. Seuss' The Grinch,11,58,52390377,false,,,,0.000,4100842,9,4
+Martinique,MQ,474,Americas,Leave the World Behind,4,93,16774245,false,,,,0.000,3588976,5,4
+Mauritius,MU,480,Africa,Shehzada,5,31,76038917,false,Tu Jhoothi Main Makkaar,3,78172583,0.006,10816973,12,10
+Mexico,MX,484,Americas,Sing,17,40,35384146,false,¡Que viva México!,5,,0.055,4230900,2,4
+Morocco,MA,504,Africa,Luther: The Fallen Sun,11,93,11334794,false,Mica,3,2224,0.006,4333434,7,4
+Netherlands,NL,528,Europe,Paw Patrol: The Movie,8,77,28876935,false,Soof 3,5,129345,0.094,4178734,9,1
+New Caledonia,NC,540,Oceania,Sing 2,7,40,49663761,false,,,,0.000,5390864,19,9
+New Zealand,NZ,554,Oceania,Paw Patrol: The Movie,11,77,28876935,false,Once Were Warriors,2,655092,0.013,7343504,19,12
+Nicaragua,NI,558,Americas,How the Grinch Stole Christmas,8,50,4379659,false,,,,0.000,3588976,4,6
+Nigeria,NG,566,Africa,Jagun Jagun,7,1,,true,The Black Book,8,837352,0.111,5986456,9,6
+Norway,NO,578,Europe,Paw Patrol: The Movie,23,77,28876935,false,Narvik,5,169808,0.032,4100842,9,0
+Oman,OM,512,Asia,F9: The Fast Saga,14,78,55911134,false,,,,0.000,8338408,14,5
+Pakistan,PK,586,Asia,Chor Nikal Ke Bhaga,13,62,23498713,false,,,,0.000,17175824,14,3
+Panama,PA,591,Americas,Paw Patrol: The Movie,9,77,28876935,false,,,,0.000,3588976,4,7
+Paraguay,PY,600,Americas,Leave the World Behind,4,93,16774245,false,The Last Runway,3,,0.006,3476498,5,10
+Peru,PE,604,Americas,Sing,12,40,35384146,false,¡Asu Mare! Los amigos,4,,0.011,3798871,4,8
+Philippines,PH,608,Asia,F9: The Fast Saga,8,78,55911134,false,An Inconvenient Love,4,799396,0.094,5392453,17,6
+Poland,PL,616,Europe,Paw Patrol: The Movie,22,77,28876935,false,Girls to Buy,10,469057,0.132,2830514,10,1
+Portugal,PT,620,Europe,Luther: The Fallen Sun,9,93,11334794,false,,,,0.000,4356546.5,7,3
+Qatar,QA,634,Asia,F9: The Fast Saga,11,78,55911134,false,,,,0.000,7519702,14,4
+Romania,RO,642,Europe,The Mother,5,93,12816479,false,Teambuilding,5,,0.045,3588976,12,3
+Réunion,RE,638,Africa,Leave the World Behind,4,93,16774245,false,,,,0.000,4063192.5,12,9
+Saudi Arabia,SA,682,Asia,Alkhallat+,10,8,403622,true,Alkhallat+,10,403622,0.058,5795825,11,6
+Serbia,RS,688,Europe,Dr. Seuss' The Grinch,11,58,52390377,false,,,,0.000,5392453,11,4
+Singapore,SG,702,Asia,F9: The Fast Saga,9,78,55911134,false,Ah Girls Go Army,4,,0.023,7737452,16,7
+Slovakia,SK,703,Europe,Paw Patrol: The Movie,38,77,28876935,false,Invalid,8,326649,0.036,4333434,12,1
+Slovenia,SI,705,Europe,Dr. Seuss' The Grinch,10,58,52390377,false,,,,0.000,5767866,11,3
+South Africa,ZA,710,Africa,The Mother,6,93,12816479,false,iNumber Number: Jozi Gold,3,389085,0.045,5977243.5,10,10
+South Korea,KR,410,Asia,Kill Boksoon,8,84,1239667,true,Kill Boksoon,8,1239667,0.370,2358464,17,3
+Spain,ES,724,Europe,Luther: The Fallen Sun,5,93,11334794,false,Rosa Peral's Tapes,5,,0.136,4230900,8,3
+Sri Lanka,LK,144,Asia,Mrs. Chatterjee vs Norway,5,53,20897233,false,,,,0.000,12170097,14,6
+Sweden,SE,752,Europe,Paw Patrol: The Movie,25,77,28876935,false,Forever,4,236153,0.075,4356546.5,10,0
+Switzerland,CH,756,Europe,Glass Onion: A Knives Out Mystery,8,93,16509304,false,NYAD,3,1489635,0.006,4230900,9,3
+Taiwan,TW,158,Asia,Marry My Dead Body,14,6,457022,true,Marry My Dead Body,14,457022,0.064,5392453,17,4
+Thailand,TH,764,Asia,F9: The Fast Saga,10,78,55911134,false,Love Destiny The Movie,8,2543136,0.211,3576331,15,6
+Trinidad and Tobago,TT,780,Americas,The Mother,6,93,12816479,false,,,,0.000,4230900,6,7
+Turkey,TR,792,Asia,10 Days of a Good Man,8,51,3083894,true,10 Days of a Good Man,8,3083894,0.226,3855811,13,3
+Ukraine,UA,804,Europe,Glass Onion: A Knives Out Mystery,12,93,16509304,false,"Luxembourg, Luxembourg",6,11212,0.053,6982615,13,2
+United Arab Emirates,AE,784,Asia,F9: The Fast Saga,9,78,55911134,false,,,,0.000,7737452,13,6
+United Kingdom,GB,826,Europe,Dr. Seuss' The Grinch,17,58,52390377,false,Roald Dahl's Matilda The Musical,8,4100842,0.230,5968031,8,1
+United States,US,840,Americas,Minions: The Rise of Gru,10,16,37939236,true,Sing 2,13,49663761,0.911,7559017.5,2,3
+Uruguay,UY,858,Americas,Leave the World Behind,4,93,16774245,false,Women on the Edge,4,,0.011,2847792,6,11
+Venezuela,VE,862,Americas,Extraction 2,6,93,15703838,false,,,,0.000,3476498,6,6
+Vietnam,VN,704,Asia,Hustler vs Scammer,25,1,16075,true,Hustler vs Scammer,25,16075,0.151,3028516.5,16,5

@@ -1,6 +1,11 @@
 <script>
 	const questions = [
 		{
+			href: '/popular-not-viral',
+			label: 'The story',
+			text: 'Popular, but Not Viral: the Netflix hits your feed never showed you'
+		},
+		{
 			href: '/geography',
 			label: 'Part 1',
 			text: 'Which movies are most popular in which areas of the world?'

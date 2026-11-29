@@ -1,0 +1,449 @@
+<script>
+	import { onMount } from 'svelte';
+	import * as d3 from 'd3';
+	import BackLink from '#lib/components/BackLink.svelte';
+	import Scrolly from '#lib/story/Scrolly.svelte';
+	import MarqueeMap from '#lib/story/MarqueeMap.svelte';
+	import Theater from '#lib/story/Theater.svelte';
+	import Phone from '#lib/story/Phone.svelte';
+	import Icebergs from '#lib/story/Icebergs.svelte';
+	import Posters from '#lib/story/Posters.svelte';
+
+	let countries = $state([]);
+	let films = $state([]);
+	let exploreMode = $state('local');
+
+	const n = (v) => (v === '' ? null : +v);
+
+	onMount(async () => {
+		const [c, f] = await Promise.all([d3.csv('/data/story_countries.csv'), d3.csv('/data/story_films.csv')]);
+		countries = c.map((d) => ({
+			...d,
+			col: +d.col,
+			row: +d.row,
+			top_views: n(d.top_views),
+			local_views: n(d.local_views),
+			top_is_local: d.top_is_local === 'true'
+		}));
+		films = f.map((d) => ({
+			...d,
+			n_countries: +d.n_countries,
+			weeks: +d.weeks,
+			views: n(d.views),
+			is_local: d.is_local === 'true'
+		}));
+	});
+
+	const G = (t) => `<span class="chip global">${t}</span>`;
+	const L = (t) => `<span class="chip local">${t}</span>`;
+
+	// Chart 1 steps: one change per box.
+	const mapSteps = [
+		`<p>Every week, each of the 93 countries on Netflix gets its own Top 10. On this marquee, each country shows its <strong>#1 film of 2023</strong>, and <strong>lights up by that film's YouTube trailer views</strong>.</p>
+		 <p>Almost the whole world is lit. Only <span class="num">30</span> different films hold the #1 spot; ${G('Paw Patrol: The Movie')} alone is #1 in <span class="num">20</span> countries. The median #1 film has <span class="num">28.9M</span> trailer views.</p>`,
+		`<p>But look closer. Switch each country to its <strong>biggest local hit</strong>, a film made there, and the lights go down.</p>
+		 <p><span class="num">59</span> of 93 countries had a ${L('local film')} in their Top 10. Their trailers have a median of <span class="num">0.84M</span> views, about <span class="num">34×</span> less. <span class="num">20</span> have no trailer at all.</p>`,
+		`<p>In Vietnam, ${L('Hustler vs Scammer')} spent <span class="num">25 weeks</span> in the Top 10. Only three films stayed longer in any country: <em>Paw Patrol</em>, <em>Sing</em> and <em>Harry Potter</em>. Its trailer has <span class="num">16K</span> views.</p>
+		 <p>Meanwhile the US's biggest local film, ${L('Sing 2')}, blazes with <span class="num">49.7M</span>.</p>`
+	];
+
+	// Chart 2 steps.
+	const theaterSteps = [
+		`<p>Maybe we picked dim examples. So here is <strong>every film</strong> that made a Netflix Top 10 in 2023: <span class="num">2,676</span> seats, one per film, seen from the stage.</p>
+		 <p>Front rows: films that were a hit in only one country. Back rows: films that were a hit almost everywhere. A seat glows by its trailer views.</p>`,
+		`<p>The front rows are the biggest group: <span class="num">1,119</span> films were a Top 10 hit in just <strong>one</strong> country.</p>
+		 <p>They're mostly dark. Their median trailer has <span class="num">0.9M</span> views, and <span class="num">36%</span> have no trailer we could find.</p>`,
+		`<p>The back of the house blazes. Films that charted in <span class="num">11–30</span> countries have a median of <span class="num">4.7M</span> trailer views, about <span class="num">5×</span> more.</p>
+		 <p>The more countries a film reaches, the more buzz its trailer gets online, mostly. Try <em>Local films only</em> to see where the local hits sit.</p>`
+	];
+</script>
+
+<svelte:head>
+	<title>Popular, but Not Viral · Movie Vis</title>
+	<meta name="description" content="The Netflix hits your feed never showed you." />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+	<link
+		href="https://fonts.googleapis.com/css2?family=Bungee&family=Bungee+Shade&family=Walter+Turncoat&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400&display=swap"
+		rel="stylesheet"
+	/>
+</svelte:head>
+
+<BackLink />
+
+<div class="story">
+<main>
+	<!-- Step 1: Exposition. The phone. -->
+	<header class="hero">
+		<div class="hero-text">
+			<p class="eyebrow">Netflix Top 10 · 93 countries · 2023</p>
+			<h1>Popular, but Not Viral</h1>
+			<p class="dek">The Netflix hits your feed never showed you</p>
+			<p>
+				The internet tells us what to watch. Trailers trend, clips go viral, and the films with the most buzz end up in front of
+				everyone.
+			</p>
+			<p>
+				Before 2019, few Americans had heard of Bong Joon-ho. Then <em>Parasite</em> became the first non-English film to win
+				Best Picture. Two years later, <em>Squid Game</em> became Netflix's most-watched series ever. Both were local Korean
+				stories, until the internet noticed.
+			</p>
+			<p class="question">So what's popular in other countries right now that the internet hasn't noticed yet?</p>
+			<p class="method">
+				To measure buzz, we counted <strong>YouTube trailer views</strong> for every film in a Netflix Top 10 in 2023, across 93
+				countries. Throughout this story, <strong>brighter means more trailer views</strong>.
+			</p>
+		</div>
+		<Phone variant="trending" />
+	</header>
+
+	<!-- Step 2: Exposition -> Rising action. Chart 1. -->
+	<h2 class="section-title" id="map">Everyone's watching the same thing… right?</h2>
+	{#if countries.length}
+		<Scrolly id="map" steps={mapSteps}>
+			{#snippet graphic(step)}
+				<MarqueeMap {countries} mode={step === 0 ? 'top' : 'local'} highlight={step === 2 ? ['VN', 'US'] : []} />
+			{/snippet}
+		</Scrolly>
+	{/if}
+
+	<!-- Step 3: Climax. The icebergs, full screen. -->
+	<section class="scene" id="icebergs">
+		<Icebergs />
+		<div class="scene-box">
+			<h2>Popular, but invisible online</h2>
+			<p>
+				Both films were a Top 10 hit in only one country. <em>Hustler vs Scammer</em> stayed in Vietnam's Top 10
+				<strong>more than three times as long</strong> as <em>Trolls</em> stayed in America's.
+			</p>
+			<p>Only one of them got the buzz.</p>
+			<p class="pull">Local hits rule their own country's charts. Online, they barely exist.</p>
+		</div>
+	</section>
+
+	<!-- Step 4: Climax (evidence). Chart 2. -->
+	<h2 class="section-title" id="theater">It's not just a few films</h2>
+	{#if films.length}
+		<Scrolly id="theater" steps={theaterSteps} lane={false}>
+			{#snippet graphic(step)}
+				<Theater {films} focus={step === 1 ? 'front' : step === 2 ? 'back' : 'none'} />
+			{/snippet}
+		</Scrolly>
+	{/if}
+
+	<!-- Step 5a: Falling action. Where does this happen? -->
+	<section class="panel wide" id="posters">
+		<div class="panel-text">
+			<h2>Who watches quietly?</h2>
+			<p>
+				In some countries, the films people love most barely register online. South Korea, Poland and Vietnam fill their Top
+				10s with films whose trailers get a fraction of the views.
+			</p>
+			<p>
+				But local doesn't always mean invisible. <strong>63%</strong> of India's Top 10 films were Indian, and their trailers are
+				huge: a median of <strong>16.7M</strong> views, because Bollywood is big on YouTube.
+			</p>
+		</div>
+		<Posters />
+	</section>
+
+	<!-- Step 5b: Falling action. What's hidden from you? -->
+	<section class="panel" id="hidden">
+		<Phone variant="hidden" />
+		<div class="panel-text">
+			<h2>What the algorithm didn't show you</h2>
+			<p>
+				Americans did watch foreign films on Netflix in 2023: <em>Nowhere</em> from Spain, <em>AKA</em> from France,
+				<em>JUNG_E</em> from Korea. But all 20 non-English films in the US Top 10 were already hits in 30 to 93 countries.
+			</p>
+			<p>The hits that stayed home, the ones people watched for weeks, never trended.</p>
+		</div>
+	</section>
+
+	<!-- Step 6: Conclusion. Chart 1 again, free to explore. -->
+	<section class="conclusion" id="explore">
+		<h2>If you judged what the world watches by what's popular online, you'd miss a large share of it.</h2>
+		<p>The next <em>Parasite</em> might already be #1 somewhere. It just doesn't have the trailer views yet. Pick a country and find it.</p>
+		{#if countries.length}
+			<MarqueeMap {countries} bind:mode={exploreMode} explore />
+		{/if}
+		<ol class="takeaways">
+			<li>Every country has its own hits that never travel.</li>
+			<li>Online buzz mostly goes to the global blockbusters.</li>
+			<li>If you only watch what's trending, you're missing what millions of people love.</li>
+		</ol>
+	</section>
+
+	<!-- Step 7: Data sources and authors. -->
+	<footer class="credits" id="sources">
+		<h2>Data sources &amp; authors</h2>
+
+		<div class="credit-grid">
+			<section>
+				<h3>Authors</h3>
+				<p class="authors">Julia Zaki &amp; Pooja Mangra</p>
+				<p class="small">Data visualization final project, 2026</p>
+			</section>
+
+			<section>
+				<h3>Data sources</h3>
+				<ul>
+					<li>
+						<strong>Netflix Top 10</strong>: weekly Top 10 films for 93 countries, 2023 (49,290 country-weeks).
+						<a href="https://top10.netflix.com/" rel="noreferrer">top10.netflix.com</a>
+					</li>
+					<li>
+						<strong>TMDB</strong> (The Movie Database): genres, language, country of origin and film posters.
+						<a href="https://www.themoviedb.org/" rel="noreferrer">themoviedb.org</a>
+					</li>
+					<li>
+						<strong>YouTube Data API</strong>: view counts and thumbnails of each film's most-viewed trailer, pulled November
+						2026. <a href="https://developers.google.com/youtube/v3" rel="noreferrer">developers.google.com/youtube</a>
+					</li>
+				</ul>
+			</section>
+
+			<section>
+				<h3>Notes on the data</h3>
+				<ul>
+					<li>A film is <em>local</em> when its country of origin is the country whose Top 10 it is in.</li>
+					<li>Trailer views measure YouTube only, not all of social media.</li>
+					<li>Some films had no trailer we could match (dashed outlines); some of those are matching misses.</li>
+					<li>A few "local" flags depend on TMDB's origin data and may be wrong.</li>
+					<li><em>Parasite</em> and <em>Squid Game</em> are background context, not part of the dataset.</li>
+				</ul>
+			</section>
+		</div>
+		<p class="small">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+	</footer>
+</main>
+</div>
+
+<style>
+	/* The story page has its own light, loud look (cream page, marquee type),
+	   independent of the dark theme used by the other pages. */
+	.story {
+		min-height: 100vh;
+		background: #fbf3e4;
+		color: #1d1a17;
+		font-family: 'Source Serif 4', Georgia, serif;
+		font-size: 1.1rem;
+		overflow-x: clip;
+	}
+	.story :global(::selection) {
+		background: #ffd23f;
+	}
+	main {
+		max-width: 80rem;
+		margin: 0 auto;
+		padding: 0 1.5rem 6rem;
+	}
+	h1,
+	h2 {
+		font-family: 'Bungee', system-ui, sans-serif;
+		font-weight: 400;
+		line-height: 1.05;
+	}
+	.hero {
+		min-height: 100vh;
+		display: grid;
+		grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+		align-items: center;
+		gap: 4rem;
+		padding: 5rem 0 3rem;
+	}
+	.hero-text {
+		max-width: 38rem;
+	}
+	.eyebrow {
+		display: inline-block;
+		margin: 0 0 1rem;
+		padding: 0.3rem 0.7rem;
+		background: #1d1a17;
+		color: #ffd23f;
+		font-family: 'Bungee', system-ui, sans-serif;
+		font-size: 0.8rem;
+		letter-spacing: 0.1em;
+	}
+	h1 {
+		margin: 0;
+		font-family: 'Bungee Shade', 'Bungee', system-ui, sans-serif;
+		font-size: clamp(3.2rem, 8vw, 6.5rem);
+		color: #d7263d;
+	}
+	.dek {
+		margin: 0.75rem 0 2rem;
+		font-family: 'Walter Turncoat', cursive;
+		font-size: clamp(1.3rem, 2.4vw, 1.8rem);
+		color: #1f6fd1;
+	}
+	.question {
+		font-size: 1.35rem;
+		font-weight: 700;
+	}
+	.method {
+		padding: 1.1rem 1.4rem;
+		background: #fff;
+		border-left: 4px solid #1d1a17;
+		box-shadow: 6px 6px 0 rgb(29 26 23 / 0.12);
+	}
+	.section-title {
+		max-width: 56rem;
+		margin: 10rem auto 0;
+		font-size: clamp(2.2rem, 5vw, 4rem);
+		color: #d7263d;
+		text-align: center;
+	}
+	.panel {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+		align-items: center;
+		gap: 4rem;
+		margin: 12rem 0;
+	}
+	.panel.wide {
+		grid-template-columns: 1fr;
+		justify-items: center;
+	}
+	.panel.wide .panel-text {
+		max-width: 44rem;
+		text-align: center;
+	}
+	.panel-text h2 {
+		margin: 0 0 1.25rem;
+		font-size: clamp(2rem, 4.5vw, 3.4rem);
+		color: #d7263d;
+	}
+	.panel-text p {
+		max-width: 36rem;
+	}
+	.panel.wide .panel-text p {
+		margin-inline: auto;
+	}
+	.pull {
+		font-family: 'Walter Turncoat', cursive;
+		font-size: 1.6rem;
+		line-height: 1.3;
+		color: #1f6fd1;
+	}
+	/* Full-screen illustration with a Pudding-style text box over it. */
+	.scene {
+		position: relative;
+		width: 100vw;
+		height: 100vh;
+		min-height: 40rem;
+		margin: 10rem 0 0 calc(50% - 50vw);
+	}
+	.scene-box {
+		position: absolute;
+		top: 8%;
+		left: 3vw;
+		max-width: 27rem;
+		padding: 1.5rem;
+		background: #fff;
+		border-left: 3px solid #1d1a17;
+		box-shadow: 6px 6px 0 rgb(29 26 23 / 0.12);
+	}
+	.scene-box h2 {
+		margin: 0 0 1rem;
+		font-size: clamp(1.6rem, 3vw, 2.4rem);
+		color: #d7263d;
+	}
+	.scene-box p:last-child {
+		margin-bottom: 0;
+	}
+	.conclusion {
+		margin: 12rem 0 6rem;
+		display: grid;
+		justify-items: center;
+		text-align: center;
+		gap: 1rem;
+	}
+	.conclusion h2 {
+		max-width: 60rem;
+		margin: 0;
+		font-size: clamp(2rem, 4.5vw, 3.6rem);
+		color: #d7263d;
+	}
+	.conclusion > p {
+		max-width: 40rem;
+		margin: 0 0 2rem;
+		font-size: 1.25rem;
+	}
+	.takeaways {
+		max-width: 40rem;
+		margin: 3rem 0 0;
+		padding: 1.5rem 1.5rem 1.5rem 3rem;
+		text-align: left;
+		display: grid;
+		gap: 0.75rem;
+		font-size: 1.2rem;
+		background: #fff;
+		border-left: 4px solid #1d1a17;
+		box-shadow: 6px 6px 0 rgb(29 26 23 / 0.12);
+	}
+	/* Quiet on purpose: the credits are reference, not part of the show. */
+	.credits {
+		max-width: 64rem;
+		margin: 0 auto;
+		padding: 2.5rem 0 0;
+		border-top: 1px solid #d6ccbc;
+		font-size: 0.9rem;
+		color: #4a433c;
+	}
+	.credits h2 {
+		margin: 0 0 1.25rem;
+		font-family: 'Source Serif 4', Georgia, serif;
+		font-weight: 700;
+		font-size: 1.3rem;
+		color: #1d1a17;
+	}
+	.credit-grid {
+		display: grid;
+		grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr) minmax(0, 1.3fr);
+		gap: 2rem;
+	}
+	.credits h3 {
+		margin: 0 0 0.5rem;
+		font-size: 0.75rem;
+		font-weight: 700;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		color: #5a524a;
+	}
+	.credits ul {
+		margin: 0;
+		padding-left: 1.1rem;
+		display: grid;
+		gap: 0.5rem;
+	}
+	.credits a {
+		text-decoration: underline;
+		overflow-wrap: anywhere;
+	}
+	.authors {
+		margin: 0;
+		font-size: 1rem;
+		font-weight: 700;
+		color: #1d1a17;
+	}
+	.small {
+		margin: 1.5rem 0 0;
+		font-size: 0.8rem;
+		color: #5a524a;
+	}
+	.credit-grid .small {
+		margin-top: 0.25rem;
+	}
+	@media (max-width: 52rem) {
+		.credit-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+	@media (max-width: 52rem) {
+		.hero,
+		.panel {
+			grid-template-columns: 1fr;
+		}
+	}
+</style>
