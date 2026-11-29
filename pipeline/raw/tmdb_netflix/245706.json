@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "245706",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 245706,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Now on Blu-ray, DVD & Digital",
+        "key": "K2fdEATKzPg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6a1e003d5b2908a8afbef093",
+        "published_at": "2015-08-04T16:36:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'Second Chance' Official Clip",
+        "key": "g2bupC4JSLM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a1dffc32180e63a44085fa1",
+        "published_at": "2015-07-10T14:35:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'First Meeting' Official Clip",
+        "key": "tmUAP3DJzm0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a1e00228cdb4d04fbc0a1eb",
+        "published_at": "2015-07-07T13:44:57.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Reporter Calls\"",
+        "key": "hORM3roCdag",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a1dffe0033905b41cbef092",
+        "published_at": "2015-04-10T17:18:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Featurette: \"The Truth Behind TRUE STORY\"",
+        "key": "sdAvv9j_5T4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6a1dffb0d936a73372aa158c",
+        "published_at": "2015-03-27T19:55:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot: Mystery",
+        "key": "JD_Zels0QWk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6a1dfff75b2908a8afbef086",
+        "published_at": "2015-03-26T00:03:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official HD Trailer",
+        "key": "MpaJIjlwgAM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6a1dff9fb556c753c1bef084",
+        "published_at": "2015-01-09T20:13:19.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "393345",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 393345,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "ksTv0_dGiX4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "67d517d631538de608f1567c",
+        "published_at": "2020-07-03T16:00:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Green Band Trailer",
+        "key": "zlgl4G5ttfw",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "597022d59251415e860148c0",
+        "published_at": "2017-06-29T15:55:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser Trailer",
+        "key": "0zW2NGgAPQQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6a3d73e938b847952ee1768b",
+        "published_at": "2017-01-05T22:47:14.000Z"
+      }
+    ]
+  }
+}

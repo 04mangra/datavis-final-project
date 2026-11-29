@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "9655",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9655,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Amanda Bynes & Channing Tatum's Kissing Booth Kiss",
+        "key": "cvHTF25P7rA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a3abd06ce628257f0845c29",
+        "published_at": "2026-03-17T19:00:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clip",
+        "key": "NJS_NtZWeIw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "698dea2c992d80ba3a78db5d",
+        "published_at": "2026-02-12T12:26:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Viola Scores the Winning Goal",
+        "key": "Ys4PV1RDKy4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "688a602eeda54843a5d02646",
+        "published_at": "2025-07-30T17:00:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "She's The Man Trailer",
+        "key": "D4OhwrMidSU",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec667c3a368544800175a",
+        "published_at": "2006-02-26T11:48:51.000Z"
+      }
+    ]
+  }
+}

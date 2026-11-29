@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "58233",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 58233,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "wCsSzZU-sQ4",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec6b4c3a36854480060d8",
+        "published_at": "2011-07-29T18:34:50.000Z"
+      }
+    ]
+  }
+}

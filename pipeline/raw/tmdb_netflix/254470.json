@@ -1,0 +1,120 @@
+{
+  "tmdb_id": "254470",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 254470,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Das Sound Machine's Insane Intro in 4K HDR",
+        "key": "NNCGLYvAVHM",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "65ff8bb8770700017c0d3e96",
+        "published_at": "2024-03-02T20:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Hailee Steinfeld Tries Her First Riff-Off in 4K HDR",
+        "key": "Qk9tnC-_y70",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "639ac600a4af8f0091ce0887",
+        "published_at": "2022-12-14T21:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot 4",
+        "key": "e2T3234QP_U",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "571c0e8e925141085e000fb2",
+        "published_at": "2015-03-25T00:26:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot 2",
+        "key": "FF3Raw-zcuQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "571c0e3ec3a368441e000f0d",
+        "published_at": "2015-03-21T00:27:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot 3",
+        "key": "OoSIoJYlyKE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "571c0eb2c3a36865240023eb",
+        "published_at": "2015-03-19T01:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot 1",
+        "key": "_9zhIwzrtVM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "571c0e66925141115f0067e4",
+        "published_at": "2015-03-10T01:03:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "OgPm-yaLoyo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b50f564c3a3680f0600354b",
+        "published_at": "2015-02-11T16:17:44.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Super Bowl Spot",
+        "key": "Si9U9dMJ_WE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "571c0ddd9251414e97005fc5",
+        "published_at": "2015-02-02T01:09:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "1RgKlnG5aQY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571c0d539251417d6f0001f5",
+        "published_at": "2014-11-20T20:02:16.000Z"
+      }
+    ]
+  }
+}

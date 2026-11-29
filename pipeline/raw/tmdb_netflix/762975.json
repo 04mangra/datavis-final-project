@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "762975",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 762975,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Performance of 'Blue Side of the Sky'",
+        "key": "Ou9RpFTQmxE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63094fab65c26c00825505af",
+        "published_at": "2022-08-26T17:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Wedding (& First Kiss!) - Full Scene",
+        "key": "pA9hOvDjzKc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62f3d19a0b5fd600933bcdcb",
+        "published_at": "2022-08-10T13:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "WTLgg8oRSBE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62cda9de87a27a0882cc34dc",
+        "published_at": "2022-07-12T15:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sneak Peek Exclusive Clip",
+        "key": "MBsw8XvJpRY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62b36c6e0257640052767766",
+        "published_at": "2022-06-21T16:10:52.000Z"
+      }
+    ]
+  }
+}

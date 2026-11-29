@@ -1,0 +1,144 @@
+{
+  "tmdb_id": "716612",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 716612,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Hand-picked by MUBI",
+        "key": "_ZPTlsYbrWE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "66de9daf2dd3347119ee6814",
+        "published_at": "2023-11-25T16:00:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "How Fashion History Connects to 'Spencer'",
+        "key": "aIwSewHZt1M",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "653ff5bb109cd000ad63ce4a",
+        "published_at": "2022-03-17T16:30:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "SPENCER Q&A",
+        "key": "xkABVtKz_wc",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "66de9d3404f62a0e6449b806",
+        "published_at": "2022-03-11T18:29:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'Perfect Day'",
+        "key": "l3oUY1cIgnI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "66de9c8301679e42c09abdd5",
+        "published_at": "2021-10-27T15:48:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'Currency'",
+        "key": "h8JCabCk9Rs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "66de9c6bda706543f53ad986",
+        "published_at": "2021-10-23T10:00:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "On Digital Now",
+        "key": "jIMWbzdlsrw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "66de9c5f97f6edd93704635d",
+        "published_at": "2021-10-20T12:00:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "PABLO LARRA\u00cdN Screen Talk at BFI London Film Festival 2021",
+        "key": "AbYYJztKSog",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "632847d6bbd0b0007ab33c3b",
+        "published_at": "2021-10-10T18:17:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kristen Stewart introduces the Princess Diana biopic, Spencer",
+        "key": "YUEWa2SdTbM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "632847cb93bd6900822dcf75",
+        "published_at": "2021-10-09T21:35:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "UK Premiere",
+        "key": "SjL9Da9pv5E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "632847be53866e008f0574e2",
+        "published_at": "2021-10-08T15:42:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "WllZh9aekDg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "614ca5272cefc20065e77043",
+        "published_at": "2021-09-23T16:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer",
+        "key": "Lagauhb5GyY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6127c1e9c175b20063e4c05f",
+        "published_at": "2021-08-26T16:00:16.000Z"
+      }
+    ]
+  }
+}

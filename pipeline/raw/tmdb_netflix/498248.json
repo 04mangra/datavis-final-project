@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "498248",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 498248,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Mia and The White Lion - Official Trailer | April 12",
+        "key": "u7trHXjb19I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5c81c6a40e0a2642fb5fae4e",
+        "published_at": "2019-02-28T16:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "MIA AND THE WHITE LION | IT'S A MIRACLE (ONLY IN THEATERS APRIL 12)",
+        "key": "lXC0Tg3a8Zs",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": false,
+        "id": "5c81d82f92514127631c0afd",
+        "published_at": "2019-01-17T21:09:55.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "MIA ET LE LION BLANC \u2013 Bande Annonce VF",
+        "key": "g9zPEy2KaPQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5bc6d4c692514136b5007950",
+        "published_at": "2018-10-16T09:00:48.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "MIA ET LE LION BLANC \u2013 Teaser VF",
+        "key": "AUbjSVTFsjc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5b6ab18892514140540f7ae2",
+        "published_at": "2018-08-07T09:00:21.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "tmdb_id": "492616",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 492616,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Luce | 10 Minute Preview | Own it now on DVD & Digital",
+        "key": "NG1vGcY2ajo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67ac7b4e47051c54beb0d804",
+        "published_at": "2019-11-01T14:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Luce | Trailer | Own it now on Blu-ray, DVD, & Digital",
+        "key": "hKKgf4pb9DA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67ac7b9c21d0a92d4b9ba4a2",
+        "published_at": "2019-10-29T14:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Luce Q&A with Julius Onah & Kelvin Harrison Jr.",
+        "key": "CV895gmMs8E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "67ac7b25a2e2f99ed4bb69ae",
+        "published_at": "2019-08-12T14:13:41.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LUCE | The Father \u2013 Now Playing In NY/LA",
+        "key": "8KwuAe_q6Lg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67ac7bcfdd9b7d2eaab0c614",
+        "published_at": "2019-08-01T21:04:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LUCE | Debate Prep \u2013 Now Playing In NY/LA",
+        "key": "vn33iTeEzWs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67ac7b929d346d3ef49bcdad",
+        "published_at": "2019-08-01T20:40:59.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LUCE | The Son \u2013 Now Playing In NY/LA",
+        "key": "cCSg4Y0VtlQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67ac7b36d669bf0eaa9b91af",
+        "published_at": "2019-08-01T20:15:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LUCE | The Mother \u2013 Now Playing In NY/LA",
+        "key": "DY4kMTCNfas",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67ac7bc7dd9b7d2eaab0c612",
+        "published_at": "2019-07-30T21:44:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LUCE | Your Son Scares Me - Now Playing In NY/LA",
+        "key": "LxK9AJ5P0ro",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67ac7bda9d346d3ef49bcddd",
+        "published_at": "2019-07-25T16:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Teacher",
+        "key": "EpzzoRtj0Jw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5d33f3d8caab6d3580968415",
+        "published_at": "2019-07-16T00:20:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "aqzgDB1CMI4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5cf6a3429251416737b95c20",
+        "published_at": "2019-06-04T16:03:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "U.S. Dramatic Competition: Luce",
+        "key": "TSlzZrdrPG8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65a5452c6476540131d70383",
+        "published_at": "2019-01-08T23:54:32.000Z"
+      }
+    ]
+  }
+}

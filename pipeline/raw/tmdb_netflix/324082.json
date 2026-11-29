@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "324082",
+  "video_languages": [
+    "en",
+    "tl",
+    "null"
+  ],
+  "videos": {
+    "id": 324082,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Halik Sa Hangin Official Trailer",
+        "key": "ctu_95ppfxw",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "55c8536c9251415b9e0007e4",
+        "published_at": "2015-01-12T11:34:57.000Z"
+      }
+    ]
+  }
+}

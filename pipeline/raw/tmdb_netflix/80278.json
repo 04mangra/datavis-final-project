@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "80278",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 80278,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "PaY8EeUYh10",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dba36f3d2c0c1001b1ba3f7",
+        "published_at": "2012-09-03T17:39:27.000Z"
+      }
+    ]
+  }
+}

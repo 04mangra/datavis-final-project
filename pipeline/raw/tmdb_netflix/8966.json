@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "8966",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 8966,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Baseball With The Cullens",
+        "key": "ijeUiskbaP0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69012d8578cc3bf26c2ab3a0",
+        "published_at": "2025-10-28T00:18:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official 15th Anniversary Spot",
+        "key": "lZai9PaVxzs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "651c43178c22c000b19be713",
+        "published_at": "2023-10-03T16:00:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Final Trailer",
+        "key": "uxjNDE2fMjI",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "59966f2b92514123900067dc",
+        "published_at": "2008-10-13T23:39:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser Trailer 2",
+        "key": "7tQk8pKnnVY",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "651c436c74507d00c5791481",
+        "published_at": "2008-07-23T02:06:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser Trailer",
+        "key": "kTiaKvXqOtQ",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Teaser",
+        "official": true,
+        "id": "651c43448c22c000c9080af0",
+        "published_at": "2008-05-14T22:43:29.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "650",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 650,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "How John Singleton Wrote BOYZ N THE HOOD as His Senior Thesis",
+        "key": "qdMVtcYCTo0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "69eab00ec63f83493302805c",
+        "published_at": "2026-04-23T18:03:40.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Boyz n the Hood (1991) Original Trailer [FHD]",
+        "key": "OJ_qAPj0Tkk",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "68e05585f6d32fab28bd8a1b",
+        "published_at": "2024-01-04T11:33:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "On View: BOYZ N\u2019 THE HOOD",
+        "key": "Ps4K4Ig-EKA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6867b436f3e46a07d97ab959",
+        "published_at": "2023-03-30T16:00:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "ZI-qlj-4cpk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6489b936bf31f2505f40bb5c",
+        "published_at": "2021-07-12T16:02:10.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "72570",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 72570,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE VOW - Official Trailer - In Theaters Valentine's Day 2012",
+        "key": "PcL24s-S6ns",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c95726bc3a3682e53f43613",
+        "published_at": "2011-11-14T20:56:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Vow (2012) - Official Trailer [HD]",
+        "key": "8swF2-R6X9A",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec6c3c3a3685448006d39",
+        "published_at": "2011-06-08T19:25:29.000Z"
+      }
+    ]
+  }
+}

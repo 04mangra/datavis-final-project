@@ -1,0 +1,97 @@
+{
+  "tmdb_id": "495673",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 495673,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "LE FLIC DE BELLEVILLE - Le style par Omar Sy !",
+        "key": "A-HvZrg0M3Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5bcc82f2c3a368286300a0d3",
+        "published_at": "2018-10-17T10:23:51.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "LE FLIC DE BELLEVILLE - Omar Sy, flic am\u00e9ricain en devenir !",
+        "key": "J_us2WI1u1k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5bcc8327925141613800893c",
+        "published_at": "2018-10-13T10:00:02.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "LE FLIC DE BELLEVILLE - Omar Sy  en mission \u00e0 Miami... avec sa m\u00e8re !",
+        "key": "O_GlhNsAjkk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5bc059080e0a266e5901246c",
+        "published_at": "2018-10-05T08:00:02.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "LE FLIC DE BELLEVILLE - Omar Sy parle le flic am\u00e9ricain !",
+        "key": "XdXV7TjfyIA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5bb4c9c292514177ff013607",
+        "published_at": "2018-10-01T08:58:39.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "LE FLIC DE BELLEVILLE - Partez en mission \u00e0 Miami avec Omar Sy !",
+        "key": "rcng9m8oQUU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5ba3f01b0e0a2646f00032cd",
+        "published_at": "2018-09-20T10:15:44.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "BELLEVILLE COP / Teaser Trailer Fd (HD)",
+        "key": "5tDu3z07LU4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5ca82e9f0e0a264c88f115da",
+        "published_at": "2018-07-17T13:26:37.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "LE FLIC DE BELLEVILLE - Bande Annonce VF",
+        "key": "DHoxXYRUqdQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b3e232f0e0a267572007ab7",
+        "published_at": "2018-07-04T16:12:54.000Z"
+      }
+    ]
+  }
+}

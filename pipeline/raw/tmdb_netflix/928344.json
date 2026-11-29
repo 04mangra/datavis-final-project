@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "928344",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 928344,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Shout Factory Trailer",
+        "key": "eNXfAasGxkk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "654e1c4629383543f3fc4704",
+        "published_at": "2023-11-10T00:13:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Behind the Scenes",
+        "key": "TF-puEuFMyA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "636af43ed7fbda00905be3c3",
+        "published_at": "2022-11-07T15:00:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "oCPMK8FUVCk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "630ceaa7caa508007a5d6f69",
+        "published_at": "2022-08-29T13:12:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser Trailer",
+        "key": "MVXGgwhO6jc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6271baa229c62600aad16fc7",
+        "published_at": "2022-05-03T17:01:06.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "431530",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 431530,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Bad Moms Christmas | Official Trailer | Own it Now on Digital HD, Blu-ray\u2122 & DVD",
+        "key": "NGewN1G988o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "59f6eba5925141428202e3c9",
+        "published_at": "2017-09-06T13:00:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Bad Moms Christmas | Restricted Teaser Trailer | Own it Now on Digital HD, Blu-ray\u2122 & DVD",
+        "key": "fPLTUwxGjms",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "596ebc59c3a3686b5a00ea96",
+        "published_at": "2017-06-28T14:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Bad Moms Christmas | Teaser Trailer | Own it Now on Digital HD, Blu-ray\u2122 & DVD",
+        "key": "geby7Ene7dY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "596ebc7b9251412d3d017e28",
+        "published_at": "2017-06-28T14:00:01.000Z"
+      }
+    ]
+  }
+}

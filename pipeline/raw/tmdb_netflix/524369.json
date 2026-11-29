@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "524369",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 524369,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Many Saints of Newark | Christopher | Warner Bros. Entertainment",
+        "key": "Sgx4fOX8yXs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67453065dcbb15c89a8b44ed",
+        "published_at": "2022-01-04T18:59:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Many Saints of Newark | Sopranos Family Honor | Warner Bros. Entertainment",
+        "key": "nOv_xHPnYKE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "67453079d8db7dd1ba45a833",
+        "published_at": "2021-11-22T18:59:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Movie Preview",
+        "key": "1hCp89pNkH8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64b1d3b5e0ca7f01442937c7",
+        "published_at": "2021-11-19T20:59:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Many Saints of Newark | The Making of Newark | Warner Bros. Entertainment",
+        "key": "CJ7CXbA6mj8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "67453072cfd24c3a7aabad28",
+        "published_at": "2021-11-19T16:59:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Many Saints of Newark - Iconic - Warner Bros. UK",
+        "key": "e0NIeFdDO-o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6745309493f2cdebcc2e2093",
+        "published_at": "2021-09-22T11:19:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "d9Em4ckh878",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6138f0ff091e620044ed3e10",
+        "published_at": "2021-09-08T16:00:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "dHa95iy2lF0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64b1d39b78570e00ad4ac497",
+        "published_at": "2021-06-29T16:00:13.000Z"
+      }
+    ]
+  }
+}

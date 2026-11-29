@@ -1,0 +1,108 @@
+{
+  "tmdb_id": "555285",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 555285,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Clip - 'Party'",
+        "key": "vgzVzit6HJ4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "645b650d1b70ae0145eeebc3",
+        "published_at": "2023-05-05T23:59:57.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Clip - 'Bra Shopping'",
+        "key": "qg-w33Ar6gg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6439b14f7ef38102f76274a8",
+        "published_at": "2023-04-13T22:09:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Clip - 'Increase The Bust'",
+        "key": "UFTyQEU6HDs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6439b1adaf2da8056ef9e118",
+        "published_at": "2023-04-13T19:46:51.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Clip - 'We\u2019re Moving'",
+        "key": "uR-vDYCvzvI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6437283b1f748b0097167bb6",
+        "published_at": "2023-04-12T16:00:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "#MargaretMoments \"I Am Margaret, We All Are Margaret\"",
+        "key": "jjKtAbSRuyo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6445c636a06efe3d64a46483",
+        "published_at": "2023-04-06T16:12:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Roundtable\u00a0Interview - Judy Blume, Rachel McAdams",
+        "key": "xDt-BoND1pw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6445c61cb3f6f505269f40aa",
+        "published_at": "2023-04-06T00:14:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "#MargaretMoments ft. Marge Simpson",
+        "key": "vhaiFZ1Qwq0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6445c60a05822446ab3293a6",
+        "published_at": "2023-04-05T20:33:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "LzRzojHC3iE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63c033dde16e5a00d402f507",
+        "published_at": "2023-01-12T16:00:17.000Z"
+      }
+    ]
+  }
+}

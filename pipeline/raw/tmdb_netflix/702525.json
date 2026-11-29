@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "702525",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 702525,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bigfoot family",
+        "key": "JMqwO-3fgBc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "600a39cdd55c3d00406cad75",
+        "published_at": "2020-11-12T17:32:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "YewYuPqakzw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "624b2ece8d77c4004e272f91",
+        "published_at": "2020-07-06T08:49:28.000Z"
+      }
+    ]
+  }
+}

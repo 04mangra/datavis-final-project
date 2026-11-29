@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "1247",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1247,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Matt Damon Outsmarts the Professor",
+        "key": "J1QVK5whJCo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68e61168faa648b5f88a0037",
+        "published_at": "2025-10-07T19:00:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "MKStOxOrxiE",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "6435dd01aede590097991e5e",
+        "published_at": "2015-09-01T18:57:50.000Z"
+      }
+    ]
+  }
+}

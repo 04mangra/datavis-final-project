@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "353616",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 353616,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Bellas' Riff-Off Battle",
+        "key": "KLCb_C4rwnM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "685b3ff7abcd8def65c9cdda",
+        "published_at": "2025-06-24T19:00:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Anna Kendrick Performs Freedom! '90 in 4K HDR",
+        "key": "pTEmpZ79jeo",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "60f5d9dbe72fe80046d89779",
+        "published_at": "2020-12-12T14:00:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "aVsOXRgjeeU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b50f6110e0a262596003b58",
+        "published_at": "2017-09-25T15:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "Hihto8onbUU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b50f5fb92514112aa0034b9",
+        "published_at": "2017-06-25T01:59:05.000Z"
+      }
+    ]
+  }
+}

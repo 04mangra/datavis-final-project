@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1106492",
+  "video_languages": [
+    "en",
+    "ko",
+    "null"
+  ],
+  "videos": {
+    "id": 1106492,
+    "results": [
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "[\uc5b4\ub514\ub85c \uac00\uace0 \uc2f6\uc73c\uc2e0\uac00\uc694] \uba54\uc778 \uc608\uace0\ud3b8",
+        "key": "QgkccdE_R_s",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "67888a7f947b19f78b976ee5",
+        "published_at": "2023-06-02T07:31:49.000Z"
+      }
+    ]
+  }
+}

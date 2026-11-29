@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1053419",
+  "video_languages": [
+    "en",
+    "es",
+    "null"
+  ],
+  "videos": {
+    "id": 1053419,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "qCzk-V0eIsE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "63a20cc68ddc3414969d062c",
+        "published_at": "2022-12-20T06:51:28.000Z"
+      }
+    ]
+  }
+}

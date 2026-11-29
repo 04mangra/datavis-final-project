@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "23398",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 23398,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Alvin And The Chipmunks: The Squeakquel (2009) Official Trailer",
+        "key": "EE9YKrPahfU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "69b0ad11434fea49f7cd7fdd",
+        "published_at": "2012-10-30T09:27:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Alvin and the Chipmunks | The Squeakquel | Official Trailer HD",
+        "key": "HwVzCtRvcyY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "69b0accfcd18d46be308ba80",
+        "published_at": "2009-11-25T15:12:13.000Z"
+      }
+    ]
+  }
+}

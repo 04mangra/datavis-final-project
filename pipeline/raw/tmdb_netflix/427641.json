@@ -1,0 +1,132 @@
+{
+  "tmdb_id": "427641",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 427641,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Hunting the Monster Wolf",
+        "key": "hVUDS6defgM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67cae8461f9ef3532dafd80d",
+        "published_at": "2025-02-24T15:00:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Monsters on the Skyline",
+        "key": "jXo7J4lEp30",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67cae88781fbb12539cb5fbd",
+        "published_at": "2024-10-21T14:00:44.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Monsters Attack The City",
+        "key": "3sFTC4vZ008",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67cae863aa523c748a2b55f6",
+        "published_at": "2024-08-30T14:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Giant Monster Fight",
+        "key": "Vx4kEdAluKo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67cae8bd81fbb12539cb5fc6",
+        "published_at": "2024-04-17T14:00:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Home Entertainment",
+        "key": "-nEB0oCwgxI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b26f6c60e0a2666fb016b5b",
+        "published_at": "2018-05-29T22:17:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "IMAX\u00ae TV Spot",
+        "key": "9G4-PN-3w3g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67cae94481fbb12539cb5ffa",
+        "published_at": "2018-04-11T18:05:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "AR Unleashed App",
+        "key": "j_5ecbKVE-Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "67cae915aa523c748a2b561e",
+        "published_at": "2018-03-21T19:02:59.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Us vs Them",
+        "key": "a_i8bAeyNLU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67cae8fd54783caaa3afe5bb",
+        "published_at": "2018-03-12T18:11:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "-43MBOJnVks",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ab26af00e0a261db600981d",
+        "published_at": "2018-02-13T17:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 1",
+        "key": "coOKvrsmQiI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5a0e084f92514138ea000fb1",
+        "published_at": "2017-11-16T21:15:08.000Z"
+      }
+    ]
+  }
+}

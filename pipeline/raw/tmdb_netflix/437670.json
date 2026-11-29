@@ -1,0 +1,73 @@
+{
+  "tmdb_id": "437670",
+  "video_languages": [
+    "en",
+    "de",
+    "null"
+  ],
+  "videos": {
+    "id": 437670,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Fack Ju Goehte 3 Trailer with English Subtitles",
+        "key": "NO5phXA1kfc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "66319890c616ac01251854a5",
+        "published_at": "2018-01-28T21:23:05.000Z"
+      },
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "Fack ju G\u00f6hte 3 - Making of (Deutsch)",
+        "key": "czwJvcLfcG8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "5e8e0a46629b2c701e022394",
+        "published_at": "2017-12-03T10:58:39.000Z"
+      },
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "Fack ju G\u00f6hte 3 - Trailer (Deutsch)",
+        "key": "HxkVyQnfaf0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c6047fd0e0a261de56c7299",
+        "published_at": "2017-09-23T15:00:00.000Z"
+      },
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "Fack ju G\u00f6hte 3 - Teaser (Deutsch)",
+        "key": "Jxq8SrmzhU4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "598dfaffc3a368758e018636",
+        "published_at": "2017-08-10T17:00:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Fack ju G\u00f6hte Trailer with English Subtitles",
+        "key": "p7a1h0V1AhI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5c6b60279251412fc40be7e4",
+        "published_at": "2014-04-09T05:36:50.000Z"
+      }
+    ]
+  }
+}

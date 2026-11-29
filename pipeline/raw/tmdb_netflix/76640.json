@@ -1,0 +1,144 @@
+{
+  "tmdb_id": "76640",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 76640,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'Rave Review' TV Spot",
+        "key": "9bGAR4tEm7M",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "645be1b66aa8e000e4be399f",
+        "published_at": "2013-01-18T17:42:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Redband TV Spot",
+        "key": "diFpK3xBP50",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "645be2b03fe160017225e3f5",
+        "published_at": "2013-01-18T13:05:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'Action' TV Spot",
+        "key": "_bIjD-m7210",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "645be1d777d23b0119e248bf",
+        "published_at": "2013-01-13T16:47:59.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'Sommerton Shoot Out!' TV Spot",
+        "key": "UdMP2b2t2wk",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Teaser",
+        "official": true,
+        "id": "645be2026aa8e000e4be39b5",
+        "published_at": "2013-01-10T20:14:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Red Band Trailer",
+        "key": "BS-FyAh9cv8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "645be1841b70ae00fd6cbec8",
+        "published_at": "2013-01-09T00:18:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Old",
+        "key": "h7eM3ZbJQBg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "645be241156cc7011e01ad75",
+        "published_at": "2013-01-04T19:15:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'What Would Arnold Say?' TV Spot",
+        "key": "nCfQ1GoCvSU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "645be14a77d23b0153957b95",
+        "published_at": "2013-01-03T01:58:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'Perfect Team' TV Spot",
+        "key": "bPCoiZR059g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "645be1c677d23b0119e248ba",
+        "published_at": "2013-01-02T17:43:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer #3",
+        "key": "1Z7uD2zGFpo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "645be192fe077a5cadf72f1c",
+        "published_at": "2012-12-12T17:42:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer #2",
+        "key": "_TL9KFx7IYw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "645be1776aa8e0017381c9fe",
+        "published_at": "2012-11-08T22:50:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer #1",
+        "key": "qUFGVlE1GNQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "645be16577d23b00fccc4e8f",
+        "published_at": "2012-08-17T00:27:16.000Z"
+      }
+    ]
+  }
+}

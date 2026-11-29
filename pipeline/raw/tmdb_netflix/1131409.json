@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "1131409",
+  "video_languages": [
+    "en",
+    "hi",
+    "null"
+  ],
+  "videos": {
+    "id": 1131409,
+    "results": [
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Mission Raniganj: The Great Bharat Rescue | Official Trailer | Akshay Kumar | In Cinemas 6th October",
+        "key": "QFf91hnpClI",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "652b6afff28838029ec5b15d",
+        "published_at": "2023-09-25T08:35:42.000Z"
+      },
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Mission Raniganj - The Great Bharat Rescue | Official Teaser | Akshay Kumar | In Cinemas 6th October",
+        "key": "u5W0a3Qqe7M",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "64fa28a9a84a47011d485b11",
+        "published_at": "2023-09-07T13:15:42.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "419478",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 419478,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Midnight Sun | Trailer 2 | Global Road Entertainment",
+        "key": "U8N1fKXunCg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ca1dd160e0a2679a8f83532",
+        "published_at": "2017-12-23T09:25:57.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Midnight Sun | Official Trailer | In Theaters March 23",
+        "key": "fEskVQgtwaI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5a24a88b0e0a264cbe0cf94a",
+        "published_at": "2017-12-01T18:00:06.000Z"
+      }
+    ]
+  }
+}

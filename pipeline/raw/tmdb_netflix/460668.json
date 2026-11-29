@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "460668",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 460668,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "I Feel Pretty | \"Didn't Win\" Clip | Own It Now on Digital HD, Blu Ray & DVD",
+        "key": "484cdMd9P-o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5cafcdacc3a3683c24ab4b1b",
+        "published_at": "2018-04-20T23:20:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "I Feel Pretty - 'I'm Just Learning A lot Right Now' (Official Clip) - Amy Schumer Comedy Movie HD",
+        "key": "bkcy3kxLu9w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5cafce799251412fa322fcf6",
+        "published_at": "2018-04-17T00:49:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "I Feel Pretty | \"Don't Chicken Out\" Clip | Own It Now on Digital HD, Blu Ray & DVD",
+        "key": "KpI2pn9FQps",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5cafcdda0e0a2626c8c37a97",
+        "published_at": "2018-04-05T22:05:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "I Feel Pretty | \"Full Spin\" Clip | Own It Now on Digital HD, Blu Ray & DVD",
+        "key": "poDpgCyRA4k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5cafcdd4c3a3681e7aaa87b8",
+        "published_at": "2018-04-04T22:12:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "I Feel Pretty | \"I'm Beautiful\" Clip | Own It Now on Digital HD, Blu Ray & DVD",
+        "key": "LET2vPTBUEE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5cafcddf9251412fa022e84b",
+        "published_at": "2018-04-04T21:56:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "cVx9EFK3DWE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5a7deaabc3a36817bf002a42",
+        "published_at": "2018-02-08T22:49:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official UK Trailer",
+        "key": "tYcE6joYL6o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5cafcf0bc3a3683c30ab66dc",
+        "published_at": "2018-02-08T20:38:36.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "59",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 59,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Settling the Score",
+        "key": "yJHoVkMsYeE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "682a1ae5c5a5bb50540bd557",
+        "published_at": "2025-05-17T14:15:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "I Shoulda Killed You Back in Philly",
+        "key": "tmr9JnKP8rk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6800f005e4753425efad000a",
+        "published_at": "2025-04-12T15:01:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A History of Violence (Trailer)",
+        "key": "jsEcDGKh56U",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "65fd7ea2770700014906fdbf",
+        "published_at": "2013-07-26T20:47:26.000Z"
+      }
+    ]
+  }
+}

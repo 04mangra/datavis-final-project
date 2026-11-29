@@ -1,0 +1,109 @@
+{
+  "tmdb_id": "390734",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 390734,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kingsglaive: Final Fantasy XV: The power of the ring (HD CLIP)",
+        "key": "IEtdDudNxhk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "654189319cc67b013a2ea9fa",
+        "published_at": "2021-08-07T22:00:04.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "KINGSGLAIVE FFXV \u30d5\u30a1\u30f3\u611f\u8b1d\u7279\u5225\u30e0\u30fc\u30d3\u30fc",
+        "key": "AlHR0QztA9Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "64765602cf62cd0162642700",
+        "published_at": "2017-01-01T02:59:40.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kingsglaive - Final Fantasy XV | Motion Capture & Behind the scenes",
+        "key": "Kd8ZPha3xRM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": false,
+        "id": "6541894dd7fbda00ad990fec",
+        "published_at": "2016-12-16T07:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "htnkOpknGok",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5caa19090e0a264c71f4a345",
+        "published_at": "2016-07-24T04:30:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official E3 Trailer",
+        "key": "nGl_2gYrfM0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "618158f8c7c22400939196eb",
+        "published_at": "2016-06-14T04:19:09.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u30ad\u30f3\u30b0\u30b9\u30b0\u30ec\u30a4\u30d6 \u30d5\u30a1\u30a4\u30ca\u30eb\u30d5\u30a1\u30f3\u30bf\u30b8\u30fcXV E3 2016 TRAILER\uff08\u65e5\u672c\u8a9e\u7248\uff09",
+        "key": "VdtLnY6j2WI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "577efc03c3a3684926002bb0",
+        "published_at": "2016-06-14T03:37:42.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "KINGSGLAIVE FFXV \u5287\u5834\u7279\u5831\u7b2c2\u5f3e / \u30ad\u30f3\u30b0\u30b9\u30b0\u30ec\u30a4\u30d6 \u30d5\u30a1\u30a4\u30ca\u30eb\u30d5\u30a1\u30f3\u30bf\u30b8\u30fc15",
+        "key": "j6jmpf6NV20",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "577efc249251416bee00240c",
+        "published_at": "2016-05-31T02:30:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer",
+        "key": "iP8EgMUVmwk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "56fd1cb3c3a36848280028d9",
+        "published_at": "2016-03-31T03:30:43.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "2789",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 2789,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Galaxy's Most Wanted Survivor Returns - Extended Preview",
+        "key": "fBjClIDH510",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a73aa4c70ea3f88f53ec282",
+        "published_at": "2026-08-05T17:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Chronicles of Riddick (2004) Original Trailer [FHD]",
+        "key": "6kVvQ1Rtb9k",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "68e2ec2127e1cd1285617a6e",
+        "published_at": "2024-09-19T15:34:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Just Passing Through Extended Preview",
+        "key": "p-9dJna2GDA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "636448b5a0f1a2007a30e929",
+        "published_at": "2022-11-03T14:00:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "OLe29-e0JCQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "636449499653f6007af4e1e0",
+        "published_at": "2011-04-14T00:38:26.000Z"
+      }
+    ]
+  }
+}

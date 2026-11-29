@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "709631",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 709631,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sneak Peek",
+        "key": "GMhvL7TIQIE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "65274ce8d399e6011d164751",
+        "published_at": "2023-10-11T17:00:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Clip - 'Vanished on Halloween'",
+        "key": "1RETjOdiDVs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64b6eb54ac416100c53350c3",
+        "published_at": "2023-07-18T18:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Clip - \u2018Miss Devine House Visit\u2019",
+        "key": "z3v1Ie1LgAU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64b1ecc078570e00c6d3e8b8",
+        "published_at": "2023-07-12T19:04:50.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Clip - 'He\u2019s Going in the Basement'",
+        "key": "hIIj6RC2-uk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64a064ffd5191f011cab6922",
+        "published_at": "2023-06-30T19:47:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "hGY0icwlDGY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "648a2a3ad2b209014e0bc17a",
+        "published_at": "2023-06-14T17:04:20.000Z"
+      }
+    ]
+  }
+}

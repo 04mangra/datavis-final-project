@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "1044302",
+  "video_languages": [
+    "en",
+    "tr",
+    "null"
+  ],
+  "videos": {
+    "id": 1044302,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [Subtitled]",
+        "key": "KlQo-S7TZ3I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6553314d67b61345cb4cd54f",
+        "published_at": "2023-11-14T08:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser",
+        "key": "gTmEwK02XBc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6543c68c7719d700ff8c370d",
+        "published_at": "2023-11-02T08:30:00.000Z"
+      },
+      {
+        "iso_639_1": "tr",
+        "iso_3166_1": "TR",
+        "name": "\u0130stanbul \u0130\u00e7in Son \u00c7a\u011fr\u0131 | Tarih Duyurusu | Netflix",
+        "key": "lIZuviQvuQs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "652e4ad2caef2d0139df3bc4",
+        "published_at": "2023-10-17T07:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Date Announcement",
+        "key": "fUjW77HdsGo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "652e55d7a8023600fd2cd31d",
+        "published_at": "2023-10-17T07:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "2898",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 2898,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "t2d89afgtqg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63a83a72aaec71007b2e9933",
+        "published_at": "2022-12-22T20:00:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Chris Wilkinson on As Good As It Gets",
+        "key": "XG20uvj9w3g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "533ec65cc3a3685448000cd7",
+        "published_at": "2013-02-15T08:00:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jack Nicholson winning an Oscar\u00ae for \"As Good as it Gets\"",
+        "key": "H19_nhpvsT0",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": true,
+        "id": "63d254e49f51af008a2e21d5",
+        "published_at": "2011-03-31T00:08:54.000Z"
+      }
+    ]
+  }
+}

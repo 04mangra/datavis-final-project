@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "873126",
+  "video_languages": [
+    "en",
+    "it",
+    "null"
+  ],
+  "videos": {
+    "id": 873126,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [Subtitled]",
+        "key": "mKRYPFKQdZg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63519d4e397df0007aa5a38a",
+        "published_at": "2022-10-20T10:00:00.000Z"
+      },
+      {
+        "iso_639_1": "it",
+        "iso_3166_1": "IT",
+        "name": "Il Mio Nome \u00c8 Vendetta | Trailer ufficiale | Netflix",
+        "key": "oHzFjxw7h6Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "638e40fbbd990c00cae2ab14",
+        "published_at": "2022-10-20T10:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser [Subtitled]",
+        "key": "vK_Uj1LQjt8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6324c84e226c56007cda764b",
+        "published_at": "2022-09-16T10:00:00.000Z"
+      },
+      {
+        "iso_639_1": "it",
+        "iso_3166_1": "IT",
+        "name": "Il Mio Nome \u00c8 Vendetta | Teaser Ufficiale | Netflix",
+        "key": "6NV0giuCzU4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "638e40ede942ee00a6ce5ae0",
+        "published_at": "2022-09-16T10:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "4173",
+  "video_languages": [
+    "en",
+    "it",
+    "null"
+  ],
+  "videos": {
+    "id": 4173,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Rossellini: Stromboli",
+        "key": "n1cWuVFEtsU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "61d8ed425c5cc80042368594",
+        "published_at": "2016-05-05T18:48:24.000Z"
+      }
+    ]
+  }
+}

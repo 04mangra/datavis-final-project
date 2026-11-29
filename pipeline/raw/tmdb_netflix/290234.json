@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "290234",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 290234,
+    "results": [
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u5287\u5834\u7248 ATARU THE FIRST LOVE\uff06THE LAST KILL",
+        "key": "RW7WBUAMOMo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62e08b63e9da691496f3fbb0",
+        "published_at": "2021-07-13T08:58:33.000Z"
+      }
+    ]
+  }
+}

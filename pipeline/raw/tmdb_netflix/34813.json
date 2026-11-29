@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "34813",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 34813,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Betrayed And Captured",
+        "key": "6SmJ4Ws7ccA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67b25e8c5aca5a71d29fc4dc",
+        "published_at": "2025-02-10T15:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Losers - Trailer",
+        "key": "OmFTjvdrfyY",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "594dbed4925141315502e5cd",
+        "published_at": "2012-01-25T19:25:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jensen's Dating Tips",
+        "key": "sdZJ4T9QeNk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "67b25f4ea40d04bc939fa178",
+        "published_at": "2010-04-21T19:20:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot # 1",
+        "key": "h-ujxXYX_0M",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "67b25ece5aca5a71d29fc50f",
+        "published_at": "2010-04-17T00:06:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "HvuFYc5ucgo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "67b25efc6510be227fe0f286",
+        "published_at": "2010-02-25T19:17:06.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "927855",
+  "video_languages": [
+    "en",
+    "tr",
+    "null"
+  ],
+  "videos": {
+    "id": 927855,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Demet \u00d6zdemir - \u015e\u00fckr\u00fc \u00d6zy\u0131ld\u0131z - A\u015fk Taktikleri / Love Tactics",
+        "key": "ExfET5C8dFg",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "61f166b0df294500434b3d42",
+        "published_at": "2022-01-16T00:41:27.000Z"
+      }
+    ]
+  }
+}

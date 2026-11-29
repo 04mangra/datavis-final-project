@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "457837",
+  "video_languages": [
+    "en",
+    "zh",
+    "null"
+  ],
+  "videos": {
+    "id": 457837,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "BROTHERHOOD OF BLADES 2 official movie trailer",
+        "key": "JB7Q290d8ck",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "591ac42d925141572306ab41",
+        "published_at": "2017-04-26T00:16:28.000Z"
+      }
+    ]
+  }
+}

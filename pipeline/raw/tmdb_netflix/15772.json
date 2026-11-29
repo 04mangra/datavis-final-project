@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "15772",
+  "video_languages": [
+    "en",
+    "hi",
+    "null"
+  ],
+  "videos": {
+    "id": 15772,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "D1eE-lCKcxI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "59f1e89a9251416ad0033626",
+        "published_at": "2012-09-04T14:50:05.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "9509",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9509,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Man on Fire | #TBT Trailer | 20th Century FOX",
+        "key": "eDDh50B6kA4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5a4295cb9251411f4f0519f8",
+        "published_at": "2015-04-23T22:30:59.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "291805",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 291805,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\u201cFight\u201d",
+        "key": "fkhNUDh1PP4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5f2e76a00c0b380035dd2c07",
+        "published_at": "2016-05-20T16:28:47.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\u201cTrust\u201d",
+        "key": "lqKtT9JgIAs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5f2e76795c32470038853af6",
+        "published_at": "2016-05-13T17:00:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\u201cThe Eye\u201d",
+        "key": "3yfW2LAZTCk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5f2e764e5c3247003583742e",
+        "published_at": "2016-05-05T16:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer \u2013 \u201cReappearing\u201d",
+        "key": "JzZh8kJJwe4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f2e75cf5c3247003683daec",
+        "published_at": "2016-03-16T16:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official International Trailer",
+        "key": "AuEjHzOIgBE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f2e75fbf48b340036af09c2",
+        "published_at": "2016-03-16T14:12:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer",
+        "key": "b306jk-C5rE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5f2e75a66e938a0038b4f621",
+        "published_at": "2015-11-19T18:00:01.000Z"
+      }
+    ]
+  }
+}

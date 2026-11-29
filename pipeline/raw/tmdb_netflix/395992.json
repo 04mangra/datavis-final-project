@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "395992",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 395992,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LIFE - Found On Mars (In Theaters March 24)",
+        "key": "Heiy3mP9IIM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58ba7a9b925141606f01d448",
+        "published_at": "2017-02-17T17:48:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LIFE - Official Trailer #2 (HD)",
+        "key": "cuA-xqBw4jE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58ba7a1cc3a368668f0186ec",
+        "published_at": "2017-02-05T19:45:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LIFE - Official Trailer (In Theaters March 24)",
+        "key": "6Eey3D-Lybk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58ba7a77925141606f01d41e",
+        "published_at": "2017-02-04T18:53:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LIFE - Official Trailer (HD)",
+        "key": "LeLsJfGmY_Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58ba7a3bc3a368664d01c391",
+        "published_at": "2016-10-31T01:22:01.000Z"
+      }
+    ]
+  }
+}

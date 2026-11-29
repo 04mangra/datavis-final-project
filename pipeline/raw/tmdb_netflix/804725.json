@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "804725",
+  "video_languages": [
+    "en",
+    "zh",
+    "null"
+  ],
+  "videos": {
+    "id": 804725,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Someday or One Day: The Movie | TRAILER 1 | Alice Ke, Greg Han",
+        "key": "GcfdP2WSK6w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "66a6d3c0a59c289045daf8e8",
+        "published_at": "2023-04-22T13:54:20.000Z"
+      },
+      {
+        "iso_639_1": "zh",
+        "iso_3166_1": "CN",
+        "name": "Someday Or One Day Ultimate Trailer | \u300a\u60f3\u89c1\u4f60\u300b\u7ec8\u6781\u9884\u544a\u7247",
+        "key": "f49C3hUwrpc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6454c7b0c044290143e424fc",
+        "published_at": "2023-01-09T05:57:08.000Z"
+      },
+      {
+        "iso_639_1": "zh",
+        "iso_3166_1": "CN",
+        "name": "Someday Or One Day International Second Trailer | \u300a\u60f3\u89c1\u4f60\u300b\u60ac\u7591\u9884\u544a",
+        "key": "JDQ9kp5PKLU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6454c7a287a27a0138a73b80",
+        "published_at": "2023-01-05T05:46:35.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "346709",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 346709,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "HlicR75YXEE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f37c6b311c066003539dfc7",
+        "published_at": "2019-10-22T16:54:30.000Z"
+      }
+    ]
+  }
+}

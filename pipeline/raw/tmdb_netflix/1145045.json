@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1145045",
+  "video_languages": [
+    "en",
+    "tr",
+    "null"
+  ],
+  "videos": {
+    "id": 1145045,
+    "results": [
+      {
+        "iso_639_1": "tr",
+        "iso_3166_1": "TR",
+        "name": "Adalet - Fragman (23 Haziran'da Sinemalarda!)",
+        "key": "D0MUl8IjdJ0",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "649aaf60fed597010b0c4869",
+        "published_at": "2023-06-13T09:21:33.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "27581",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 27581,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE OTHER GUYS \u2013 First 10 Minutes of the Movie!",
+        "key": "uTwmc1XKO0g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65b147632790bf0193567c84",
+        "published_at": "2020-04-24T00:38:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Other Guys clip 'If I Were a Lion'",
+        "key": "mfuMdqTfJuU",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Clip",
+        "official": true,
+        "id": "65b147752fe2fa01503ccc7a",
+        "published_at": "2010-09-13T16:26:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Other Guys clip 'Work Your Mouth'",
+        "key": "zJsF0AH1KlA",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Clip",
+        "official": true,
+        "id": "65b147a72fe2fa01933d20c7",
+        "published_at": "2010-09-13T16:25:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Watch the Official THE OTHER GUYS Trailer in HD",
+        "key": "D6WOoUG1eNo",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec68ac3a3685448003afd",
+        "published_at": "2010-04-12T22:37:52.000Z"
+      }
+    ]
+  }
+}

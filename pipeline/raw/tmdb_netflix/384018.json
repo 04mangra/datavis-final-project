@@ -1,0 +1,180 @@
+{
+  "tmdb_id": "384018",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 384018,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Has The Rock Met His Match? - Extended Preview",
+        "key": "HhqGx24Ga9Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6aecda4424dad16b211b0cf8",
+        "published_at": "2026-11-04T18:00:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Hallway Showdown - Extended Preview",
+        "key": "R6fKa2B1O3c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69bf07d60241a0b8f64feb83",
+        "published_at": "2026-03-12T18:00:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Defeating Brixton",
+        "key": "NXEJEQoXZyM",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "687587c66759d877e17cefc1",
+        "published_at": "2025-07-14T17:15:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Hooking a Helicopter to a Truck",
+        "key": "KJAPM3unIqA",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "681fe038b3ef0ec980863ac6",
+        "published_at": "2025-05-09T13:00:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Destructive Pursuit Through Factory",
+        "key": "P8QhRzUC7vw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6791e9f1405bd78b7f46f55a",
+        "published_at": "2025-01-22T14:00:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Cyborg Motorcycle Chase in 4K HDR",
+        "key": "KtjRssd0rR0",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "66a2a5522b12b2cc736124cc",
+        "published_at": "2024-07-25T15:00:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Iconic Corridor Fight Scene - Extended Preview",
+        "key": "gclPRvQen2w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65aee693f8aee800eaa7c0a2",
+        "published_at": "2024-01-12T17:00:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Ambush",
+        "key": "KHTo9Ee64lY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "651b2af374507d01395a9516",
+        "published_at": "2023-10-02T13:00:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Shock to The System - Extended Preview",
+        "key": "XbqAHN23PaQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62fe8fb435818f007f17ee42",
+        "published_at": "2022-08-18T19:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Hobbs vs. Hattie",
+        "key": "jK3cLbdw_DM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a2c495637653fc95341e9bf",
+        "published_at": "2019-10-11T14:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Elevator Action",
+        "key": "940zZ45Ldoc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "60f3d9e9f5f1c50073e30c4a",
+        "published_at": "2019-10-07T22:00:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Final Trailer",
+        "key": "b736ZM_KfEk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d16c00905a533001e7c69dd",
+        "published_at": "2019-06-28T15:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer #2",
+        "key": "HZ7PAyCDwEg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5cbb2b460e0a2641edef37e0",
+        "published_at": "2019-04-18T12:00:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "9SA7FaKxZVI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c54548b0e0a2612ccd3d25f",
+        "published_at": "2019-02-01T14:00:05.000Z"
+      }
+    ]
+  }
+}

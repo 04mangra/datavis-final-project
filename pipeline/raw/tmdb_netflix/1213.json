@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "1213",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1213,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Talented Mr. Ripley - Trailer",
+        "key": "Ylc5ToQoLg0",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec657c3a3685448000779",
+        "published_at": "2013-05-17T02:58:09.000Z"
+      }
+    ]
+  }
+}

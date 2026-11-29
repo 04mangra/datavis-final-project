@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "1045385",
+  "video_languages": [
+    "en",
+    "te",
+    "null"
+  ],
+  "videos": {
+    "id": 1045385,
+    "results": [
+      {
+        "iso_639_1": "te",
+        "iso_3166_1": "IN",
+        "name": "Miss Shetty Mr Polishetty (Telugu) Trailer | Anushka Shetty | Naveen Polishetty | Mahesh Babu P",
+        "key": "2yuGHIaALVw",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "64eaea2de894a6010121d5bf",
+        "published_at": "2023-08-22T10:30:04.000Z"
+      },
+      {
+        "iso_639_1": "te",
+        "iso_3166_1": "IN",
+        "name": "Miss Shetty Mr Polishetty Telugu Trailer | Anushka Shetty | Naveen Polishetty | Mahesh Babu P",
+        "key": "HcAjTg8fpOM",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "64eae9aac613ce012cc5f17e",
+        "published_at": "2023-08-21T13:00:25.000Z"
+      },
+      {
+        "iso_639_1": "te",
+        "iso_3166_1": "IN",
+        "name": "Miss Shetty Mr Polishetty (Telugu) Teaser | Anushka Shetty | Naveen Polishetty | Mahesh Babu P",
+        "key": "DoTkzj3wiHE",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "644e7015af58cb046b11fbf6",
+        "published_at": "2023-04-29T15:00:15.000Z"
+      }
+    ]
+  }
+}

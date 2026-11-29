@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "305470",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 305470,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "All-Star Trailer",
+        "key": "oFkulzWMotY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58ba5958925141607b01957b",
+        "published_at": "2017-02-17T18:58:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer \u2013 It\u2019s Morphin Time!",
+        "key": "5kIe6UZHSXw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58ba5947c3a368668f0159e5",
+        "published_at": "2017-01-19T12:54:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer \u2013 \u2018Discover The Power\u2019",
+        "key": "Q-C4qqsgs8w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58ba596dc3a36866b70189e5",
+        "published_at": "2016-10-08T14:20:16.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "487680",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 487680,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "10 Minute Preview",
+        "key": "RcTcdyQ3dMk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "615f96e7c8a2d40043ca9681",
+        "published_at": "2020-02-17T12:44:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "ue_NxLRGeOw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5cf0fb1b0e0a264876ca3aef",
+        "published_at": "2019-05-31T00:16:40.000Z"
+      }
+    ]
+  }
+}

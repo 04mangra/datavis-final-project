@@ -1,0 +1,180 @@
+{
+  "tmdb_id": "535581",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 535581,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Moment the Zombies Completely Take Over the Town",
+        "key": "wdUVR2UAt6k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a93f246e84b38d83a9b8ee9",
+        "published_at": "2026-08-28T21:00:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Some Lost Travelers Check In To the Motel",
+        "key": "IfcWvAxCE5w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a93f28ed02d9263fadd159f",
+        "published_at": "2026-08-27T21:00:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Zelda and the Zombies' First Appearance",
+        "key": "kBI5LXZBMQs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a93f2591dfd889e005ae2e2",
+        "published_at": "2026-08-26T21:00:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Zelda Takes Down Zombies with a Sword",
+        "key": "qF7EWqD9PyM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6840c3c30b8cc35aca7f5221",
+        "published_at": "2025-06-04T21:01:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "How to Kill a Zombie",
+        "key": "gFECLr6WIL4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "668ff05e675193f39edfa1ed",
+        "published_at": "2024-06-29T16:00:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Zoe Appreciates Film Knowledge",
+        "key": "mHeg6lxOB-E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64f9dffcdc1cb4013d0dcad7",
+        "published_at": "2023-09-06T20:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bill Murray and Adam Diver Prep For A Zombie Attack",
+        "key": "YPBT6zQV6zc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "659819beea37e006fa4dbee6",
+        "published_at": "2021-10-09T14:00:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Own it now on Blu-ray, DVD & Digital",
+        "key": "f7C5F4s2UAM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "668fefb36bbeb2da27a7a1b6",
+        "published_at": "2019-09-10T21:00:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Irish Restricted Trailer",
+        "key": "CeWfxvHmNTI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "668fef59911593c839e6a5e1",
+        "published_at": "2019-06-25T14:04:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Restricted Trailer",
+        "key": "2f28CzL6WUw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d6adc24549dda00127db6d3",
+        "published_at": "2019-05-14T19:00:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sturgill Simpson Clip",
+        "key": "xW9chtDI9Jc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "659819d4ea37e007534d52f8",
+        "published_at": "2019-05-13T18:56:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"I Doubt It\" Clip",
+        "key": "bqhcRsKcaSA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "659819c9ea37e007534d52f0",
+        "published_at": "2019-05-10T18:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"How To Survive A Zombie Apocalypse\"",
+        "key": "W9ypKLlKkLY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "659819f760c51d32ed9787c0",
+        "published_at": "2019-05-08T16:55:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "bs5ZOcU6Bnw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ca22c40c3a368704b808c86",
+        "published_at": "2019-04-01T15:00:18.000Z"
+      }
+    ]
+  }
+}

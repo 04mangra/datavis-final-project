@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "1001835",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1001835,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "-5rdRvkG-gQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62d6ddd4e6d3cc0055c51c30",
+        "published_at": "2022-07-19T16:25:15.000Z"
+      }
+    ]
+  }
+}

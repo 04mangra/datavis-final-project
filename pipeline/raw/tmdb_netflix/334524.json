@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "334524",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 334524,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "GOLD- Official Trailer- In cinemas now",
+        "key": "VXSrDNFG8Xw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "642880fd9cc67b05796b6a79",
+        "published_at": "2016-12-16T10:09:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Gold Official Trailer 1 (2016) - Matthew McConaughey Movie",
+        "key": "gdLXPv5NsA4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "66f5c2bee1ba10339cd5d98b",
+        "published_at": "2016-09-08T15:21:38.000Z"
+      }
+    ]
+  }
+}

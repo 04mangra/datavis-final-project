@@ -1,0 +1,85 @@
+{
+  "tmdb_id": "1098110",
+  "video_languages": [
+    "en",
+    "de",
+    "null"
+  ],
+  "videos": {
+    "id": 1098110,
+    "results": [
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "Making-Of",
+        "key": "GIhD043I8VA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "64798be90e29a200a65f8254",
+        "published_at": "2023-05-28T08:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Special Trailer [Subtitled]",
+        "key": "mqNzrsUerYw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "644c5e20336e0104c3739b40",
+        "published_at": "2023-04-28T16:00:38.000Z"
+      },
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "Sondertrailer",
+        "key": "PKzxxKMR0Wg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6450c51593bd6900e5fe5092",
+        "published_at": "2023-04-28T10:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [Subtitled]",
+        "key": "eDsrUYd2VbE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6437205c945d360077bfcf02",
+        "published_at": "2023-04-12T08:00:00.000Z"
+      },
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "Offizieller Trailer",
+        "key": "grN3Dx1UoG4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64380498ab68490103361609",
+        "published_at": "2023-04-12T08:00:00.000Z"
+      },
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "Offizieller Teaser",
+        "key": "OdUFPaQsxi0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6421433e8d22fc00cc0f462b",
+        "published_at": "2023-03-23T11:00:00.000Z"
+      }
+    ]
+  }
+}

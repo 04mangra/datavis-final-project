@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "413882",
+  "video_languages": [
+    "en",
+    "hi",
+    "null"
+  ],
+  "videos": {
+    "id": 413882,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "HLdbAdya2po",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58a49089c3a3686cbc006702",
+        "published_at": "2016-12-12T05:30:22.000Z"
+      }
+    ]
+  }
+}

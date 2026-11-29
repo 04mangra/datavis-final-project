@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "906221",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 906221,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "I Know You",
+        "key": "pGK6G9nMtwA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64667c8e33a37600e679689a",
+        "published_at": "2023-05-12T16:00:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Magic Mike's New Moves Behind The Scenes",
+        "key": "g2BnQLAisFc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "643f27afb0ba7e02fc12bd94",
+        "published_at": "2023-04-18T14:00:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Edna Expanded Deleted Scene",
+        "key": "iGTFiGm2vJg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6435d246945d36009aa2eec2",
+        "published_at": "2023-03-31T14:00:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ready to Transform",
+        "key": "F5lljy7JBBM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6413490b532acb00b86fc4e9",
+        "published_at": "2023-03-13T16:00:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Movie Preview",
+        "key": "IJsiX3z9WvM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63fea5b89653f600817ea2c1",
+        "published_at": "2023-02-28T15:00:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Eager to Please",
+        "key": "nbuEqqWTAZM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63fea5a17a4ee700863978e4",
+        "published_at": "2023-02-27T15:00:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "pBIGdw-BRxw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6373c721ca4f67007fc46b1f",
+        "published_at": "2022-11-15T17:00:39.000Z"
+      }
+    ]
+  }
+}

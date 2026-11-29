@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "429977",
+  "video_languages": [
+    "en",
+    "de",
+    "null"
+  ],
+  "videos": {
+    "id": 429977,
+    "results": [
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "HOT DOG - Trailer #1 Deutsch HD German (2018)",
+        "key": "lyrSOoY2ja8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b6df09f9251410341057c76",
+        "published_at": "2017-09-01T14:56:03.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "2259",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 2259,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The House of the Spirits (1993) - Trailer",
+        "key": "XGjmJSPzEfw",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "69f90930aad0cf03d5ea006b",
+        "published_at": "2023-05-04T20:43:36.000Z"
+      }
+    ]
+  }
+}

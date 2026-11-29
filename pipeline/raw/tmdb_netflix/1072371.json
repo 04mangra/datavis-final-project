@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "1072371",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1072371,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "UK Trailer",
+        "key": "ptlS4hmrDyE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "65538aaed4fe0400fe05432b",
+        "published_at": "2023-11-14T13:36:57.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": ":15 Cutdown",
+        "key": "fgxp34qNg_0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "655613bcb5400214d82bb647",
+        "published_at": "2023-09-12T14:35:50.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": ":30 Cutdown",
+        "key": "7N1CedTGO6A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "655613b1d051d900e329a02f",
+        "published_at": "2023-09-12T14:35:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Clip - He's Very Friendly",
+        "key": "8GiC2xy8aRo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "650bfd76f92532014d2aef8b",
+        "published_at": "2023-08-10T18:14:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Clip - His Name is Jules",
+        "key": "yU9eFI-bvIo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "650bfd5b44ea5400c631bb80",
+        "published_at": "2023-08-08T17:11:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "House Tour",
+        "key": "utxFQjrM1QI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "650bfd31f9253200ade07199",
+        "published_at": "2023-07-27T17:40:44.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "0nrYm9Shbcs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64ac67a28a0e9b013afd03a4",
+        "published_at": "2023-07-10T16:32:42.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "1070885",
+  "video_languages": [
+    "en",
+    "tl",
+    "null"
+  ],
+  "videos": {
+    "id": 1070885,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Hello, Universe! | Official Trailer 2 | Now showing in cinemas nationwide",
+        "key": "Cw2pd9xCzlk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6447708035818f04e8f8ed1a",
+        "published_at": "2023-01-27T12:30:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Hello, Universe Official Trailer | Janno Gibbs | January 25 In Cinemas",
+        "key": "9kAa7FlYi5k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "63b8ec3cae6f0900bd1d6603",
+        "published_at": "2023-01-04T11:00:07.000Z"
+      }
+    ]
+  }
+}

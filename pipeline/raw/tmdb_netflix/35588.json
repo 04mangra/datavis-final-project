@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "35588",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 35588,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Geronimo: An American Legend (1993) ORIGINAL TRAILER [HD 1080p]",
+        "key": "v4alqybzcic",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62e8480e1c09fb0060014d70",
+        "published_at": "2019-02-16T22:45:01.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "tmdb_id": "533444",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 533444,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Kind\" TV Spot",
+        "key": "b2o5u8L56uU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6600432d378062017c3adaa7",
+        "published_at": "2020-01-03T14:13:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Together\" TV Spot",
+        "key": "wyFMk0lU_kg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "660043271b1f3c01639852da",
+        "published_at": "2020-01-03T14:08:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Everything\" TV Spot",
+        "key": "mH0lQsucrsA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "66004336197de40163174bbc",
+        "published_at": "2020-01-03T14:01:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Waves Q&A with Trey Edward Shults, Kelvin Harrison Jr., Alexa Demie & Ren\u00e9e Elise Goldsberry",
+        "key": "CHZHuPXeSes",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65982199726fb12cecab2924",
+        "published_at": "2019-11-14T22:51:57.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Academy Conversations: Waves",
+        "key": "Lp4v2g05nx4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6598219060c51d6e339787c6",
+        "published_at": "2019-11-13T02:25:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "WAVES w/ director Trey Edward Shults and Yen Tan",
+        "key": "fDbwrQfZbbI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6642b4bfa8207f6668db4637",
+        "published_at": "2019-11-04T21:02:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "EhnNf9PDCUs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5db84b712d37210015e9706d",
+        "published_at": "2019-10-29T12:59:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "WAVES Cast and Crew Q&A",
+        "key": "lukxlMZgD8k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65982188a698cf745c439ff0",
+        "published_at": "2019-09-11T14:54:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "V5z3cr8AB5g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d7108ec84448e781f292d41",
+        "published_at": "2019-09-05T13:00:05.000Z"
+      }
+    ]
+  }
+}

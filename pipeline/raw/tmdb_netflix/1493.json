@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "1493",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1493,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clip",
+        "key": "V9i2-DFu9Ho",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "66315d804c25920127c904a2",
+        "published_at": "2024-04-28T11:00:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Movie Preview",
+        "key": "q2nfIiO-ARk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65cd60b33123450147b9e83d",
+        "published_at": "2021-03-12T18:59:51.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Agent Gracie Hart",
+        "key": "9hV6G4ZpOlM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65cd6132b046050145d99115",
+        "published_at": "2021-03-10T18:59:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Theatrical Trailer",
+        "key": "MSXZJDuNwJE",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "65cd619defcea9017ca9ba02",
+        "published_at": "2015-07-24T19:29:46.000Z"
+      }
+    ]
+  }
+}

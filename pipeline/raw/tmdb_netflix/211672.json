@@ -1,0 +1,144 @@
+{
+  "tmdb_id": "211672",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 211672,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Minions Steal The Show - Extended Preview",
+        "key": "G0_5XhQ2IUk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a40532c1b890044938b383c",
+        "published_at": "2026-06-27T17:00:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kevin, Stuart & Bob Set Out On Their Next Adventure - Extended Preview",
+        "key": "GcBjWj3Lw3c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "693757fb05c5e584d2eb1971",
+        "published_at": "2025-12-06T18:00:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Going Behind The Goggles - Bonus Feature",
+        "key": "GJXxtpbSYcE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "668b66f486bfea7462862d9c",
+        "published_at": "2024-07-07T16:00:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kevin, Stuart & Bob Find a New Master Extended Preview",
+        "key": "QS51gTBSFfQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6555189fac4161013b4aa7a5",
+        "published_at": "2023-11-06T14:00:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Celebrities Behind The Voices",
+        "key": "d9vjOrV0wsY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "65221171ea84c700aeee185d",
+        "published_at": "2023-10-07T16:00:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Behind the Goggles",
+        "key": "PWef6jJHFIM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "62cd5a4b498bc21e7380f330",
+        "published_at": "2022-07-11T16:00:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Minions 1 - Opening Titles",
+        "key": "XMys2zAWP9k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "6a804a62ec4b2b225e39409e",
+        "published_at": "2019-02-02T14:38:44.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 3",
+        "key": "Wfql_DoHRKc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571b7752c3a368525f0058ad",
+        "published_at": "2015-05-14T15:59:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "jc86EFjLFV4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571b76d8c3a36864e00025a0",
+        "published_at": "2015-02-04T01:02:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Super Fans Spot",
+        "key": "joRSujsHoks",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67e9ecd9700a6a94c6e56f5e",
+        "published_at": "2015-01-28T20:02:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "P9-FCC6I7u0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571b7736c3a368243400130f",
+        "published_at": "2014-11-04T01:35:01.000Z"
+      }
+    ]
+  }
+}

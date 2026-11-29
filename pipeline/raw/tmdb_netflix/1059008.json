@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1059008",
+  "video_languages": [
+    "en",
+    "ms",
+    "null"
+  ],
+  "videos": {
+    "id": 1059008,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "ZAARA \ud83c\udfac AKAN DATANG DIPAWAGAM 29 DECEMBER 2022 (Datuk Ac Mizal, Kamal Adli, Atikah Suhaimi)",
+        "key": "XQ30P9pNqMA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "63920a90957ce500e4aa9fa6",
+        "published_at": "2022-12-05T06:19:13.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "552269",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 552269,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer #2",
+        "key": "UQha8k2eB2s",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "60ef35b623be4600244e8392",
+        "published_at": "2021-07-14T14:59:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "Q9hNIzP6ycM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "60ccc7bbe786870058822733",
+        "published_at": "2021-06-18T13:00:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TIFF 2020 Q&A",
+        "key": "WyItNyc_qHo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65b6614d58efd30163cb42a8",
+        "published_at": "2020-09-16T22:59:28.000Z"
+      }
+    ]
+  }
+}

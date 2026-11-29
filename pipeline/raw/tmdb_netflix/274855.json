@@ -1,0 +1,168 @@
+{
+  "tmdb_id": "274855",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 274855,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Start Of The Storm",
+        "key": "SaLcCmetlGM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67a112cb716bfd74ece2b42e",
+        "published_at": "2025-02-03T15:00:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Movie Preview",
+        "key": "tUmXSOTTDVM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67a113a5716bfd74ece2b4a5",
+        "published_at": "2020-06-13T17:59:54.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Gerard Butler",
+        "key": "HDASfaPuKV4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67a1157f605fa0d50002e9a7",
+        "published_at": "2017-10-17T16:39:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Taxi Prank",
+        "key": "Wy-teEFnHLQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "67a113e46b9f666a9902e97b",
+        "published_at": "2017-10-16T12:59:56.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "IMAX\u00ae Exclusive TV Spot",
+        "key": "zqx1a6K1x6s",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67a11554605fa0d50002e99c",
+        "published_at": "2017-10-12T16:46:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Conspiracy",
+        "key": "ghqt1X_rEN0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67a1140e716bfd74ece2b4dc",
+        "published_at": "2017-10-09T11:24:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Control",
+        "key": "w1QSI0CFEWU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "67a1134f69038ddb47e2b3b8",
+        "published_at": "2017-09-26T17:04:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Power",
+        "key": "s49UyKqh2so",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67a114646b609118d1264550",
+        "published_at": "2017-09-26T10:47:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "EuOlYPSEzSc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "595e5ec7c3a36828a109a85a",
+        "published_at": "2017-07-06T15:58:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "VnmPUW1lAKw",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "5963e1ce92514121f00dee1f",
+        "published_at": "2017-03-08T22:55:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser",
+        "key": "Qz8cjvKJLuw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5963e0ea92514122510dac6c",
+        "published_at": "2017-03-08T16:00:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Geostorm - Official Teaser - Warner Bros. UK",
+        "key": "lI_Yau69onQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5963e10b9251415a400cbcfa",
+        "published_at": "2017-03-08T14:00:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer Tease",
+        "key": "mNGuhbPRDJo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67a114bba74d8ee23b26a1f3",
+        "published_at": "2017-03-07T17:01:14.000Z"
+      }
+    ]
+  }
+}

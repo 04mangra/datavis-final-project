@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "109421",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 109421,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "20\" TV Spot",
+        "key": "9jF5xs6tkOQ",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Teaser",
+        "official": true,
+        "id": "679bbb964ebc991ea4bd8f7e",
+        "published_at": "2013-07-29T08:09:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer #3",
+        "key": "uhB5PdcB2OI",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "58fe7a4b9251414d65000cca",
+        "published_at": "2013-01-31T06:59:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Live Cast Q&A",
+        "key": "wZkfTPEGgu0",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Featurette",
+        "official": true,
+        "id": "679bba66900525249afbdfa8",
+        "published_at": "2013-01-26T00:19:51.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "UK Trailer",
+        "key": "_I7KJ-JnWAI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "679bbaba900525249afbdfba",
+        "published_at": "2013-01-24T15:58:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer #2",
+        "key": "Qb7dv56xcM8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58fe7a72c3a3680aec000d35",
+        "published_at": "2013-01-16T22:42:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "v2IT8Vt-PVc",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "58fe7b9f9251414d2f000f40",
+        "published_at": "2012-12-03T01:38:31.000Z"
+      }
+    ]
+  }
+}

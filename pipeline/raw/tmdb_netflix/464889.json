@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "464889",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 464889,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sniper: Ultimate Kill Trailer - Available on Blu-ray & Digital 10/3",
+        "key": "ZKBlKsx4N38",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "59d79d27925141252c010557",
+        "published_at": "2017-07-31T22:25:06.000Z"
+      }
+    ]
+  }
+}

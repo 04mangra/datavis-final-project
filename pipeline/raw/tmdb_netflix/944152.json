@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "944152",
+  "video_languages": [
+    "en",
+    "tr",
+    "null"
+  ],
+  "videos": {
+    "id": 944152,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer #2 [Subtitled]",
+        "key": "zeT_axC96Ec",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6438fb28c2679600bde79b85",
+        "published_at": "2023-04-14T07:00:00.000Z"
+      },
+      {
+        "iso_639_1": "tr",
+        "iso_3166_1": "TR",
+        "name": "Bo\u011fa Bo\u011fa | 2. Resmi Fragman | Netflix",
+        "key": "jnl0oGAyYbA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "643c4f57a0f1a2050fd62bcc",
+        "published_at": "2023-04-14T07:00:00.000Z"
+      },
+      {
+        "iso_639_1": "tr",
+        "iso_3166_1": "TR",
+        "name": "Bo\u011fa Bo\u011fa | Resmi Fragman | Netflix",
+        "key": "PPZs8H5W1Ko",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "641ac887d75bd6008fc58900",
+        "published_at": "2023-03-22T08:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [Subtitled]",
+        "key": "D3A9wFAIhac",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "641c0ac1d75bd62436efe599",
+        "published_at": "2023-03-22T08:00:00.000Z"
+      }
+    ]
+  }
+}

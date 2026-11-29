@@ -1,0 +1,168 @@
+{
+  "tmdb_id": "42888",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 42888,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "George's Sweetest Moments",
+        "key": "o0jlUobm1EQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "64368979fd4f800077d38a7d",
+        "published_at": "2023-04-06T15:00:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Lisa Realizes Her Love For George",
+        "key": "d4CUv0XVjWI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "643689fd9ac535009d381583",
+        "published_at": "2021-11-23T15:59:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "George Confesses His Feelings For Lisa...With Play-Doh",
+        "key": "aa3eTgjmeB0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64368a0a945d3601021bad45",
+        "published_at": "2021-11-22T16:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "George And Lisa's Bus Stop Chat",
+        "key": "q7ppOEtGEvk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "643689eb9ac53500e366158c",
+        "published_at": "2021-11-20T15:30:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Tipsy Evening",
+        "key": "6O1iKI9govM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6436896b1f748b00f44877e3",
+        "published_at": "2021-11-19T16:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Lisa Bumps Into A Stressed Out George",
+        "key": "3XvehurMnXM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6436898b946318012638cc0c",
+        "published_at": "2021-11-18T16:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Disastrous Lunch Date",
+        "key": "kFh6rCmvr4E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64368961945d3600dfc85fc9",
+        "published_at": "2021-11-16T16:00:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "How Do You Know Official Trailer #1 - (2010) HD",
+        "key": "8u_gSd9eIO8",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec6a0c3a3685448004e43",
+        "published_at": "2011-06-16T11:36:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bloopers Reel",
+        "key": "Mb1h5wNXqbU",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Bloopers",
+        "official": true,
+        "id": "64368a81945d3600dfc86030",
+        "published_at": "2010-12-10T01:26:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot #2",
+        "key": "X_XjEEfenAc",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "64368b9d946318009a2e2f25",
+        "published_at": "2010-12-01T22:03:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot",
+        "key": "OZ3IoDbsCjo",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "64368b5b94631801032a9637",
+        "published_at": "2010-12-01T22:01:41.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "In Luck",
+        "key": "haaYcEEGs2w",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "64368b2afd4f8000f2762288",
+        "published_at": "2010-11-17T22:49:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "bS7CmZdhwmQ",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c957110925141730076cd26",
+        "published_at": "2010-08-13T23:08:09.000Z"
+      }
+    ]
+  }
+}

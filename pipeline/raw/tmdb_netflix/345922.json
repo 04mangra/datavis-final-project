@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "345922",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 345922,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Everyone Cheer\" TV Spot",
+        "key": "s6pEbzqDXcg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58bdf1cbc3a3680d6800619e",
+        "published_at": "2017-02-08T21:21:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Red Band Trailer",
+        "key": "NXIzrcHduAw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58bdf17bc3a368668f04765f",
+        "published_at": "2017-02-01T20:01:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer #2",
+        "key": "6YVBj2o_3mg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58bdf196c3a3680db1006893",
+        "published_at": "2016-12-06T00:29:47.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "9aIzXYo6VCE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "57e37f81c3a3682c5c000863",
+        "published_at": "2016-09-22T03:00:19.000Z"
+      }
+    ]
+  }
+}

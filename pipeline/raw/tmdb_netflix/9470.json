@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "9470",
+  "video_languages": [
+    "en",
+    "cn",
+    "null"
+  ],
+  "videos": {
+    "id": 9470,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Beginning of the Pigsty Alley Fight Sequence (Scene)",
+        "key": "bcmQtmWjIdg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "680a87e3778b4626739d1a79",
+        "published_at": "2025-04-23T19:00:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Landlady Chases Down Sing After Having Knives Throw at Him (Scene)",
+        "key": "dXwe50x2K00",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "680a8f5c271ecb3ae08a2ec2",
+        "published_at": "2025-04-22T19:00:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kung Fu Hustle: The Landlady and the Landlord vs the Beast",
+        "key": "gCuoVMmes4c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "6455e384daf57c013690eea7",
+        "published_at": "2022-07-19T12:00:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kung Fu Hustle - Trailer",
+        "key": "-m3IB7N_PRk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "592ca6b79251417c1b002951",
+        "published_at": "2011-11-03T23:14:54.000Z"
+      }
+    ]
+  }
+}

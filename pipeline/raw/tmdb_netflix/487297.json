@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "487297",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 487297,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "What Men Want (2019) - Red Band Trailer - Paramount Pictures",
+        "key": "oIrQ7q0xdVc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c1f022b0e0a264ddbebbd33",
+        "published_at": "2018-11-23T14:00:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "What Men Want (2019) - Official Trailer - Paramount Pictures",
+        "key": "HeoLiTirRp4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b74cfcbc3a36875450063c7",
+        "published_at": "2018-08-14T13:00:02.000Z"
+      }
+    ]
+  }
+}

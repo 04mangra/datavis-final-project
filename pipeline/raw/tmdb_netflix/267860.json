@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "267860",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 267860,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Clip",
+        "key": "Uyu9p6-Waos",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": true,
+        "id": "6a92cc24390a357cb38e6d63",
+        "published_at": "2026-08-14T12:00:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Brace For Impact",
+        "key": "HQzpZdVnbWk",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "6670620d43fccdc5e4d1dcdb",
+        "published_at": "2024-05-29T21:30:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Terrorist Attack",
+        "key": "uA1Qwytgtds",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "6670621a0eb602cf8bd1dfb9",
+        "published_at": "2024-05-28T21:30:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "oQhX4JxGHtw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58f218359251412fb9009b23",
+        "published_at": "2015-11-05T19:30:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer",
+        "key": "q9y3z-lx-ZE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5794f346c3a3683fcf004344",
+        "published_at": "2015-07-01T11:20:11.000Z"
+      }
+    ]
+  }
+}

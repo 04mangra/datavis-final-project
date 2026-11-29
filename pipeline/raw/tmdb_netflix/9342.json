@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "9342",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9342,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "abwtRFZx8Rs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "640c9d651ac29200b8ca70f7",
+        "published_at": "2023-03-10T17:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Theatrical Trailer",
+        "key": "nUKdnQdGQGM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62c58180223a8b0576d0c17c",
+        "published_at": "2020-04-12T03:18:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Mask of Zorro (1998) Film Clip",
+        "key": "jyxBcP9jijU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62c58074223a8b0576d0c0db",
+        "published_at": "2020-04-12T02:40:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Mask Of Zorro  - Trailer",
+        "key": "FzrhTLNorF0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62c5827fe8d02800c82a07ad",
+        "published_at": "2013-02-02T00:28:58.000Z"
+      }
+    ]
+  }
+}

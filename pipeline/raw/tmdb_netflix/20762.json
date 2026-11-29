@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "20762",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 20762,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Vestron Collector\u2019s Series 4K (#37) Trailer",
+        "key": "IpUI3NRsjk8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6995b75d2a6e9e756c95a517",
+        "published_at": "2026-02-17T17:00:11.000Z"
+      }
+    ]
+  }
+}

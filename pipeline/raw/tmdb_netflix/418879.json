@@ -1,0 +1,132 @@
+{
+  "tmdb_id": "418879",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 418879,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Academy Conversations: The Current War",
+        "key": "z_iL8DW3JJ4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "68686cc8f057aba91aced9b5",
+        "published_at": "2019-10-22T23:33:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"To Be Clear\" Clip",
+        "key": "_cpEQ9Q4MUo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5e81a9836d97e60014c8406b",
+        "published_at": "2019-10-22T20:59:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"This Might Not Work\" Clip",
+        "key": "lTi5Z9uBP6A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5e81a9790bc5290014f0de1e",
+        "published_at": "2019-10-22T19:28:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Story",
+        "key": "kKHr4SxVJ54",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5e81a96e0bc5290012f0d483",
+        "published_at": "2019-09-30T20:00:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "UK Spot",
+        "key": "psTWNFyDHVo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "68686d6423b31a518d6e7753",
+        "published_at": "2019-07-23T14:52:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\u201cTesla, Edison\u201d clip",
+        "key": "d0lCfwUX1a0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68686d6f2e31769cfe51d3a1",
+        "published_at": "2019-07-10T08:58:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "UK Spot",
+        "key": "101lQd4wSp4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "68686d4e37869e8a2451d369",
+        "published_at": "2019-06-28T11:07:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE CURRENT WAR: Director's Cut | Official Trailer | 101 Studios",
+        "key": "mEJuG1hKQMk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5e81a905ce4ddc001574879d",
+        "published_at": "2019-06-25T18:04:56.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TIFF Press Conference",
+        "key": "Cwovb6q7D68",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "68686c902fd12326827021b1",
+        "published_at": "2017-09-10T18:52:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Movie Trailer",
+        "key": "hcSmg8Pjnsk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "68686c6248bea9d2d053f28c",
+        "published_at": "2017-09-07T16:15:52.000Z"
+      }
+    ]
+  }
+}

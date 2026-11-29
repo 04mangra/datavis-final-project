@@ -1,0 +1,97 @@
+{
+  "tmdb_id": "849869",
+  "video_languages": [
+    "en",
+    "ko",
+    "null"
+  ],
+  "videos": {
+    "id": 849869,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Final Trailer [Subtitled]",
+        "key": "6w2vM69JxpM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64126cd6b4224200b9740be3",
+        "published_at": "2023-03-16T00:00:00.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "\uae38\ubcf5\uc21c | \ud30c\uc774\ub110 \uc608\uace0\ud3b8 | \ub137\ud50c\ub9ad\uc2a4",
+        "key": "J6dwYut1D4s",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "641318bee18e3f07e954c1bd",
+        "published_at": "2023-03-16T00:00:00.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "[\uc120\uacf5\uac1c] \ubca0\ud14c\ub791 \ud0ac\ub7ec, \uc6b0\uc218 \uc9c1\uc6d0 \uc804\ub3c4\uc5f0 | \uae38\ubcf5\uc21c | \ub137\ud50c\ub9ad\uc2a4",
+        "key": "QnOtDhIt0uw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64033851392712008617f7f7",
+        "published_at": "2023-02-25T03:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2 [Subtitled]",
+        "key": "FFryHV_WYB8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63ed724e8e870200823b9848",
+        "published_at": "2023-02-16T00:00:00.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "\uae38\ubcf5\uc21c | 2\ucc28 \uc608\uace0\ud3b8 | \ub137\ud50c\ub9ad\uc2a4",
+        "key": "CR5n7JMe9GQ",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "63f1d48aa6725400d7c87c68",
+        "published_at": "2023-02-16T00:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Date Announcement Trailer [Subtitled]",
+        "key": "xi7geioNc9I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63daffe9a6c10400ab20ab3d",
+        "published_at": "2023-02-02T00:00:01.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "\uae38\ubcf5\uc21c | \ub0a0\uc9dc\uacf5\uac1c: 1\ucc28 \uc608\uace0\ud3b8 | \ub137\ud50c\ub9ad\uc2a4",
+        "key": "J1guaBTc_MQ",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "63db2fa7a6c10400d4caf584",
+        "published_at": "2023-02-02T00:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1057648",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 1057648,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Happy Nous Year | Bande-annonce officielle | Netflix",
+        "key": "TM-eLqQM10g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "638e42d29ae61300c477a882",
+        "published_at": "2022-11-30T13:00:00.000Z"
+      }
+    ]
+  }
+}

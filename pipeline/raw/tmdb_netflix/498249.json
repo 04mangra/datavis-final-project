@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "498249",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 498249,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bad Seeds / Mauvaises Herbes (2018) - Trailer (English Subs)",
+        "key": "ZiOIYs-Z-s4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "626a43a6489d0000524f6551",
+        "published_at": "2018-12-28T14:30:25.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Mauvaises Herbes - de Kheiron - Les Origines du Projet",
+        "key": "kdkivxQ6GJo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5beed2949251415cc801696d",
+        "published_at": "2018-11-12T16:11:58.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Mauvaises Herbes - Spot VF",
+        "key": "YfogtE9iBYQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5be6a05c0e0a263c0000ca02",
+        "published_at": "2018-11-09T11:11:26.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Mauvaises Herbes - de Kheiron - Bande-annonce",
+        "key": "0XYP6hX_hGE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ca17f070e0a26598efc04df",
+        "published_at": "2018-06-08T17:49:10.000Z"
+      }
+    ]
+  }
+}

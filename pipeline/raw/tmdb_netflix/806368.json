@@ -1,0 +1,108 @@
+{
+  "tmdb_id": "806368",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 806368,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "First 10 Minutes",
+        "key": "nfLZxTCLTZg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6426b2f0c0442901f001a508",
+        "published_at": "2023-03-29T22:00:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Exclusive Interview with Hugh Jackman on Film4-Backed The Son | Film4",
+        "key": "zipl2hUjUIE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "63faa90c96e30b00dd704e95",
+        "published_at": "2023-02-25T18:00:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Son | Dir. Florian Zeller Interview",
+        "key": "Md6tOdNkbUo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "63f4bc87fbe36f00d4c6ca4b",
+        "published_at": "2023-02-19T20:18:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "SCENE AT THE ACADEMY: The Son",
+        "key": "UaymWkfzoLs",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Featurette",
+        "official": true,
+        "id": "63d116a9e72fe8007ca39afd",
+        "published_at": "2023-01-16T15:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Hugh Jackman on The Son",
+        "key": "7QQytUShtio",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Featurette",
+        "official": true,
+        "id": "63e2ecceaf85de00dbeb88d3",
+        "published_at": "2022-12-19T18:22:51.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'The Son' with Laura Dern, Vanessa Kirby, Florian Zeller & more | Academy Conversations",
+        "key": "W0S85eJ6lp0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "63d1115ea410c811e9be3755",
+        "published_at": "2022-11-25T18:00:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "SJWRY4DzoAQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63582eed2cefc2007d2b9664",
+        "published_at": "2022-10-25T16:00:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser Trailer",
+        "key": "TwcRB7VNpp8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "630e530f0ce1bc007f403fb5",
+        "published_at": "2022-08-30T17:00:24.000Z"
+      }
+    ]
+  }
+}

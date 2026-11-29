@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "698320",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 698320,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Mad Hatter Official Trailer (2021)",
+        "key": "_jY_mlxw5wU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6078b5ba293835004045247a",
+        "published_at": "2021-01-20T20:52:37.000Z"
+      }
+    ]
+  }
+}

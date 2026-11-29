@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1084008",
+  "video_languages": [
+    "en",
+    "ro",
+    "null"
+  ],
+  "videos": {
+    "id": 1084008,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "HAITA DE AC\u021aIUNE - TRAILER OFICIAL",
+        "key": "ikU_RnJlo8s",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "63e3805722e48000c392455a",
+        "published_at": "2023-02-07T17:00:08.000Z"
+      }
+    ]
+  }
+}

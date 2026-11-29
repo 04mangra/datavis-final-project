@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1072055",
+  "video_languages": [
+    "en",
+    "vi",
+    "null"
+  ],
+  "videos": {
+    "id": 1072055,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "FANTI | Teaser | 2023",
+        "key": "2dDMcGV1_GI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "63bcdf525be00e008462e8fd",
+        "published_at": "2023-01-09T05:00:10.000Z"
+      }
+    ]
+  }
+}

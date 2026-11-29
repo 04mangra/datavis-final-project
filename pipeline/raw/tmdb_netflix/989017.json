@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "989017",
+  "video_languages": [
+    "en",
+    "te",
+    "null"
+  ],
+  "videos": {
+    "id": 989017,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Waltair Veerayya | Official Trailer | Chiranjeevi, Ravi Teja | Netflix India",
+        "key": "AIdMYKIrHFw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63fd56de9f1be700cd60d796",
+        "published_at": "2023-02-26T07:50:24.000Z"
+      },
+      {
+        "iso_639_1": "te",
+        "iso_3166_1": "IN",
+        "name": "Waltair Veerayya - Offical Trailer",
+        "key": "A4MKFPCpRQ4",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "63b966f06d675a008a286f72",
+        "published_at": "2023-01-07T12:33:02.000Z"
+      },
+      {
+        "iso_639_1": "te",
+        "iso_3166_1": "IN",
+        "name": "Mass Maharaja Ravi Teja First look Teaser | Waltair Veerayya | Megastar Chiranjeevi | Bobby Kolli",
+        "key": "0UOPqiZER1o",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "6396ea1aa0f1a200a0990379",
+        "published_at": "2022-12-12T05:37:09.000Z"
+      },
+      {
+        "iso_639_1": "te",
+        "iso_3166_1": "IN",
+        "name": "Waltair Veerayya Title Teaser | Megastar Chiranjeevi | Ravi Teja | Bobby Kolli | Shruti Haasan",
+        "key": "PlS6KkFfMOM",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "63569b985f4b73008d57afd0",
+        "published_at": "2022-10-24T05:37:12.000Z"
+      }
+    ]
+  }
+}

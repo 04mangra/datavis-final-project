@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "961484",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 961484,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Last Seen Alive | Gerard Butler EXCLUSIVE CLIP | Sky Cinema",
+        "key": "rDZMORTLbmM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62aa41ec5a5ed03268af37de",
+        "published_at": "2022-06-11T08:00:44.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser",
+        "key": "oczM-Nev_oY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "62b0403c88b148063a73f9ec",
+        "published_at": "2022-06-07T11:10:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "UK Trailer",
+        "key": "PE7Sla2xL7U",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6294c349f2cf25004f5408f6",
+        "published_at": "2022-05-24T15:28:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "BNOtkWjZbZk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6261c0ffd4cc8e00a56ebd95",
+        "published_at": "2022-04-20T16:00:05.000Z"
+      }
+    ]
+  }
+}

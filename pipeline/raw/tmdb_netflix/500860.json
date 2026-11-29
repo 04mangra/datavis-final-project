@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "500860",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 500860,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Anger Management Meeting Followed by Daughters Visit",
+        "key": "Zmoy5EZy-RQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68386655dc12b9d267839989",
+        "published_at": "2025-05-28T21:00:40.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Roman Frees Marquis",
+        "key": "aSN0CHQx7X8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "657884eebbe1dd00e15ef0fd",
+        "published_at": "2023-11-18T20:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Inmate Loses Control of His Mustang at the Auction",
+        "key": "brqFU4ksp_Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65788507ec8a4300aa6ce15c",
+        "published_at": "2022-09-21T15:00:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THIS/THAT | Jason Mitchell",
+        "key": "7_Kpuwaqyl0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6578853e7a3c52012d010927",
+        "published_at": "2019-03-27T16:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Redemption Story",
+        "key": "sRFynHwp2QU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65788529e93e95218f6bfe3f",
+        "published_at": "2019-03-12T17:31:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Return to Freedom",
+        "key": "molG3-balyM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65788516bbe1dd011b90bb8a",
+        "published_at": "2019-03-07T16:36:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "k2a-KSOCIeY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c145febc3a36866bd361933",
+        "published_at": "2018-12-13T16:00:19.000Z"
+      }
+    ]
+  }
+}

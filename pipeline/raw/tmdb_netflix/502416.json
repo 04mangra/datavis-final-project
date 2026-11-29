@@ -1,0 +1,144 @@
+{
+  "tmdb_id": "502416",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 502416,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sue Ann\u2019s Rampage is Stopped",
+        "key": "fyoAfu-S1Tc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6ad48ce3bfea06bc4120ca8f",
+        "published_at": "2026-10-17T19:00:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Searching Ma's House for the Missing Jewelry",
+        "key": "BYeqHiLx5j0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65fc4c84770700017c088f14",
+        "published_at": "2022-09-14T22:00:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Hobo Attack",
+        "key": "6imRU56MRJs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65fc4d2060620a014925ab98",
+        "published_at": "2019-09-20T16:56:59.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Party At Ma's",
+        "key": "a9s_xnbK6Lc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "65fc4cdb0c1255017e0afc5b",
+        "published_at": "2019-09-06T17:10:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Own it now on Blu-ray, DVD & Digital",
+        "key": "xIYJlhd3kmk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6ad48fe92178de8de6b41369",
+        "published_at": "2019-09-03T17:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "10 Minute Preview",
+        "key": "PwRJG5TZ5XY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65fc4cf504733f017de88786",
+        "published_at": "2019-09-01T14:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Own it now on Blu-ray, DVD & Digital",
+        "key": "125ajKiQgLk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "65fc4cc30bc5290162af3164",
+        "published_at": "2019-07-18T17:00:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'Crazy' Exclusive Clip",
+        "key": "6F8M5BaNVJU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65fc4ca40bc529017cb0638e",
+        "published_at": "2019-05-30T21:39:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Look Inside",
+        "key": "SQRnhvisHTY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "65fc4c7160620a017c276c9b",
+        "published_at": "2019-05-30T00:13:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'Spoilers' Exclusive Clip",
+        "key": "MzVkkUUPgak",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65fc4c7d7f6c8d01496be88d",
+        "published_at": "2019-05-30T00:11:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "eIvbEC8N3cA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c644f7e0e0a265111966445",
+        "published_at": "2019-02-13T15:59:26.000Z"
+      }
+    ]
+  }
+}

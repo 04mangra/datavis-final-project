@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "384682",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 384682,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jason Bateman & Sam Richardson Get an All Star Surprise",
+        "key": "y3L3McphLX0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "675a3423a7abcc38d1382b2a",
+        "published_at": "2024-12-11T14:18:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "New Trailer",
+        "key": "xkE4WelDfmY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58ba76b0c3a368664d01bdf9",
+        "published_at": "2016-12-02T17:05:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer #2",
+        "key": "xFzAPOLMHRk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "581b777792514115c2000af9",
+        "published_at": "2016-11-03T15:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "g_itBfEC_TI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58ba769dc3a368666b019945",
+        "published_at": "2016-07-26T14:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ho Ho Ho Teaser",
+        "key": "zw2o0UIgDM8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58675b1ac3a36810ee006413",
+        "published_at": "2016-07-25T19:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Santa Teaser",
+        "key": "wK0jV1XvUfw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58675a80c3a368110400690a",
+        "published_at": "2016-07-25T19:00:02.000Z"
+      }
+    ]
+  }
+}

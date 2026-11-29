@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "1189198",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1189198,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Richard Curtis and Monica Heisey Create The ULTIMATE Rom-Com",
+        "key": "s1ABc0Z4n_Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6585d12b2dffd80b6644b256",
+        "published_at": "2023-12-20T12:00:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Unusual Wishing Rules Extended Preview",
+        "key": "XlDRV0FqZ9Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "656ffd87b339030236cb5623",
+        "published_at": "2023-12-03T17:00:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official UK Trailer",
+        "key": "crDxNxUv_2c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6547c1402866fa00e1ef77c3",
+        "published_at": "2023-11-01T16:52:48.000Z"
+      }
+    ]
+  }
+}

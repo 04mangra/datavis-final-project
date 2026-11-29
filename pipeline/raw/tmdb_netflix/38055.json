@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "38055",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 38055,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Megamind of All Evil Extended Preview",
+        "key": "t2XHsfEDQMU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64d33b82bf31f201cb67f90d",
+        "published_at": "2023-08-05T16:00:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Vote for MEGAMIND!",
+        "key": "JXX5bJFG2ec",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "69b2ca4b0c37f83fadd43ccf",
+        "published_at": "2010-10-29T17:36:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "IMAX\u00ae TV Spot",
+        "key": "xAw_kw8LTHI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "69b2ca22eb39740bd821d576",
+        "published_at": "2010-10-26T18:26:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"MEGA Rap\" TV Spot",
+        "key": "rsrQH7itJCg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "69b2ca124d69b5b1339d6114",
+        "published_at": "2010-10-08T17:40:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "bixkC-ZrH34",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "69b2ca84c6cff0394102c042",
+        "published_at": "2010-05-21T15:27:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser Trailer",
+        "key": "Wtf2vk0BCsc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "69b2ca68437df2e165685d22",
+        "published_at": "2010-03-19T22:51:46.000Z"
+      }
+    ]
+  }
+}

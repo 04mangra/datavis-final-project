@@ -1,0 +1,97 @@
+{
+  "tmdb_id": "611359",
+  "video_languages": [
+    "en",
+    "hi",
+    "null"
+  ],
+  "videos": {
+    "id": 611359,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Loyalty Test |Tu Jhoothi Main Makkaar(Movie Scene)| Ranbir K, Shraddha K, Nushrratt B |Luv Films",
+        "key": "pDXu7OIq6F4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "6a0d11062e091bfdc55bd5f3",
+        "published_at": "2026-04-24T11:30:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [Subtitled]",
+        "key": "JzGGF4JPFIQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64745b82be2d4900a7d6ba52",
+        "published_at": "2023-05-02T06:57:44.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Tere Pyaar Mein (Full Video) Tu Jhoothi Main Makkaar| Ranbir,Shraddha| Pritam|Arijit,Nikhita,Amitabh",
+        "key": "IMg_UUJVpMo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6974586161b61d412fab9254",
+        "published_at": "2023-03-23T10:30:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Maine Pi Rakhi Hai (Song) Tu Jhoothi Main Makkaar: Ranbir Shraddha Pritam Shreya G Divya K Amitabh B",
+        "key": "hp_-RlwNg04",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69745922f4b9846158087e3b",
+        "published_at": "2023-03-10T16:36:30.000Z"
+      },
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Tere Pyaar Mein (Teaser) Tu Jhoothi Main Makkaar | Ranbir | Shraddha | Pritam | Arijit S | Amitabh B",
+        "key": "SzSQMfZJ3HE",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "66dec536400c5c39e99abfdc",
+        "published_at": "2023-01-31T09:01:35.000Z"
+      },
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Tu Jhoothi Main Makkaar(Official Trailer) Ranbir,Shraddha |Luv Ranjan | Bhushan K | Ankur G |March 8",
+        "key": "Cx_Dtwn4ayw",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "644de9139affc004c7dfca58",
+        "published_at": "2023-01-23T07:30:08.000Z"
+      },
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "TJMM Title Announcement | Ranbir, Shraddha, Luv Ranjan, Pritam, Amitabh B | March 8",
+        "key": "w0KS4kG6twc",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "639b75400372640085bd5a4f",
+        "published_at": "2022-12-14T07:30:04.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "405774",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 405774,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bird Box | 5 Minute Sneak Peek [HD] | Netflix",
+        "key": "IBLK5FAAp1Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5c9127880e0a2612ef5b6a25",
+        "published_at": "2018-12-20T18:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bird Box | Official Trailer #2 [HD] | Netflix",
+        "key": "INJ2bPFy108",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c91277e0e0a266237589aab",
+        "published_at": "2018-12-11T20:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bird Box | Official Trailer [HD] | Netflix",
+        "key": "o2AsIXSh2xo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5bd07dd1c3a368664e0348bf",
+        "published_at": "2018-10-24T14:00:11.000Z"
+      }
+    ]
+  }
+}

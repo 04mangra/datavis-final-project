@@ -1,0 +1,108 @@
+{
+  "tmdb_id": "268896",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 268896,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Monster Burp.",
+        "key": "k3KPzuM_FvQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6ac1d13b6ca9d646bd651bf2",
+        "published_at": "2026-10-02T23:00:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Showdown In Sydney",
+        "key": "oMvnhkSxHp0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "651623c19b8616011c481910",
+        "published_at": "2023-09-28T19:00:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Infected Drone Attack in 4K HDR",
+        "key": "EjboIn5mKSM",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "637da84f75f1ad00fcf3c2ea",
+        "published_at": "2022-11-19T17:00:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Introducing Jaeger Academy",
+        "key": "yR3tiOwq138",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5a855c2cc3a368631601ee1b",
+        "published_at": "2018-01-27T02:14:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "8BAhwgjMvnM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5a855adac3a368633901ef75",
+        "published_at": "2018-01-24T15:59:54.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Tokyo Comic-Con 2017 Reel",
+        "key": "dDISAQMhHSE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5a855c0a0e0a26540c01c6e1",
+        "published_at": "2017-12-04T15:59:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "fUjicxMPDzs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "59d80958c3a368624d018f9b",
+        "published_at": "2017-10-06T16:32:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Join the Jaeger Uprising",
+        "key": "Am-gG-VyXPg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5970f87a9251414fde005f4b",
+        "published_at": "2017-07-20T18:08:10.000Z"
+      }
+    ]
+  }
+}

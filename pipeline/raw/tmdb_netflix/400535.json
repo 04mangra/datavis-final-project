@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "400535",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 400535,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "SICARIO, Day of the Soldado - Official Trailer (HD)",
+        "key": "sIMChzE_aCo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ab04fac0e0a2676ce000c03",
+        "published_at": "2018-03-20T00:00:41.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "SICARIO, Day of the Soldado - Official Teaser Trailer (HD)",
+        "key": "Pymm6cmE9uQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5a39574692514103241ff384",
+        "published_at": "2017-12-19T17:06:48.000Z"
+      }
+    ]
+  }
+}

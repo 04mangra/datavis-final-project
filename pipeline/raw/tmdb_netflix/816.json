@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "816",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 816,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "UK Re-Release Trailer",
+        "key": "9HGy-c4_xFg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "67203b86e833d92ef060bb35",
+        "published_at": "2024-09-13T14:17:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "International Trailer",
+        "key": "T1fARiMDmj0",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": false,
+        "id": "61ed8e6f6d4c970043109f87",
+        "published_at": "2021-02-21T12:30:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original US Theatrical Trailer",
+        "key": "JCSMpRHcNuM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "54b704d9c3a3686c68000b46",
+        "published_at": "2015-01-14T22:02:38.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "572400",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 572400,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "UQxUH4_APyY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "61436b7c94d8a80027a8fddd",
+        "published_at": "2020-11-17T17:00:30.000Z"
+      }
+    ]
+  }
+}

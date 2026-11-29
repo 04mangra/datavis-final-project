@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1055594",
+  "video_languages": [
+    "en",
+    "ro",
+    "null"
+  ],
+  "videos": {
+    "id": 1055594,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Love Sorry - Trailer - r. Iura Luncasu - (cu Alex Bogdan, Maruca Baiasu, Anca Dinicu, Crina Semciuc)",
+        "key": "UYYbKGnqkoA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "63d761d5609750009da12d7d",
+        "published_at": "2022-12-05T13:03:18.000Z"
+      }
+    ]
+  }
+}

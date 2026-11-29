@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "260346",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 260346,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "12 Skills of Christmas",
+        "key": "_ZLh4CaXwzM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5dce7da5cc277c0012e50392",
+        "published_at": "2014-12-13T17:38:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "JuU0M2xBasc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dce7d1c79a1c30010495ef3",
+        "published_at": "2014-09-30T16:00:18.000Z"
+      }
+    ]
+  }
+}

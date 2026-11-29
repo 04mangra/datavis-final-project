@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "833097",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 833097,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "bsNIJd45jYM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6340a640629b2c007f47fc8d",
+        "published_at": "2022-10-07T13:00:01.000Z"
+      }
+    ]
+  }
+}

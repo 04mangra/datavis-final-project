@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "477279",
+  "video_languages": [
+    "en",
+    "tr",
+    "null"
+  ],
+  "videos": {
+    "id": 477279,
+    "results": [
+      {
+        "iso_639_1": "tr",
+        "iso_3166_1": "TR",
+        "name": "Ketenpere Fragman Original (HD)",
+        "key": "CNeCBDPoMis",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5a252e4c92514103260ddd92",
+        "published_at": "2017-10-06T13:25:21.000Z"
+      }
+    ]
+  }
+}

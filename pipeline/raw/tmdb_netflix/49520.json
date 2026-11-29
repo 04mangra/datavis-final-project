@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "49520",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 49520,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Might Have to Hit That\" - Extended Preview",
+        "key": "EtPqQ9zi6lU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "663166355a5ed0012643f905",
+        "published_at": "2024-04-30T16:00:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "You Be Me, I Be You",
+        "key": "rSZcEKK3IhA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "652b3263024ec8013c57a3b0",
+        "published_at": "2023-09-13T20:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'I Don't Think I Can Do This' Extended Preview",
+        "key": "2fSc3jhQZGw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6384ca001b157d00c9f90ddf",
+        "published_at": "2022-11-28T14:41:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "UK Red Band Trailer",
+        "key": "p3W7SIrMMaQ",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "6384ca7b2e06970245e726c3",
+        "published_at": "2011-08-03T11:12:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "43Qc70ZeMFw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "537739abc3a36855540014b1",
+        "published_at": "2011-06-22T01:09:43.000Z"
+      }
+    ]
+  }
+}

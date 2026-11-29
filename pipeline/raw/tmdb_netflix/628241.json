@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "628241",
+  "video_languages": [
+    "en",
+    "te",
+    "null"
+  ],
+  "videos": {
+    "id": 628241,
+    "results": [
+      {
+        "iso_639_1": "te",
+        "iso_3166_1": "IN",
+        "name": "ButtaBomma Video Song",
+        "key": "2mDCVzruYzQ",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "6219b770cee2f6004244d50b",
+        "published_at": "2020-02-25T10:30:02.000Z"
+      },
+      {
+        "iso_639_1": "te",
+        "iso_3166_1": "IN",
+        "name": "Official Trailer",
+        "key": "SkENAjfVoNI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5e21c7608f26bc0013740a6c",
+        "published_at": "2020-01-06T15:39:00.000Z"
+      },
+      {
+        "iso_639_1": "te",
+        "iso_3166_1": "IN",
+        "name": "Official Teaser",
+        "key": "rvzWljqIRyU",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "5e21c768bfeb8b0013cedf07",
+        "published_at": "2019-12-11T10:35:02.000Z"
+      }
+    ]
+  }
+}

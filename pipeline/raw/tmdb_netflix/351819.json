@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "351819",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 351819,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "m5dM_MPytkU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571be17ec3a36823cb0022f3",
+        "published_at": "2015-11-19T17:39:08.000Z"
+      }
+    ]
+  }
+}

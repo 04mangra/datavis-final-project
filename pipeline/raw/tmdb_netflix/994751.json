@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "994751",
+  "video_languages": [
+    "en",
+    "tr",
+    "null"
+  ],
+  "videos": {
+    "id": 994751,
+    "results": [
+      {
+        "iso_639_1": "tr",
+        "iso_3166_1": "TR",
+        "name": "Aaahh Belinda | Resmi Fragman | Netflix",
+        "key": "RCCpu3Vq7vs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "641c09faf9aa47008508e0da",
+        "published_at": "2023-03-23T08:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [Subtitled]",
+        "key": "IG51vmcDqns",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "641c0b95d75bd6245aa7ca92",
+        "published_at": "2023-03-23T08:00:00.000Z"
+      },
+      {
+        "iso_639_1": "tr",
+        "iso_3166_1": "TR",
+        "name": "Aaahh Belinda | Resmi Tan\u0131t\u0131m Fragman\u0131 | Netflix",
+        "key": "vgmxCWQhvqM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6419c2740d5d850083883b12",
+        "published_at": "2023-03-19T08:00:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser [Subtitled]",
+        "key": "ZKYeNvNWklM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "640bf3961ac29200cd94e286",
+        "published_at": "2023-03-10T08:00:00.000Z"
+      }
+    ]
+  }
+}

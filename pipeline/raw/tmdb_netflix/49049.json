@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "49049",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 49049,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "ViaVision 4K Trailer",
+        "key": "3Sp-2FvUNv0",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "66ae5835ed4b1123ed5b4eb1",
+        "published_at": "2024-06-06T08:02:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'Judgement' TV Spot",
+        "key": "WZvfAYdn4DA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "65d0d63e2dda890162dce6e7",
+        "published_at": "2012-09-06T19:04:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'Dredd' Featurette",
+        "key": "S9ZH2RuvG7k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65d0d62a62fcd3016440e50f",
+        "published_at": "2012-09-05T01:11:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer #2",
+        "key": "qv-6dNqqnMA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c4891739251410e2453f7e3",
+        "published_at": "2012-08-27T22:52:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'Legendary' TV Spot",
+        "key": "OvVWZkvUfwo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "65d0d632693e20017d4f7a5f",
+        "published_at": "2012-08-22T01:41:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clip",
+        "key": "g8lMmRe6Z44",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65d0d6217b7b4d0187573985",
+        "published_at": "2012-07-13T00:01:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer #1",
+        "key": "JqqgrUna28w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "65d0d60ec8f3c4017cef0fc1",
+        "published_at": "2012-06-22T00:23:36.000Z"
+      }
+    ]
+  }
+}

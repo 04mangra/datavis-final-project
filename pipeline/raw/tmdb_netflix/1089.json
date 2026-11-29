@@ -1,0 +1,108 @@
+{
+  "tmdb_id": "1089",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1089,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "35th Anniversary",
+        "key": "chuOpxbN3SM",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "6a6879024eeeef0a4914730a",
+        "published_at": "2026-07-21T16:03:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Keanu Reeves Remembers Patrick Swayze and POINT BREAK",
+        "key": "uZJ83lk-ojA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6a52319086d317bf23817169",
+        "published_at": "2026-07-03T16:44:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Mark Kermode reviews Point Break (1991) | BFI Player",
+        "key": "m9bTYa7mquU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "672ce6d3adca3079251470b0",
+        "published_at": "2024-11-07T16:00:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "UK 4K Restoration Trailer",
+        "key": "KywiWyPjrOg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "67053d87ccbb4e7f1669d7cf",
+        "published_at": "2024-10-08T11:00:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "UK 4K UHD Trailer",
+        "key": "yDxIlCevlC8",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "6660d18e7ca9f8168f0272e2",
+        "published_at": "2024-06-05T12:53:51.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'Hand Me That Bag Of Money' \ud83c\udfc4 Why Point Break (1991) Still Holds Up",
+        "key": "AUF_1-umkCw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "645154208ee49c010ea99c5b",
+        "published_at": "2020-03-23T17:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Point Break | Original Trailer [HD] | Coolidge Corner Theatre",
+        "key": "n14e2u35rUU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "65cf69b160c751017b69a77e",
+        "published_at": "2019-05-09T14:49:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Karyn Kusama on POINT BREAK (Trailer Commentary)",
+        "key": "HKHii5yfwj8",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": false,
+        "id": "533ec657c3a3685448000753",
+        "published_at": "2012-08-06T05:00:09.000Z"
+      }
+    ]
+  }
+}

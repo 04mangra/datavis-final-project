@@ -1,0 +1,120 @@
+{
+  "tmdb_id": "10327",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 10327,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Elle Woods Gets Fired",
+        "key": "4oJ_7Hg1hrs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62c5b5f9e24b9300ec42473e",
+        "published_at": "2022-07-05T20:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Elle's Courtroom Moment",
+        "key": "XsRV8y8RIs4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62c41ddd22e480388398267e",
+        "published_at": "2022-07-04T20:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Legally Blonde 2 (2003) Original Trailer [FHD]",
+        "key": "OsU_TOKWRt0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62d208ffd399e6004bfb122c",
+        "published_at": "2021-11-09T17:45:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\u201cYou Look Like the Fourth of July\u201d Scene",
+        "key": "IKt5sQMVWi4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62c17c28924ce6129b5ae799",
+        "published_at": "2021-07-27T20:56:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clip: Reinforcements",
+        "key": "W4I-iqVIwQ0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62c17d62f1b571004cf7197e",
+        "published_at": "2019-02-25T22:22:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clip: Serious Lawyers Only",
+        "key": "hkooPbf_Trw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62c17d4922e4800fa656a33b",
+        "published_at": "2019-02-25T22:22:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clip: Capital Barbie",
+        "key": "oFp5PpaiuHk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62c17d6e9672ed19e7d1370c",
+        "published_at": "2019-02-25T22:22:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "I25jkF0bdJk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62c17c54af6e941e2454e068",
+        "published_at": "2019-02-19T23:28:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Legally Blonde 2 (1/11) Movie CLIP - Elle's Surprise Party (2003) HD",
+        "key": "G4lzPC22k8A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "586b39879251415d2700252c",
+        "published_at": "2015-05-06T22:04:27.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "tmdb_id": "4327",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 4327,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Dylan Spends The Night With Knox",
+        "key": "CwoL7DkFJrE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "643670fa9ac53500e3660bde",
+        "published_at": "2022-07-30T15:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Flip Your Hair",
+        "key": "27yU4wQmviY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6436711c945d360077bf9939",
+        "published_at": "2022-07-29T15:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Natalie's Morning Routine",
+        "key": "0DfIezPjZsg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6436710dfd4f8000f276183f",
+        "published_at": "2022-07-28T15:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Dylan and Chad's Romance",
+        "key": "bsofxgPZaVQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "643670c29ac535009d380c45",
+        "published_at": "2022-07-26T15:00:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "GtB603KpU9g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62b5c261e7c09705352f5343",
+        "published_at": "2020-11-06T17:30:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Charlie\u2019s Angels (2000) \u2013 Deleted Scenes",
+        "key": "Ho5O8jdDpng",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Bloopers",
+        "official": true,
+        "id": "62b5c24adf294505c8f86fba",
+        "published_at": "2020-11-05T21:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Master & The Angels",
+        "key": "mTiQ1tI6iuY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "62b5c255df294505cab472ed",
+        "published_at": "2020-11-04T20:00:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Charlie's Angels (2000) Official Trailer 1 - Cameron Diaz Movie",
+        "key": "RFuZhw5b1KA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "58876c3cc3a3683939004088",
+        "published_at": "2017-01-23T18:39:28.000Z"
+      }
+    ]
+  }
+}

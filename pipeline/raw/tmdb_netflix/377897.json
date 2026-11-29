@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "377897",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 377897,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Undercover Means Disguises! | Spy Squad | Barbie",
+        "key": "rO3YIdaV89Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "56fe8020c3a36821a000270b",
+        "published_at": "2016-03-03T15:02:57.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Spy Squad Bloopers! | Spy Squad | Barbie",
+        "key": "WESncQgZHIc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "56fc3c86c3a36808d300347f",
+        "published_at": "2016-01-29T14:36:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Barbie\u2122 Spy Squad Official Trailer | Barbie",
+        "key": "vGGlDdeBrVU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "56fc3c0e92514160e900092c",
+        "published_at": "2016-01-14T21:31:25.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "293863",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 293863,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Lana Del Rey \u2018Life is Beautiful\u2019 - The AGE OF ADALINE (2015 Movie - Blake Lively)",
+        "key": "aJYPYYOndBM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5b8f4b78c3a36837fe005ddd",
+        "published_at": "2015-04-22T00:49:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Age of Adaline (2015 Movie - Blake Lively) Official Trailer \u2013 \u201cSomeone To Love\u201d",
+        "key": "-LG2Tv0-bmM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5b8f4b679251417394005bab",
+        "published_at": "2015-02-12T17:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "7UzSekc0LoQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b8f4b140e0a267f610051f9",
+        "published_at": "2014-11-19T20:28:08.000Z"
+      }
+    ]
+  }
+}

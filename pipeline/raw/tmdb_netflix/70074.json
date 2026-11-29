@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "70074",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 70074,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bullet to the Head - TV Spot 5",
+        "key": "kAqs_W7z7nM",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "571eb4f69251416f230012eb",
+        "published_at": "2013-01-28T20:10:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bullet to the Head - TV Spot 1",
+        "key": "5lc0gh2edjU",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "571eb4c592514142e200094f",
+        "published_at": "2013-01-09T00:50:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bullet to the Head - Official Trailer 2 [HD]",
+        "key": "maXSTzmY86g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571eb44ec3a36833930013c0",
+        "published_at": "2012-10-26T17:10:57.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bullet to the Head - Official Trailer [HD]",
+        "key": "qGDyslD68as",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571eb4909251417e8a000346",
+        "published_at": "2012-08-17T23:50:00.000Z"
+      }
+    ]
+  }
+}

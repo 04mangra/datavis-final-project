@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "70435",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 70435,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer (Canada)",
+        "key": "pTsTCibMvc4",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "5dc994ad7314a10014bc30bb",
+        "published_at": "2011-11-17T14:31:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Haywire Trailer 2",
+        "key": "Og9dz4KNhJk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "674292cfaab722bfa7c903df",
+        "published_at": "2011-11-11T17:22:41.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "KFV0Uvzpz0o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dc9950799259c665e7bdb60",
+        "published_at": "2011-07-21T01:45:17.000Z"
+      }
+    ]
+  }
+}

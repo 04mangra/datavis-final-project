@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "84287",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 84287,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Imposter TV Spot - Own it now on DVD & Blu-Ray",
+        "key": "vRmqaAuRvPo",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Teaser",
+        "official": true,
+        "id": "5ccbd01d92514104562681f9",
+        "published_at": "2013-01-08T10:26:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Imposter - Official Trailer",
+        "key": "dmmYc46nSHY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ccbc87f0e0a262fb30087c0",
+        "published_at": "2012-10-03T01:01:54.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Imposter",
+        "key": "HdXYIpM5W2U",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ccbd477c3a36836abdaa3bf",
+        "published_at": "2012-08-23T16:05:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE IMPOSTER Official UK Trailer",
+        "key": "4ar3bGDLXmo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ccbcd640e0a262fc5008876",
+        "published_at": "2012-07-21T07:29:56.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Imposter Official Trailer #1 - Sundance Documentary (2012) HD Movie",
+        "key": "yDjpnpzw4GY",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "654072f933a53300ea9b96a2",
+        "published_at": "2012-02-22T22:04:50.000Z"
+      }
+    ]
+  }
+}

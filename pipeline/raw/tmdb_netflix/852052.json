@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "852052",
+  "video_languages": [
+    "en",
+    "cs",
+    "null"
+  ],
+  "videos": {
+    "id": 852052,
+    "results": [
+      {
+        "iso_639_1": "cs",
+        "iso_3166_1": "CZ",
+        "name": "BANGER. teaser 10s",
+        "key": "xBs7jrllBDI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "63411e46cd2046007f9f1084",
+        "published_at": "2022-09-14T08:53:09.000Z"
+      },
+      {
+        "iso_639_1": "cs",
+        "iso_3166_1": "CZ",
+        "name": "BANGER. teaser",
+        "key": "MlIn43nlDg0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "63411e4e706e56007f457157",
+        "published_at": "2022-09-14T08:48:48.000Z"
+      },
+      {
+        "iso_639_1": "cs",
+        "iso_3166_1": "CZ",
+        "name": "BANGER. (2022) - HD TRAILER",
+        "key": "Nydl0slYLF4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63411e3b5b4fed007ae6a86d",
+        "published_at": "2022-08-24T08:11:44.000Z"
+      },
+      {
+        "iso_639_1": "cs",
+        "iso_3166_1": "CZ",
+        "name": "BANGER. (2022) - HD TEASER TRAILER",
+        "key": "qU0KWPCNq9E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "63411e57a61de1009135384a",
+        "published_at": "2022-05-23T06:36:21.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "601666",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 601666,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official International Trailer",
+        "key": "4lkCCo63nhM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "600210bfdb952d003dd45ff2",
+        "published_at": "2021-01-14T21:07:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "D40uHmTSPew",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6000ba896e938a003f74c524",
+        "published_at": "2021-01-14T18:01:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "I CARE A LOT Q&A at TIFF 2020",
+        "key": "ybYb3wd3U1M",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6589e7104da3d463a14300e3",
+        "published_at": "2020-09-13T22:54:27.000Z"
+      }
+    ]
+  }
+}

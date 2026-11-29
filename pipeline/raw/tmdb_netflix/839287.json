@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "839287",
+  "video_languages": [
+    "en",
+    "it",
+    "null"
+  ],
+  "videos": {
+    "id": 839287,
+    "results": [
+      {
+        "iso_639_1": "it",
+        "iso_3166_1": "IT",
+        "name": "Mollo Tutto E Apro Un Chiringuito | Trailer Ufficiale | Dal 7 Dicembre al Cinema",
+        "key": "2TgMv5t6b7s",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "61895844a313b800624ab7b2",
+        "published_at": "2021-11-08T16:23:24.000Z"
+      }
+    ]
+  }
+}

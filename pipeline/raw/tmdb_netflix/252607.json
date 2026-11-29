@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "252607",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 252607,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "FISTON - Bande Annonce VF",
+        "key": "DiwH4xUsQWE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ab6c6c9c3a3680a2b01092f",
+        "published_at": "2014-02-04T17:24:33.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "8617",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 8617,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Prom Night (2008) Original Trailer [FHD]",
+        "key": "Bb3Oh-i0Kpw",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "68e1549876040052a9c21e29",
+        "published_at": "2024-06-26T12:19:40.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Watch the trailer for PROM NIGHT",
+        "key": "ayvHRgYNvzU",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Teaser",
+        "official": true,
+        "id": "5ead8117cdbaff0021b03fd5",
+        "published_at": "2008-01-11T15:28:45.000Z"
+      }
+    ]
+  }
+}

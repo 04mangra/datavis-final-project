@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "1006911",
+  "video_languages": [
+    "en",
+    "tr",
+    "null"
+  ],
+  "videos": {
+    "id": 1006911,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [Subtitled]",
+        "key": "5Tda-kt97sc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "647aca600e29a200bf1ea348",
+        "published_at": "2023-06-02T07:00:00.000Z"
+      },
+      {
+        "iso_639_1": "tr",
+        "iso_3166_1": "TR",
+        "name": "Sen \u0130nand\u0131r | Resmi Fragman | Netflix",
+        "key": "9DcUcyqaUe0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64961a54bbd0b001066df6f1",
+        "published_at": "2023-06-02T07:00:00.000Z"
+      }
+    ]
+  }
+}

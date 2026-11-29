@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "838885",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 838885,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "SHt_UHGlhMw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "65296e0d358da701406b7359",
+        "published_at": "2021-12-03T04:31:40.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "MES FRERES ET MOI / Bande-annonce / Au cin\u00e9ma le 5 janvier",
+        "key": "MGphW0mYDK8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "639c67359408ec008ba13b32",
+        "published_at": "2021-11-09T14:00:18.000Z"
+      }
+    ]
+  }
+}

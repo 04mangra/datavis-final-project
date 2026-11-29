@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "952476",
+  "video_languages": [
+    "en",
+    "ko",
+    "null"
+  ],
+  "videos": {
+    "id": 952476,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Devils | tvN Movies",
+        "key": "u5FBptDZgyw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6a788515ee52ad2f464f0900",
+        "published_at": "2025-08-19T01:00:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer [Subtitled]",
+        "key": "9A9YPG0TPr8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6843116e1c6baae1417f58ae",
+        "published_at": "2025-06-06T09:37:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Blu-Ray Trailer [Subtitled]",
+        "key": "PxDeWkNavVY",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "6843100de6288940ae7f5808",
+        "published_at": "2024-11-27T17:50:26.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "[\uc545\ub9c8\ub4e4] \ud2f0\uc800 \uc608\uace0\ud3b8",
+        "key": "K39WketiWk8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "647def6117497300c13378ac",
+        "published_at": "2023-05-31T09:00:04.000Z"
+      }
+    ]
+  }
+}

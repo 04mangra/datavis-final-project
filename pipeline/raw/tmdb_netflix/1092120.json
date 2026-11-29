@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1092120",
+  "video_languages": [
+    "en",
+    "tl",
+    "null"
+  ],
+  "videos": {
+    "id": 1092120,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Love You Long Time | Official Trailer",
+        "key": "TNaa_VvNdME",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "643a766ee329430522f9b100",
+        "published_at": "2023-03-21T04:05:47.000Z"
+      }
+    ]
+  }
+}

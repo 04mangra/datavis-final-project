@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "244088",
+  "video_languages": [
+    "en",
+    "it",
+    "null"
+  ],
+  "videos": {
+    "id": 244088,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Human Capital - Trailer",
+        "key": "gkt0wA4OLLA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58a00e61925141260f002c7f",
+        "published_at": "2014-10-27T00:00:35.000Z"
+      },
+      {
+        "iso_639_1": "it",
+        "iso_3166_1": "IT",
+        "name": "Il capitale umano - Trailer ufficiale - Al cinema dal 09/01",
+        "key": "YlVQCw2C4wU",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec725c3a368544800b967",
+        "published_at": "2013-12-16T14:55:37.000Z"
+      }
+    ]
+  }
+}

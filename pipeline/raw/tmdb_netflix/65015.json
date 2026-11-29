@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "65015",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 65015,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sweetie (1989) ORIGINAL TRAILER [HD]",
+        "key": "o8JJdI-Yziw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6001f9f9c0348b003d37959b",
+        "published_at": "2017-11-30T15:57:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Three Reasons: Sweetie - The Criterion Collection",
+        "key": "V18ZjK_yVRU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "533ec6bbc3a368544800674b",
+        "published_at": "2011-05-24T15:50:17.000Z"
+      }
+    ]
+  }
+}

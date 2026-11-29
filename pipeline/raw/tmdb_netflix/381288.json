@@ -1,0 +1,180 @@
+{
+  "tmdb_id": "381288",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 381288,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "M. Night Shyamalan on Split",
+        "key": "WCxC5ZB0uY8",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Featurette",
+        "official": true,
+        "id": "68d2cb088ef71f2f14d423aa",
+        "published_at": "2025-09-08T16:38:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Anya Taylor-Joy is Kidnapped and Imprisoned - Extended Preview",
+        "key": "zpekM5VjV8Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "664e1b25b31e405740429274",
+        "published_at": "2024-05-22T16:00:51.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Escaping The Beast in 4K HDR",
+        "key": "1LNnPsQcekw",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "65aed9c571ffdf00ad7eb764",
+        "published_at": "2024-01-20T20:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Patricia Attempts To Comfort The Girls",
+        "key": "YEwHIsPDR9A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6613e0fd9bcd0f017d2b205d",
+        "published_at": "2021-10-05T16:00:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Anya Taylor-Joy vs. the Beast in 4K HDR",
+        "key": "hyHPKlbkUZI",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "60f5dbe65545ca007c92b84a",
+        "published_at": "2021-06-12T13:00:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Every Personality Seen in Split",
+        "key": "KR-oZ3s-0Jk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6235c52453866e00485955b8",
+        "published_at": "2019-07-26T16:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "M. Night Shyamalan & James McAvoy on Split",
+        "key": "1IX0yXvfbd4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6235c4de8e8d30001d0f320d",
+        "published_at": "2017-01-25T11:05:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Every 10 pages",
+        "key": "A6CXkDReV4Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6235c54f46aed4007b192fe4",
+        "published_at": "2017-01-16T14:02:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Spot",
+        "key": "85sUbGzdEn8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6613e16e048638017c1ac4e8",
+        "published_at": "2017-01-11T00:33:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "SPLIT Q&A at AFI FEST 2016",
+        "key": "zn89G4Gg97o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "660f6d493e6f2b017d3910b1",
+        "published_at": "2016-11-17T01:33:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "6bfooooTKyM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58cfca089251415a39034977",
+        "published_at": "2016-10-26T15:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer #2",
+        "key": "KIpGKumxiGg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58cfc9dec3a36850f30340c6",
+        "published_at": "2016-10-26T15:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 1",
+        "key": "Qsr6SgcKNiM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58cfca489251415a7d036349",
+        "published_at": "2016-07-27T15:00:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "HHnKnVUySJU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58cfcb49c3a36811ce004b82",
+        "published_at": "2016-07-27T15:00:02.000Z"
+      }
+    ]
+  }
+}

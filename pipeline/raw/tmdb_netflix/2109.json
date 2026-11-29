@@ -1,0 +1,108 @@
+{
+  "tmdb_id": "2109",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 2109,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Don't Fall...",
+        "key": "Vd19E3BBUmA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "677c7e2bc2eab1faf974a152",
+        "published_at": "2024-06-03T14:00:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jackie Chan & Chris Tucker's Relationship | 'Rush Hour' 25th Anniversary | Academy Conversations",
+        "key": "6cWQ5hycYCM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "650c1e3251a64e013d9b0a15",
+        "published_at": "2023-09-18T15:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "RUSH HOUR Official Trailer [1998]",
+        "key": "0e2Lbnq_lSM",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "65d567c6eea34d01496c03d1",
+        "published_at": "2023-06-17T14:11:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Movie Preview",
+        "key": "jMiJykxkysc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "639248e067e0f7008c62478d",
+        "published_at": "2020-09-08T17:59:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Theatrical Trailer",
+        "key": "hgrQLDbs1qU",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "63924922ba480200ea0a4c4f",
+        "published_at": "2014-07-08T22:50:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Rush Hour (1998) Official Trailer - Jackie Chan, Chris Tucker Movie HD",
+        "key": "JMiFsFQcFLE",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "6596d673ed96bc2c8ef78595",
+        "published_at": "2014-02-18T22:52:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ransom Money",
+        "key": "0l8TX2j8OAE",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Clip",
+        "official": true,
+        "id": "63924983d7fbda007be74b67",
+        "published_at": "2010-11-24T01:40:56.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "I Need to See The Consul",
+        "key": "5S6Y-Mh-OOM",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Clip",
+        "official": true,
+        "id": "639249d6f04d01008c41bcc1",
+        "published_at": "2010-11-24T01:25:32.000Z"
+      }
+    ]
+  }
+}

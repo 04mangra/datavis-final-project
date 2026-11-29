@@ -1,0 +1,120 @@
+{
+  "tmdb_id": "315837",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 315837,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer #2",
+        "key": "5XnptKCeaJE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58af6eac9251411a71001717",
+        "published_at": "2017-02-13T08:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer #1",
+        "key": "xTPvnQ2wDlI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58af6e06c3a3682d1000164c",
+        "published_at": "2016-11-13T10:28:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Featurette: \"Mamoru Oshii\"",
+        "key": "E9Tlz8DKyNM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "58af6f4b9251411a640017ad",
+        "published_at": "2016-11-10T16:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Tokyo",
+        "key": "5uR2BA3MFQE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58375c3fc3a36836a301722c",
+        "published_at": "2016-11-07T16:17:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "#1",
+        "key": "HapT0SKcyfY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58375b74c3a36836a9017dea",
+        "published_at": "2016-09-22T03:05:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "#2",
+        "key": "q7Tm73m0VZs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58375b9ec3a36836a9017e13",
+        "published_at": "2016-09-22T03:05:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "#3",
+        "key": "_6NJJ6pMKVY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58375bb5c3a36836a30171c3",
+        "published_at": "2016-09-22T03:05:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "#4",
+        "key": "xziBGsIaWh8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58375be8925141318f0183ac",
+        "published_at": "2016-09-22T03:05:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "#5",
+        "key": "vWDBpTB6T0Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58375bff925141318f0183bc",
+        "published_at": "2016-09-22T03:05:36.000Z"
+      }
+    ]
+  }
+}

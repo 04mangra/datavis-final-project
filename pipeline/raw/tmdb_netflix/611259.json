@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "611259",
+  "video_languages": [
+    "en",
+    "de",
+    "null"
+  ],
+  "videos": {
+    "id": 611259,
+    "results": [
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "GUT GEGEN NORDWIND / Trailer 1 Deutsch / Startdatum: 12. September 2019",
+        "key": "q4Mr3H4Xogg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f1fb047c50ad20035b0fed4",
+        "published_at": "2019-04-15T13:07:25.000Z"
+      }
+    ]
+  }
+}

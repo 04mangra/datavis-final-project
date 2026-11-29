@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "20943",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 20943,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Ugly Truth - Official Trailer",
+        "key": "DvsZtGxsvV0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec681c3a3685448003229",
+        "published_at": "2009-06-10T18:46:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Watch THE UGLY TRUTH trailer in HD",
+        "key": "Lh_NT69lcPY",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ead94b20b731600243e639e",
+        "published_at": "2008-12-04T09:34:22.000Z"
+      }
+    ]
+  }
+}

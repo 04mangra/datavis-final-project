@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "1126131",
+  "video_languages": [
+    "en",
+    "id",
+    "null"
+  ],
+  "videos": {
+    "id": 1126131,
+    "results": [
+      {
+        "iso_639_1": "id",
+        "iso_3166_1": "ID",
+        "name": "Official Trailer Film Galaksi | Bryan Domani, Mawar de Jongh",
+        "key": "2-ryqGx_uU0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64c285adede1b001024595e3",
+        "published_at": "2023-07-21T10:03:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "OFFICIAL TRAILER FILM GALAKSI | 24 AGUSTUS 2023 DI BIOSKOP",
+        "key": "43bKU_Zk_yI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64ba451a06f98400e116944d",
+        "published_at": "2023-07-21T08:00:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "OFFICIAL TEASER FILM GALAKSI | AGUSTUS 2023 DI BIOSKOP",
+        "key": "6-U8PFAltMg",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "64b1cbaa1684f700ae3ce897",
+        "published_at": "2023-07-10T09:00:10.000Z"
+      }
+    ]
+  }
+}

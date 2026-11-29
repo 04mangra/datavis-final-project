@@ -1,0 +1,156 @@
+{
+  "tmdb_id": "438148",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 438148,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Never Meet Your Heroes - Extended Preview",
+        "key": "l30dqv8VWu8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a41fde0b8270e0575b19451",
+        "published_at": "2026-06-28T17:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Vicious 6 - Extended Preview",
+        "key": "zvWZ_LRUcM4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "668b63087f392210f0ae5e63",
+        "published_at": "2024-07-04T16:00:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Minions Take on the Vicious 6 - Animal Style",
+        "key": "5Fzj-Q0d3SU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "649b4602c3926600c888567f",
+        "published_at": "2022-10-20T17:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Minions Learn Kung Fu",
+        "key": "7SgbEXrmohE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "649b4629af58cb00c5cf54a3",
+        "published_at": "2022-10-13T17:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Minions 2: The Rise Of Gru - Opening Titles",
+        "key": "Hba1OZTfTks",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "6a804acfb8283f7f6c93f830",
+        "published_at": "2022-09-23T00:15:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "I am Pretty Despicable! Extended Preview",
+        "key": "-ExA_Ojo1kY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "630e8b051d3563007a18f038",
+        "published_at": "2022-08-30T16:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Yours to Own",
+        "key": "ssb0TrPogr8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "630cb576ede1b00083c3b896",
+        "published_at": "2022-08-24T17:25:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Minions Opening Credits  - The Office US",
+        "key": "A4FMZpNNrzA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "696d1e3af13bfc268d20cdbe",
+        "published_at": "2022-06-22T12:25:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 3",
+        "key": "HhIl_XJ-OGA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "629e8340caa50837e3b31cfd",
+        "published_at": "2022-06-06T15:00:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "6DxjJzmYsXo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "624487897caa4700476aac08",
+        "published_at": "2022-03-30T15:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "OCSnxXtjFL0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5e7675312fe2fa001214920f",
+        "published_at": "2020-02-05T16:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Get Ready",
+        "key": "3Zibb6lVCRw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "60da15b017c443002d3df034",
+        "published_at": "2020-02-03T00:58:08.000Z"
+      }
+    ]
+  }
+}

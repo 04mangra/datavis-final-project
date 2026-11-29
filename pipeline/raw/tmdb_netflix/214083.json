@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "214083",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 214083,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Exclusive: Deleted Scene From 'The Armstrong Lie'",
+        "key": "xaW_NVnnWlQ",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": false,
+        "id": "63cc86fc532acb0081e83659",
+        "published_at": "2014-02-10T15:37:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Armstrong Lie | Official Trailer #2 HD (2013)",
+        "key": "ocyRpcTAwyI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63cc8742532acb0084de76b4",
+        "published_at": "2013-11-06T16:44:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Armstrong Lie | Official Trailer HD (2013)",
+        "key": "ukOJ_1b-8lQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec717c3a368544800af90",
+        "published_at": "2013-10-07T15:27:35.000Z"
+      }
+    ]
+  }
+}

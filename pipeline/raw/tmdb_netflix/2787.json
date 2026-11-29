@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "2787",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 2787,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Birth Of An Anti-Hero - Extended Preview",
+        "key": "jO85fMA15I4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69f5f4f1e48213e0f9421f7c",
+        "published_at": "2026-04-10T17:01:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\\Where Can I Get Eyes Like That Extended Preview",
+        "key": "1i0uM9TK4CI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63756edb2faf4d0082fecc2b",
+        "published_at": "2022-11-16T14:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Pitch Black (2000) Original Trailer [4K]",
+        "key": "mEJ8e8S4hOw",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "62ceb8d5d14443023f839a1a",
+        "published_at": "2022-06-02T11:02:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\\Riddick vs. Johns in the Bioraptor Cave in 4K HDR",
+        "key": "4n36ennMDs8",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "60f5dc0c8258fc00458950ca",
+        "published_at": "2021-06-20T13:00:04.000Z"
+      }
+    ]
+  }
+}

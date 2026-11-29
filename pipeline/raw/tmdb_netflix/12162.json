@@ -1,0 +1,192 @@
+{
+  "tmdb_id": "12162",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 12162,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Clip - The Bomb",
+        "key": "WRQSe13R_fM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68d431500a496141ac49f79c",
+        "published_at": "2025-09-17T01:48:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Australian Trailer",
+        "key": "4mgWq9wZs2o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6800bdc9de5e4dec62aef040",
+        "published_at": "2025-04-03T09:30:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Hurt Locker Wins Film Editing: 2010 Oscars",
+        "key": "MjiTd0ycGG8",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": true,
+        "id": "68d431e4d9bcc1c4060e3e6d",
+        "published_at": "2014-02-19T22:10:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Hurt Locker Wins Sound Editing and Sound Mixing: 2010 Oscars",
+        "key": "6ApuRzdmj1o",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": true,
+        "id": "68d43205469bb54def0e3e2c",
+        "published_at": "2014-02-19T20:56:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Hurt Locker Wins Original Screenplay: 2010 Oscars",
+        "key": "Hw1BHrQ_7T4",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": true,
+        "id": "68d431c871b57793301f8ef7",
+        "published_at": "2011-09-28T19:31:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Hurt Locker Wins Best Picture: 2010 Oscars",
+        "key": "RziREMIxmN8",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "68d4319d04885e4fcf898037",
+        "published_at": "2010-03-10T21:10:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kathryn Bigelow Wins Best Directing | 82nd Oscars (2010)",
+        "key": "e-DPBOTlSWk",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "68d4318a72fb095938898046",
+        "published_at": "2010-03-10T20:56:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Hurt Locker wins Best Film and Director BAFTA",
+        "key": "1g4teS5V2C0",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Featurette",
+        "official": true,
+        "id": "68d4329d0a496141ac49f7be",
+        "published_at": "2010-02-21T23:36:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Hurt Locker wins Best Original Screenplay BAFTA",
+        "key": "1L4aSwtPm98",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Featurette",
+        "official": true,
+        "id": "68d432ca56070ba0d28401bf",
+        "published_at": "2010-02-21T23:23:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Hurt Locker wins Best Sound BAFTA",
+        "key": "4uNJYaYNHPY",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Featurette",
+        "official": true,
+        "id": "68d4327e05fadb0b4de72147",
+        "published_at": "2010-02-21T23:15:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Hurt Locker wins Best Editing BAFTA",
+        "key": "hRnzwqGux5o",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Featurette",
+        "official": true,
+        "id": "68d432a9f9fae0cb696d54e3",
+        "published_at": "2010-02-21T22:27:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Hurt Locker wins Best Cinematography BAFTA",
+        "key": "Tz6kY6ebYAg",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Featurette",
+        "official": true,
+        "id": "68d432c0313c0c7fbc49f7a2",
+        "published_at": "2010-02-21T21:53:50.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "CNN: Cast from the film discussing 'The Hurt Locker'",
+        "key": "44cVB_eVEMU",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Featurette",
+        "official": true,
+        "id": "6800bfc24f59c24c0dad1693",
+        "published_at": "2010-02-16T11:36:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "HIoctqfxNYY",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "5bb31e34c3a3681e13005e9f",
+        "published_at": "2009-06-10T16:54:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jeremy Renner & Anthony Mackie THE HURT LOCKER SA09 RedCarpet",
+        "key": "ExCHowIvLLE",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Featurette",
+        "official": true,
+        "id": "6800bec7f39c730125d94e2c",
+        "published_at": "2009-03-11T20:19:10.000Z"
+      }
+    ]
+  }
+}

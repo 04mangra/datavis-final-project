@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "10184",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 10184,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Alex Tells Gigi The Truth About \u201cThe Spark\u201d",
+        "key": "WfVWnsyTTFM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6744bd8ef3f291912e957f0f",
+        "published_at": "2024-11-23T22:00:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Love Advice",
+        "key": "zCBdH7QReXA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "63b007247ef3811fde34f93c",
+        "published_at": "2022-02-13T15:00:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "2c3rxHgfRTo",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec669c3a36854480019d3",
+        "published_at": "2011-04-24T14:02:45.000Z"
+      }
+    ]
+  }
+}

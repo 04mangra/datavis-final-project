@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "61888",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 61888,
+    "results": [
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u60aa\u4eba\uff08\u30d7\u30ec\u30d3\u30e5\u30fc\uff09",
+        "key": "ixdIEK0anCw",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": false,
+        "id": "64d92eaf37109700c51b7955",
+        "published_at": "2013-10-13T00:40:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer [Subtitled]",
+        "key": "yGUeUi3_rc4",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "6237b14ff3b49a0049b58f9e",
+        "published_at": "2011-08-08T14:28:33.000Z"
+      }
+    ]
+  }
+}

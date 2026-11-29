@@ -1,0 +1,97 @@
+{
+  "tmdb_id": "643215",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 643215,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ast\u00e9rix and Ob\u00e9lix : The Middle Kingdom - Official Trailer HD",
+        "key": "poBI837NxbI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63e5deeef48b3400bc97ae8c",
+        "published_at": "2023-01-05T10:00:32.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Ast\u00e9rix et Ob\u00e9lix : L\u2019empire du milieu - Bande-annonce Officielle HD",
+        "key": "RNKFKDs5SGk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64239017c0442901e8153f98",
+        "published_at": "2023-01-05T10:00:24.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "AST\u00c9RIX ET OB\u00c9LIX : L'EMPIRE DU MILIEU Bande Annonce (Nouvelle, 2023)",
+        "key": "H5dLKR0porg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "63c0469805a53300e99b35e5",
+        "published_at": "2022-10-25T08:09:30.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Ast\u00e9rix et Ob\u00e9lix : L\u2019empire du milieu - Teaser 2",
+        "key": "lUvAx_iBuVA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6357d64443250f007ab7be8a",
+        "published_at": "2022-10-25T08:00:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ast\u00e9rix and Ob\u00e9lix : The Middle Kingdom - Official Teaser 2",
+        "key": "1xl2JAgmkqY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6357d5ea43250f00825aea8e",
+        "published_at": "2022-10-25T08:00:00.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Ast\u00e9rix et Ob\u00e9lix : L\u2019empire du milieu - Teaser 1",
+        "key": "y_lHPnmsCFQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6357d627c9dbf9008238fb90",
+        "published_at": "2022-09-25T12:30:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ast\u00e9rix and Ob\u00e9lix : The Middle Kingdom - Official Teaser 1",
+        "key": "JLVJMiFy_Cc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "633af44a42d837007d5b8efb",
+        "published_at": "2022-09-25T12:30:06.000Z"
+      }
+    ]
+  }
+}

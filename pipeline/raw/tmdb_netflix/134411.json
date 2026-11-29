@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "134411",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 134411,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "In Cinemas June 21",
+        "key": "BRoMBlHkWc4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "68f14b82170ca80af06c6cc4",
+        "published_at": "2013-05-22T13:06:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot #1 Control",
+        "key": "ACNRKMQHz3M",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "68f14b5173cecba9c61e242e",
+        "published_at": "2013-02-22T15:30:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "gLqP1oOFSB4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "68f14b09ecec473ad35032ac",
+        "published_at": "2012-12-17T14:57:23.000Z"
+      }
+    ]
+  }
+}

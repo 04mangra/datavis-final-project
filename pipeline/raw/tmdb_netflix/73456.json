@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "73456",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 73456,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Barbie: Princess Charm School - Trailer",
+        "key": "FjN4Fh9bOVg",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": false,
+        "id": "5f327b1af1b5710034ed8f1e",
+        "published_at": "2012-11-19T21:06:40.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"You Can Tell She's a Princess\" Music Video",
+        "key": "2-1lrmGqLz0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6a25b58c4e14514106fd3852",
+        "published_at": "2011-08-18T18:01:45.000Z"
+      }
+    ]
+  }
+}

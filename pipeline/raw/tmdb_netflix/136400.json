@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "136400",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 136400,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "2 GUNS Interviews: Denzel Washington, Mark Wahlberg, Paula Patton and Bill Paxton",
+        "key": "qnWIR2jFklo",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": false,
+        "id": "533ec6f2c3a36854480094e9",
+        "published_at": "2013-07-29T19:05:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "2 GUNS - Official International Trailer",
+        "key": "AK6EbfdnTHg",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c488c329251410e1b53ca1f",
+        "published_at": "2013-04-24T03:10:37.000Z"
+      }
+    ]
+  }
+}

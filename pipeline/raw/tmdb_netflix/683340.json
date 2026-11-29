@@ -1,0 +1,132 @@
+{
+  "tmdb_id": "683340",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 683340,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ben Is Sent to a Rodeo",
+        "key": "f6dtDbd_SG0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "677552e3185486515d1289d4",
+        "published_at": "2024-12-28T17:00:41.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Rent On Demand Now | Digital 9/16 | Blu-ray & DVD 9/20",
+        "key": "sNy8tFXcr2M",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "631b78c668afd60093be36b8",
+        "published_at": "2022-09-09T17:10:50.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "What a Story That Would Be Extended Preview",
+        "key": "XHhIgtVAC54",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62fe7908d6d64d008222b8d4",
+        "published_at": "2022-08-18T16:38:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Whataburger\" Official Clip",
+        "key": "l2S-soZ0ApA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62f58858f9183a0091b7104a",
+        "published_at": "2022-07-30T01:00:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Vengeance's B.J. Novak Highlights The Brattle Theater in Cambridge, MA | My Favorite Cinema | Ep. 4",
+        "key": "Nw_jgCdFZ1w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "62f5877dd2f5b5007d92b3f0",
+        "published_at": "2022-07-29T16:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Focus Foodie | Vengeance | Frito Pie | Ep 7",
+        "key": "mlYfVvlxyww",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "62f58770c3bffe007a72ad77",
+        "published_at": "2022-07-28T16:01:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Vengeance's B. J. Novak on Finding Comedy In Your Story | 60 Second Film School",
+        "key": "C-Sxy16QSvM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "62f58789b39e35008f76b7b8",
+        "published_at": "2022-07-26T16:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Playlist Guy\" Official Clip",
+        "key": "SRNCXluRzM0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62da452b61bac4004cb51a2e",
+        "published_at": "2022-07-20T17:09:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"This Is A Story\" Official Clip",
+        "key": "ZAhR5NQvkMI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62da468790dde001114d3500",
+        "published_at": "2022-07-20T17:07:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "POtgL_2qEHY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "628c20546c84927186725755",
+        "published_at": "2022-05-23T18:09:59.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "205587",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 205587,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Judge - Official Trailer [HD]",
+        "key": "ZBvK6ni97W8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5484031a92514175f5003606",
+        "published_at": "2014-06-19T23:30:49.000Z"
+      }
+    ]
+  }
+}

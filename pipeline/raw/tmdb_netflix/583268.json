@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "583268",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 583268,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Someone Somewhere (Deux Moi) - Cedric Klapisch - US Trailer",
+        "key": "UVwCgPwfopo",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "6246674f3344c6006431a166",
+        "published_at": "2020-01-08T17:20:57.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "DEUX MOI \u2013 Bande Annonce VF",
+        "key": "CaJGJD56aQU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d14bb00f44f27001f4202ab",
+        "published_at": "2019-06-27T09:02:03.000Z"
+      }
+    ]
+  }
+}

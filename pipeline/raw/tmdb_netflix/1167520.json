@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1167520",
+  "video_languages": [
+    "en",
+    "es",
+    "null"
+  ],
+  "videos": {
+    "id": 1167520,
+    "results": [
+      {
+        "iso_639_1": "es",
+        "iso_3166_1": "ES",
+        "name": "Anuncio del estreno",
+        "key": "_gt2KrKv46k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6508772c3cd12c00ca569201",
+        "published_at": "2023-08-11T08:00:00.000Z"
+      }
+    ]
+  }
+}

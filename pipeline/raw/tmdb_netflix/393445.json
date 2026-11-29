@@ -1,0 +1,85 @@
+{
+  "tmdb_id": "393445",
+  "video_languages": [
+    "en",
+    "hi",
+    "null"
+  ],
+  "videos": {
+    "id": 393445,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Alizeh - Ae Dil Hai Mushkil | Ranbir | Anushka | Pritam | Amitabh | Arijit I Ash | Shashwat",
+        "key": "QkYWZSetSrQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "58ef6c6392514141f700ce94",
+        "published_at": "2016-11-15T06:30:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Channa Mereya -  Ae Dil Hai Mushkil | Karan Johar | Ranbir | Anushka | Pritam | Arijit Singh",
+        "key": "z-diRlyLGzo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "58ef6c40925141420200cfe5",
+        "published_at": "2016-09-29T06:41:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ae Dil Hai Mushkil | Trailer | Karan Johar | Aishwarya Rai Bachchan | Ranbir Kapoor | Anushka Sharma",
+        "key": "Z_PODraXg4E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6ab660733badb6dcded11cc4",
+        "published_at": "2016-09-23T06:31:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bulleya \u2013 Ae Dil Hai Mushkil | Karan Johar | Aishwarya, Ranbir, Anushka | Pritam | Amit Mishra",
+        "key": "hXh35CtnSyU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "58ef6c18925141423500c69a",
+        "published_at": "2016-09-16T05:30:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ae Dil Hai Mushkil - Full Song Video | Karan Johar | Aishwarya, Ranbir, Anushka | Pritam | Arijit",
+        "key": "vUCM_0evdQY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "58ef6bbac3a368260b00c136",
+        "published_at": "2016-09-06T11:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ae Dil Hai Mushkil | Teaser | Karan Johar | Aishwarya Rai Bachchan, Ranbir Kapoor, Anushka Sharma",
+        "key": "GdNKsW-E_po",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "57cd3580c3a36868860002db",
+        "published_at": "2016-08-30T04:31:52.000Z"
+      }
+    ]
+  }
+}

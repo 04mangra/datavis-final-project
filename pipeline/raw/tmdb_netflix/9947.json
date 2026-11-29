@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "9947",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9947,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Elektra (2005) Teaser",
+        "key": "dxUtr3YV8eY",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Teaser",
+        "official": false,
+        "id": "58b6defac3a3687be600ad54",
+        "published_at": "2016-11-04T05:54:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "ELEKTRA - Trailer",
+        "key": "etfIjKxKzqw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "57e16b29c3a36808b9000651",
+        "published_at": "2016-09-20T10:13:51.000Z"
+      }
+    ]
+  }
+}

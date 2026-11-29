@@ -1,0 +1,85 @@
+{
+  "tmdb_id": "265712",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 265712,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer [Subtitled]",
+        "key": "K4SMJcSyxYk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5f22761e5b12400037269735",
+        "published_at": "2019-05-06T17:37:40.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u4e88\u544a\u7bc7\uff13",
+        "key": "RP-KqRkDWS0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "67a36d2f2588c0d32b8a77c1",
+        "published_at": "2014-07-20T06:00:01.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u4e88\u544a\u7bc7\uff12",
+        "key": "1rkGvf6_i3Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "67a36d4ba224d2999c81172c",
+        "published_at": "2014-07-20T06:00:01.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u4e88\u544a\u7bc7\uff11",
+        "key": "OVw__hIg3IU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "67a36d0a4fcf6595cc8a7b67",
+        "published_at": "2014-04-18T12:00:03.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u7279\u58311",
+        "key": "RpBzGMBdOdo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67a374340d5b4b980a9fdcb7",
+        "published_at": "2014-03-08T06:57:13.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u30d7\u30ed\u30e2\u30fc\u30b7\u30e7\u30f3\u6620\u50cf",
+        "key": "IVuXGgOGR7Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67a3748828a1076d089fd4e6",
+        "published_at": "2013-11-14T01:06:37.000Z"
+      }
+    ]
+  }
+}

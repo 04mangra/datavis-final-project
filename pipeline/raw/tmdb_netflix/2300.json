@@ -1,0 +1,132 @@
+{
+  "tmdb_id": "2300",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 2300,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bugs & Daffy Raid Michael Jordan's House - Movie Clip",
+        "key": "mCHe-e0sLjo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6b024dc9ef9decec543e0b17",
+        "published_at": "2026-11-17T16:00:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Monstars Steal Powers",
+        "key": "ZudKArD31YE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a6dfe32b98b9a1024e97561",
+        "published_at": "2026-06-04T14:00:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Michael Jordan Enters Looney Tunes",
+        "key": "6qwGNB222_A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "690ed751b06013602fdd16de",
+        "published_at": "2025-11-07T13:00:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Tune Squad vs. the Monstars",
+        "key": "eQjIG6ya-30",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6780f70b1431e0591abb314a",
+        "published_at": "2024-11-25T15:00:47.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Movie Preview",
+        "key": "zeg1IiqnZ7Y",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "6209efc4f48b3400666ffae2",
+        "published_at": "2021-07-06T17:59:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official 4K Trailer",
+        "key": "v98aXG562h4",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "60c288071277780029337034",
+        "published_at": "2021-05-11T18:59:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Space Jam Jammin with Bugs Bunny and Michael Jordan",
+        "key": "9yuSmIKOtNk",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": false,
+        "id": "615c3687c8a2d40062334bea",
+        "published_at": "2021-03-03T15:34:56.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Featurette - SPACE JAM (1996)",
+        "key": "y9psvHEMOi4",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Featurette",
+        "official": false,
+        "id": "615c3674b1f68d00676867af",
+        "published_at": "2018-10-19T20:51:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Theatrical Trailer",
+        "key": "17pOeKY17vc",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "63d6e0c2955c650084799bea",
+        "published_at": "2016-10-18T19:00:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer 2",
+        "key": "IzU0x1tlfSQ",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "63d6e0873dc313007d7f41a6",
+        "published_at": "2014-07-08T22:39:23.000Z"
+      }
+    ]
+  }
+}

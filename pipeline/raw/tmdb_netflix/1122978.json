@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1122978",
+  "video_languages": [
+    "en",
+    "id",
+    "null"
+  ],
+  "videos": {
+    "id": 1122978,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 'Why Do You Love Me' | 29 Juni 2023 di Bioskop",
+        "key": "Lj6ZcXo7k9Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "647d79350e29a22be2932443",
+        "published_at": "2023-06-05T05:04:24.000Z"
+      }
+    ]
+  }
+}

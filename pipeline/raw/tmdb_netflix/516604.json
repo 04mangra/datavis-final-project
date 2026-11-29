@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "516604",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 516604,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer #1",
+        "key": "6aD5IFEExX8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "695d5e8e51c6ca0071dd0a6c",
+        "published_at": "2018-10-23T07:39:19.000Z"
+      }
+    ]
+  }
+}

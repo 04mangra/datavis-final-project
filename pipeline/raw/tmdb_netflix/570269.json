@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "570269",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 570269,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trinity Seven: Heavens Library & Crimson Lord(Subtitles) - Green Band Official Trailer",
+        "key": "Fk1iGpUFcjY",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "5c89c8a8925141058ebf7a02",
+        "published_at": "2019-02-28T14:01:00.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u300c\u5287\u5834\u7248 \u30c8\u30ea\u30cb\u30c6\u30a3\u30bb\u30d6\u30f3 \u7b2c2\u5f3e\u300d",
+        "key": "5hJynSQ_JJY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "686ee9e08af615c04d9a53bb",
+        "published_at": "2018-11-27T10:00:01.000Z"
+      }
+    ]
+  }
+}

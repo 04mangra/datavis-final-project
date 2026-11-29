@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "10731",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 10731,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Truth Comes Out",
+        "key": "FKymJMtttqk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6aa1786bef59c71b2ee83637",
+        "published_at": "2026-08-08T14:00:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Client \u2263 1994 \u2263 Trailer",
+        "key": "qo7Lqyt5HDg",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "5976172c92514157ec032b8b",
+        "published_at": "2017-07-24T15:49:50.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Client - Trailer",
+        "key": "EZY7_dCQRgk",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec66cc3a3685448001c5f",
+        "published_at": "2009-10-05T18:23:31.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "11424",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 11424,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "bYIFS2jxwbk",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "624b6d34564ec70050a4ad7d",
+        "published_at": "2014-07-08T22:38:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bing Crosby & Frank Sinatra - Well, Did You Evah (High Society)",
+        "key": "7kq1JQUhwVQ",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Clip",
+        "official": false,
+        "id": "6600be797f6c8d01636f6954",
+        "published_at": "2009-02-05T12:37:21.000Z"
+      }
+    ]
+  }
+}

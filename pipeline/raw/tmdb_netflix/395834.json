@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "395834",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 395834,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Wind River \"Mystery\"- In Cinemas September 8",
+        "key": "dOs5juBatPg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67a2b4a64fcf6595cc8a65c2",
+        "published_at": "2017-08-18T11:50:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Academy Conversations: Wind River",
+        "key": "3fgbJESOFm8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "67a2b45fee3932a6729fca9f",
+        "published_at": "2017-08-02T19:24:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Wind River \"Jeremy Renner Featurette\" - In Cinemas September 8",
+        "key": "e3JVWjpg8Bs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "67a2b49f4fcf6595cc8a65be",
+        "published_at": "2017-07-21T10:39:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "E0qRHABxvfc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "65903131e004a66d63172035",
+        "published_at": "2017-05-29T19:21:57.000Z"
+      }
+    ]
+  }
+}

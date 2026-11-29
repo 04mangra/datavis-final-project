@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "521844",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 521844,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Wedding Year | Official Trailer | In Theaters and On Demand September 20",
+        "key": "qp9sbE8-1y8",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d81eb37869e7500150bb3cb",
+        "published_at": "2019-08-27T18:59:21.000Z"
+      }
+    ]
+  }
+}

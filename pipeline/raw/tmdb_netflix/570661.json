@@ -1,0 +1,121 @@
+{
+  "tmdb_id": "570661",
+  "video_languages": [
+    "en",
+    "de",
+    "null"
+  ],
+  "videos": {
+    "id": 570661,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE COLLINI CASE - The Fingerprints of History",
+        "key": "OxpnxAhKDIU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "628ad3d1b513a813b305b314",
+        "published_at": "2021-09-15T17:30:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE COLLINI CASE - Laywer Showdown",
+        "key": "X2eLwoj14BY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "628ad3e52fdec6005098a9b5",
+        "published_at": "2021-09-09T17:30:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE COLLINI CASE - \"Why did you kill him?\"",
+        "key": "tocO9PjrIsE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "628ad3eff10a1a75c60d8920",
+        "published_at": "2021-09-08T17:30:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE COLLINI CASE - Bloody Footprints",
+        "key": "EpHX6fsxyo4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "628ad3dced2ac200a8cc2866",
+        "published_at": "2021-09-07T17:30:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Collini Case - Trailer",
+        "key": "1mwmM3yozys",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "610d551a7719d7005da68656",
+        "published_at": "2021-08-05T11:05:27.000Z"
+      },
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "Der Fall Collini",
+        "key": "os2miSAeL4c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6004b9ca63e6fb003d03bf1e",
+        "published_at": "2019-09-26T14:50:26.000Z"
+      },
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "DER FALL COLLINI - offizieller Trailer",
+        "key": "Lm91j2-0CvI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5cba4d26c3a3680a6f827623",
+        "published_at": "2019-03-08T14:29:23.000Z"
+      },
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "DER FALL COLLINI - offizieller Teaser 2",
+        "key": "iO8Q0lqH5G4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5cba50c30e0a26105aedebfb",
+        "published_at": "2019-01-27T17:18:02.000Z"
+      },
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "DER FALL COLLINI - offizieller Teaser",
+        "key": "chXvbxDc1Mo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5c4b6c7d0e0a264962d1dd45",
+        "published_at": "2018-12-21T20:26:34.000Z"
+      }
+    ]
+  }
+}

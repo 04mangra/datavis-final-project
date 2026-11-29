@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "256591",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 256591,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Focus - Official Trailer 2 [HD]",
+        "key": "6vY9UPiI4eQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "549889e592514150390001cd",
+        "published_at": "2014-12-22T20:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Focus - Official Trailer [HD]",
+        "key": "btI7yHxn1NU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "54988a0f925141502d0001c4",
+        "published_at": "2014-10-10T23:29:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Focus \u2013 Teaser Trailer \u2013 Official UK Warner Bros.",
+        "key": "A1PqBFHoeTA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dc432f099259c00157bc935",
+        "published_at": "2014-10-09T23:31:07.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "1734",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1734,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "25th Anniversary Trailer",
+        "key": "BOh3mbolnfA",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "699771e8bb890c6e49ba3576",
+        "published_at": "2026-02-19T18:16:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Evelyn O\u2019Connell Fights to Save Her Son",
+        "key": "xD1zK8Plib0",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "68202d6e343fb57fd7ad8cd1",
+        "published_at": "2025-05-10T19:00:50.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Invasion in 4K HDR",
+        "key": "_fTtdWbpLvM",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "65bc7a90d556970162aa06a9",
+        "published_at": "2024-01-31T20:00:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Imhotep's Betrayal - Extended Preview",
+        "key": "7onkiDGOML0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65346c9cc8a5ac011cefcb14",
+        "published_at": "2023-10-21T16:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "ick Fights Imhotep AND the Scorpion King in 4K HDR",
+        "key": "h6m44BdRUVg",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "60f5da4ac439c000465a9bc7",
+        "published_at": "2020-11-14T14:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "ptmLrNpmcBo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dd311aa57d3780018dc67ca",
+        "published_at": "2011-04-18T18:30:55.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "495356",
+  "video_languages": [
+    "en",
+    "tr",
+    "null"
+  ],
+  "videos": {
+    "id": 495356,
+    "results": [
+      {
+        "iso_639_1": "tr",
+        "iso_3166_1": "TR",
+        "name": "Kaybedenler Kul\u00fcb\u00fc Yolda Fragman I 16 Mart'ta Sinemalarda...",
+        "key": "LNJjJQgP3CU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "638f02a4196757023a9c7d1f",
+        "published_at": "2018-02-08T14:01:00.000Z"
+      },
+      {
+        "iso_639_1": "tr",
+        "iso_3166_1": "TR",
+        "name": "Kaybedenler Kul\u00fcb\u00fc Yolda - Teaser",
+        "key": "Kf1gWXwJ-JA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": false,
+        "id": "5a478c310e0a26172400b9ce",
+        "published_at": "2017-10-22T09:00:00.000Z"
+      }
+    ]
+  }
+}

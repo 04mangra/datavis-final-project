@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "239678",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 239678,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "This Is Where I Leave You - Official Trailer [HD]",
+        "key": "fH0cEP0mvlU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "53eff840c3a3685ae2001a43",
+        "published_at": "2014-05-28T14:00:12.000Z"
+      }
+    ]
+  }
+}

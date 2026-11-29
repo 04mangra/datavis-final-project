@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "8488",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 8488,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Hitch and Sara's Jet Ski Date Gone Wrong",
+        "key": "H2moXW-Ksws",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65d7b3a15f6c490185c6a0a9",
+        "published_at": "2024-02-17T19:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "HITCH (2005) \u2013 No Dancing Policy",
+        "key": "xcemo3vJTus",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62b5c7e3df294505c8f8742e",
+        "published_at": "2020-07-10T20:08:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "HITCH (2005) \u2013 Date on the Hudson",
+        "key": "7r2BIqPZoYw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62b5c7edb77d4b008c9950a6",
+        "published_at": "2020-07-10T01:07:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "dMaq_pfxs-0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62b5c83525b955009216c44e",
+        "published_at": "2014-02-01T23:07:44.000Z"
+      }
+    ]
+  }
+}

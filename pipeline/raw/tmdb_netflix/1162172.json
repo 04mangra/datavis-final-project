@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "1162172",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1162172,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Love, Sex & 30 Candles | Trailer | Netflix",
+        "key": "voOQZxKD2LA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64dfb523a3b5e600ff4e1faa",
+        "published_at": "2023-08-07T14:00:00.000Z"
+      }
+    ]
+  }
+}

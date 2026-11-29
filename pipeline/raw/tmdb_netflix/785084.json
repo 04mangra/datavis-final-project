@@ -1,0 +1,228 @@
+{
+  "tmdb_id": "785084",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 785084,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Brendan Fraser Wins Best Actor in a Leading Role for 'The Whale' | 95th Oscars (2023)",
+        "key": "PD2w1NNoNE4",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "64446812a06efe05c4a4e1e4",
+        "published_at": "2023-04-18T14:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'The Whale' Wins Best Makeup and Hairstyling | 95th Oscars (2023)",
+        "key": "fuXFe99ntVE",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "643d17b54d67910469d838fc",
+        "published_at": "2023-04-13T16:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Special Feature - Creating Atmosphere with a Flute",
+        "key": "LKxLnWqlXu4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "641358982667780099a1fd3a",
+        "published_at": "2023-03-14T17:30:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Special Feature - The Apartment",
+        "key": "LZI8oxMv0rA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "64104201ede1b028635c8aa7",
+        "published_at": "2023-03-13T17:46:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Best Actor Brendan Fraser | Oscars95 Press Room Speech",
+        "key": "d8J_ECSA_S4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6414a55a25cd8500d754c824",
+        "published_at": "2023-03-13T04:43:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Makeup and Hairstyling | Adrien Morot, Judy Chin and Annemarie Bradley | Oscars95 Press Room Speech",
+        "key": "g7pR_6h91Bc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6414a926a6c1040082547dc6",
+        "published_at": "2023-03-13T02:29:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Special Feature - Charlie",
+        "key": "mOF-xlbl6NM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "640bf8c2439be10080049080",
+        "published_at": "2023-03-10T22:04:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Hong Chau on Working with The Whale Director Darren Aronofsky | EE BAFTAs Red Carpet",
+        "key": "Rn8enBjLyiQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "655cc46c7f054018d79180c1",
+        "published_at": "2023-02-26T14:48:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"You Left Me\" Official Clip",
+        "key": "BdKIY8oMI_c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63f8e6d969c70f00dca7f828",
+        "published_at": "2023-02-24T13:30:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\u201cPeople Are Amazing\u201d Official Clip",
+        "key": "6-lnBCKXkrs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63f5026a6f97460079602ca8",
+        "published_at": "2023-02-21T14:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Brendan Fraser Talks The \"Transformational\" Experience Of The Whale | EE BAFTAs Red Carpet",
+        "key": "8uGGNPtWaCk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "655cc62f0816c700e01ccfb2",
+        "published_at": "2023-02-19T19:14:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Scene at the Academy: The Whale",
+        "key": "HBlj4Ez8_eo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6403ec7513654500965ce051",
+        "published_at": "2023-02-17T22:26:44.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Four Favorites with Brendan Fraser and Darren Aronofsky",
+        "key": "ql4-egCWdbM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "69b7b48bc494b503c795fadc",
+        "published_at": "2023-01-09T21:30:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Academy Conversations: 'The Whale' with Brendan Fraser, Samuel D. Hunter, Adrien Morot & more",
+        "key": "djl9hbNC8X0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "63d1137e9f51af00dc256f3b",
+        "published_at": "2022-12-20T20:00:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "nWiQodhMvz4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "639a338557d378008c2467da",
+        "published_at": "2022-12-14T13:57:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "D30r0CwtIKc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "636a6575391b9c007e8bb46f",
+        "published_at": "2022-11-08T13:58:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Whale at the BFI London Film Festival 2022",
+        "key": "PKJTodSXXsk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "63486f7e2d8ef30098c9a3c8",
+        "published_at": "2022-10-12T13:10:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE WHALE Q&A | TIFF 2022",
+        "key": "t74-NCaubbk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65415f0642022800ea54b061",
+        "published_at": "2022-09-12T19:45:26.000Z"
+      }
+    ]
+  }
+}

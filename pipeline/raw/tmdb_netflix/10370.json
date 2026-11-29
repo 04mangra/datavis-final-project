@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "10370",
+  "video_languages": [
+    "en",
+    "de",
+    "null"
+  ],
+  "videos": {
+    "id": 10370,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Premutos Red Band Trailer",
+        "key": "dA0LfpVNU7o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6302160bc2f44b007d24e0ce",
+        "published_at": "2021-09-25T23:41:38.000Z"
+      },
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "PREMUTOS - DER GEFALLENE ENGEL [Official Trailer] 1997 HQ",
+        "key": "3RmBAwPvrNo",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": false,
+        "id": "622aefd4a579f9006f1d050b",
+        "published_at": "2013-03-30T08:30:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Premutos: The Fallen Angel (1997) Trailer",
+        "key": "4nPePm4Hqls",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": false,
+        "id": "65d80a6b40d0fe0147a0221b",
+        "published_at": "2008-02-02T03:21:53.000Z"
+      }
+    ]
+  }
+}

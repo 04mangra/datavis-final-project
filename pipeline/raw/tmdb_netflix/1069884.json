@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "1069884",
+  "video_languages": [
+    "en",
+    "te",
+    "null"
+  ],
+  "videos": {
+    "id": 1069884,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Aadikeshava Theatrical Trailer | Panja Vaisshnav Tej, Sreeleela | Srikanth Reddy | GV Prakash",
+        "key": "vA1DXbjnR6Q",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "655f8c8f7dfda600c4f73798",
+        "published_at": "2023-11-20T12:08:41.000Z"
+      },
+      {
+        "iso_639_1": "te",
+        "iso_3166_1": "IN",
+        "name": "#AadiKeshava - Official Trailer | Panja Vaisshnav Tej, Sreeleela | GV Prakash Kumar",
+        "key": "AF-ZVSS1B0o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "654ac5734d0e8d01398f9801",
+        "published_at": "2023-08-05T14:04:56.000Z"
+      }
+    ]
+  }
+}

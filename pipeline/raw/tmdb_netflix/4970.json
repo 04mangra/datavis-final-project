@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "4970",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 4970,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ghost In The Pool",
+        "key": "3tiksc_QxKo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69f5feae31add20c7f20ff61",
+        "published_at": "2026-04-20T13:00:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "What Would You Do?",
+        "key": "cfdS83cFYqE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a29b6b48044e218cc4d138e",
+        "published_at": "2024-12-23T17:00:41.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Back To The Scene Of The Crime",
+        "key": "HekOeukut6Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "677c7c8fec51791dfe66a225",
+        "published_at": "2024-12-19T15:00:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Are You Scared??",
+        "key": "CaySuWSotOw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "677c7cb54bf0f0e3b474e36a",
+        "published_at": "2024-04-01T14:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Theatrical Trailer",
+        "key": "STxbF5tl5T0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64c44fcc9b6e4700ff35d2dc",
+        "published_at": "2015-09-21T22:08:43.000Z"
+      }
+    ]
+  }
+}

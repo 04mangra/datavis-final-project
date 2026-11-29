@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "654028",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 654028,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "HVzBwSOcBaI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f8d903889f749003901992b",
+        "published_at": "2020-10-19T13:00:00.000Z"
+      }
+    ]
+  }
+}

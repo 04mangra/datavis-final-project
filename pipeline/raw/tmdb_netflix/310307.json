@@ -1,0 +1,120 @@
+{
+  "tmdb_id": "310307",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 310307,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Feaurette #1",
+        "key": "Nhx9vWlshJ8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65d0b66ffcb8cc017b454d30",
+        "published_at": "2017-02-15T11:56:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Featurette #2",
+        "key": "8ycQir1u8Mk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65d0b6b520ecaf01632eeeb9",
+        "published_at": "2017-02-15T11:56:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Drive Thru Clip",
+        "key": "0TzbHOU758k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65d0b6787b7b4d01875721e4",
+        "published_at": "2017-02-15T11:35:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Michael Keaton is \"Terrific\" TV Spot",
+        "key": "Z9Fa_IEKsGo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "65d0b681fd63000186ca6d4b",
+        "published_at": "2017-02-09T16:14:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'Concept of Winning' Clip",
+        "key": "SnqXY9eYPRU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65d0b6937b7b4d01875721f4",
+        "published_at": "2017-02-08T12:57:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'Franchise the Damn Thing' Clip",
+        "key": "xKiLNLWuHhM",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Clip",
+        "official": true,
+        "id": "65d0b6a5f2cf25017ae1c604",
+        "published_at": "2017-02-03T10:27:59.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'Selling the American Dream' Clip",
+        "key": "BGIPdZsltVY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65d0b6ac69c70f0186989ffd",
+        "published_at": "2017-02-03T10:27:56.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'You're in the Real Estate Business' Clip",
+        "key": "LJdWtC1wql0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65d0b69e2dda89017bdc61ba",
+        "published_at": "2017-02-03T10:27:54.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official UK Trailer",
+        "key": "oprJX5BomEc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d37a39be54d5d2490da5cd6",
+        "published_at": "2017-01-09T09:04:04.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1037402",
+  "video_languages": [
+    "en",
+    "tr",
+    "null"
+  ],
+  "videos": {
+    "id": 1037402,
+    "results": [
+      {
+        "iso_639_1": "tr",
+        "iso_3166_1": "TR",
+        "name": "Mahalleden Arkada\u015flar - Fragman (4 Kas\u0131m'da Sinemalarda)",
+        "key": "4u89-Ttn6A4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6371cdc2d48cee009b9ac30e",
+        "published_at": "2022-10-14T15:22:53.000Z"
+      }
+    ]
+  }
+}

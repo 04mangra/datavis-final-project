@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "76544",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 76544,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official US Trailer",
+        "key": "QTBpTHLqrD0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dd2a6ed356a710017eb50eb",
+        "published_at": "2013-09-04T21:05:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official UK Trailer",
+        "key": "P0i0ddd91xA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dd2a6ad356a710017eb5076",
+        "published_at": "2013-06-13T09:56:23.000Z"
+      }
+    ]
+  }
+}

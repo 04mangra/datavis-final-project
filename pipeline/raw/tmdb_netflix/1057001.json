@@ -1,0 +1,85 @@
+{
+  "tmdb_id": "1057001",
+  "video_languages": [
+    "en",
+    "ko",
+    "null"
+  ],
+  "videos": {
+    "id": 1057001,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "[\uadc0\uacf5\uc790] Global Trailer (The Childe)",
+        "key": "8gvCPmB4RfM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "678df9634b96e0ea5f430583",
+        "published_at": "2024-11-29T04:51:14.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "[\uadc0\uacf5\uc790 The Childe] 15\ucd08 \ub9ac\ubdf0 \uc608\uace0",
+        "key": "Unb1_gSPLpQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6492d0604ba522011cf49515",
+        "published_at": "2023-06-19T01:02:06.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "[\uadc0\uacf5\uc790 The Childe] \uba54\uc778 \uc608\uace0\ud3b8 (30\ucd08 \uce74\ud53c\ud50c\ub808\uc774 ver.)",
+        "key": "1A0RjJKl2Ls",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6492d067c2823a00c5fced42",
+        "published_at": "2023-06-13T03:22:26.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "[\uadc0\uacf5\uc790 The Childe] \uba54\uc778 \uc608\uace0\ud3b8",
+        "key": "Obc6ecquoA0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "647c5a79caef2d00df88fdb4",
+        "published_at": "2023-06-01T03:00:09.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "[\uadc0\uacf5\uc790 The Childe] \uccb4\uc774\uc2f1 \uc601\uc0c1",
+        "key": "rV5NiPKcOSs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "647c5a7f0e29a200f98242be",
+        "published_at": "2023-05-25T22:45:01.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "[\uadc0\uacf5\uc790 The Childe] \ud2f0\uc800 \uc608\uace0\ud3b8",
+        "key": "mfvHd1OsRLc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "646359ed8c44b978071eff89",
+        "published_at": "2023-05-15T09:00:10.000Z"
+      }
+    ]
+  }
+}

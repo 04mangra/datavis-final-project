@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "11918",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 11918,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Superhero Movie - Theatrical Trailer - 1080p",
+        "key": "9QDtDtj0WcM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec671c3a368544800213c",
+        "published_at": "2012-01-21T10:14:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Superhero Movie [2008]Theatrical Trailer[HD 480P]RlsTv.Com",
+        "key": "Ht6zgO94Xmg",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec671c3a368544800213b",
+        "published_at": "2008-07-26T14:16:44.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "303991",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 303991,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Graveyard Scene",
+        "key": "IP-q4VMesto",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "66e5358864dbb3be182e2a4b",
+        "published_at": "2024-08-28T21:30:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Gun Scene",
+        "key": "ZiO4R04dhFw",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "66e5356f64dbb3be182e2a2e",
+        "published_at": "2024-08-27T21:30:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "I'm Just Swinging Through",
+        "key": "vbLH9-xGnI0",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "66e535776a2bdd4004fd50d5",
+        "published_at": "2024-08-26T21:30:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "3UnSXelOJo0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571cd202c3a3684e620016fd",
+        "published_at": "2016-02-04T17:38:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "DEMOLITION Press Conference | Festival 2015",
+        "key": "35ocW3RpHNI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6860029456bd33888f3038f1",
+        "published_at": "2015-09-11T13:22:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer",
+        "key": "eTJ1qS7KOm4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571cd1e69251414a870017a7",
+        "published_at": "2015-09-08T18:40:45.000Z"
+      }
+    ]
+  }
+}

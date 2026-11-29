@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "1339676",
+  "video_languages": [
+    "en",
+    "ml",
+    "null"
+  ],
+  "videos": {
+    "id": 1339676,
+    "results": [
+      {
+        "iso_639_1": "ml",
+        "iso_3166_1": "IN",
+        "name": "Release Teaser",
+        "key": "bsRS0c0VOpo",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": false,
+        "id": "6a4cd6d46bdae7ff5b140c4b",
+        "published_at": "2026-07-07T10:27:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "I,Nobody Trailer - Malayalam| Prithviraj Sukumaran| Parvathy Thiruvothu| Nisam Basheer| Jakes Bejoy",
+        "key": "NA_7tmxv4_c",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "6a81aaf64915c0333a63bc5c",
+        "published_at": "2026-06-18T11:30:07.000Z"
+      },
+      {
+        "iso_639_1": "ml",
+        "iso_3166_1": "IN",
+        "name": "Teaser",
+        "key": "hLSAQlpTCKE",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": false,
+        "id": "69f4bc4990bf55898c81687a",
+        "published_at": "2026-05-01T10:30:56.000Z"
+      }
+    ]
+  }
+}

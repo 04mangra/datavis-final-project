@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "866413",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 866413,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Roscoe's Scene",
+        "key": "gchPb1y3iMM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6534126da0be2800e2383898",
+        "published_at": "2023-01-31T18:57:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Blooper Reel",
+        "key": "7lSzGK5HR1M",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Bloopers",
+        "official": true,
+        "id": "653412362b210800e23c3d02",
+        "published_at": "2023-01-30T22:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Barbershop Scene",
+        "key": "zHwf7OZRCnk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65341278a0be280139a2686a",
+        "published_at": "2023-01-29T14:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser #2",
+        "key": "JbzBelznMoM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "63cecb544f9a99008ea0ac42",
+        "published_at": "2023-01-23T16:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "pCMHc-IFAB0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63b6f02024b333007ccd656e",
+        "published_at": "2023-01-05T15:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser",
+        "key": "Lcd0df7jwpM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "638eb782cf1afd00c033df24",
+        "published_at": "2022-12-05T15:30:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "44129",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 44129,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "How To Destroy People's Lives",
+        "key": "nVa4_r7vu3Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a4141deb831639287c0e69b",
+        "published_at": "2026-06-12T14:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "4D2ieQvJQTY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6a4142398a10feca6719160c",
+        "published_at": "2011-01-05T19:46:23.000Z"
+      }
+    ]
+  }
+}

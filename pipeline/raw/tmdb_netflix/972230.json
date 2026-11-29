@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "972230",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 972230,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Maybe I Do | Official Clip (HD) | He's Outside",
+        "key": "sCtsoGU8Uec",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63d518cc12b10e007fdaa40a",
+        "published_at": "2023-01-19T19:03:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "Z11QkNvMZpc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63a7530acb5c8e008003fef5",
+        "published_at": "2022-12-19T19:24:38.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "tmdb_id": "988667",
+  "video_languages": [
+    "en",
+    "vi",
+    "null"
+  ],
+  "videos": {
+    "id": 988667,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Furies | Official Trailer | Netflix",
+        "key": "mxj5DQZjcsc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6400fa87278d8a00ba51b460",
+        "published_at": "2023-02-28T03:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THANH SO\u0301I | OFFICIAL TRAILER | 30.12.2022",
+        "key": "v5Pka1nRMnI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "639615a5a0f1a200e2aa3303",
+        "published_at": "2022-11-28T11:59:26.000Z"
+      },
+      {
+        "iso_639_1": "vi",
+        "iso_3166_1": "VN",
+        "name": "THANH SO\u0301I | OFFICIAL TRAILER | KH\u1edeI CHI\u1ebeU 30.12.2022",
+        "key": "kUc4LuzPEDE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "63846b555b4fed0098f0a046",
+        "published_at": "2022-11-28T04:00:09.000Z"
+      },
+      {
+        "iso_639_1": "vi",
+        "iso_3166_1": "VN",
+        "name": "H\u00c0NH TR\u00ccNH L\u00c0M PHIM THANH S\u00d3I | THE MAKING OF THANH S\u00d3I",
+        "key": "dh0qzyXnncA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": false,
+        "id": "63846b6aa410c800c885d0df",
+        "published_at": "2022-11-25T14:00:10.000Z"
+      },
+      {
+        "iso_639_1": "vi",
+        "iso_3166_1": "VN",
+        "name": "THANH S\u00d3I - BTS: \u0110\u1ed2NG \u00c1NH QU\u1ef2NH - \u0110\u1ea2 N\u1eee M\u1edaI C\u1ee6A \u0110I\u1ec6N \u1ea2NH VI\u1ec6T | KC: 22.04.2022",
+        "key": "UnrPfZ9k0Uo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": false,
+        "id": "63846b82b3316b0084a831b8",
+        "published_at": "2022-03-30T13:00:30.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1020975",
+  "video_languages": [
+    "en",
+    "nl",
+    "null"
+  ],
+  "videos": {
+    "id": 1020975,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Hotel Sinestra trailer (2022) | Nu verkrijgbaar op VOD",
+        "key": "Goz3v2j22Po",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6598e0e689b5610149abbc66",
+        "published_at": "2022-10-06T09:00:11.000Z"
+      }
+    ]
+  }
+}

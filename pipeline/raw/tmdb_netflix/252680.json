@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "252680",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 252680,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Moms' Night Out: Official Trailer",
+        "key": "Leb6Vnhbp1A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec729c3a368544800bc44",
+        "published_at": "2014-01-21T11:52:16.000Z"
+      }
+    ]
+  }
+}

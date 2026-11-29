@@ -1,0 +1,180 @@
+{
+  "tmdb_id": "6479",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 6479,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Will Smith is legend",
+        "key": "IvCjMq0wD4I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a25f18cce9ff869da5adfaf",
+        "published_at": "2026-03-19T16:00:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Darkseekers Secret Attack",
+        "key": "D9SYSFwZga8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69f61d638a10140e9d42206d",
+        "published_at": "2026-03-13T13:00:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Tricked by Darkseekers",
+        "key": "TlrUngKhm4w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6963d8b7eb03527b571d914b",
+        "published_at": "2026-01-10T15:01:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Alternate Ending",
+        "key": "XVEjtloKlpM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6942c964c2cd9d53a54e3eee",
+        "published_at": "2025-12-16T12:08:47.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Movie Preview",
+        "key": "pqtRyeZ18YM",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "663929e62faf4d0127c68d3d",
+        "published_at": "2021-02-01T18:59:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer #2",
+        "key": "4uDU6SUpr8k",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "66392d4e94d8a8012b33c978",
+        "published_at": "2014-07-09T00:12:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Motion Comics - \"Sacrificing The Few ForThe Many\"",
+        "key": "AijGcOYpvAQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "66392a76358da7012756fba0",
+        "published_at": "2012-11-19T18:54:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Alternate Ending | Official Behind The Scenes",
+        "key": "nGUrIqR4Zh8",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "66392adfe92d830121d45602",
+        "published_at": "2012-11-19T18:51:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Turning Manhattan Into a Dystopian Wasteland",
+        "key": "neKoqdDrDjs",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "66392c9ee92d830127d43fac",
+        "published_at": "2012-11-19T18:51:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "sFNPNT_4Qww",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58c3d499c3a3681a4a002433",
+        "published_at": "2012-11-19T18:51:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Animated Comics 2: Isolation",
+        "key": "05o3zXiAEDw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "66392a64358da7012756fb9e",
+        "published_at": "2012-11-19T18:51:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Deleted Scenes with Commentary",
+        "key": "Py4--_Uwujs",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Featurette",
+        "official": true,
+        "id": "66392ac05ad76b012905e62a",
+        "published_at": "2012-11-19T18:51:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Creating a Legend",
+        "key": "fyZ4Qf4V2q4",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "66392b935a469001223ec1c5",
+        "published_at": "2012-11-19T18:51:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Animated Comics 3: Shelter",
+        "key": "pdNYgeI5zys",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "66392a8ac9054f0130918286",
+        "published_at": "2012-11-19T18:51:10.000Z"
+      }
+    ]
+  }
+}

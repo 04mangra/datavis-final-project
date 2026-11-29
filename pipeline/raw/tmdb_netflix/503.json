@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "503",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 503,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "lMBnf57f3AU",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "6890712635be685e38b7f56a",
+        "published_at": "2025-08-04T08:04:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Trailer",
+        "key": "K-Hcdd_t9gg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "683a42e2351b76f16ed20b9a",
+        "published_at": "2025-05-30T15:12:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Massive Wave Hits The Ship",
+        "key": "piYigIOzyv0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "683ede0cce37888c4fad85e5",
+        "published_at": "2024-08-29T14:00:50.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Poseidon (2006) Official Trailer - Emmy Rossum, Kurt Russell Movie HD",
+        "key": "PLcLUEE2pyY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "575983e8c3a3683e88002f6e",
+        "published_at": "2016-06-07T15:49:47.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "tmdb_id": "453405",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 453405,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Will Smith Snipes a Man on Moving Train",
+        "key": "CCQAFVoWFX8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6666ef060a6a4c7ad1e9d857",
+        "published_at": "2024-06-08T12:59:50.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "GEMINI MAN | Extended Preview | Paramount Movies",
+        "key": "aQyJO0zrjyc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6671a00fd34e4cc3bf83d455",
+        "published_at": "2019-12-23T14:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Gemini Man | 3D+ Featurette | Paramount Pictures International",
+        "key": "cl0AcnJmSWw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "66719ff7245b1b0a770dfc0d",
+        "published_at": "2019-10-04T21:22:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Gemini Man | International Locations Featurette | Paramount Pictures International",
+        "key": "EU-Fokau4Nc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "66719fee6f9d6951b33f133e",
+        "published_at": "2019-10-04T01:26:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Gemini Man - Bike Fight Clip (2019) - Paramount Pictures",
+        "key": "2ldrMDw1oSg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5daa8662223a8b001355df64",
+        "published_at": "2019-09-24T16:18:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Gemini Man | Ang Lee Featurette | Paramount Pictures International",
+        "key": "cDJiO_RoPB4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "66719fe683165047596ab68b",
+        "published_at": "2019-09-09T13:07:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Gemini Man - Official Trailer 2 (2019) - Paramount Pictures",
+        "key": "6orc_lHvJKY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d39b500ab684969a5865671",
+        "published_at": "2019-07-25T13:01:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Gemini Man - Behind-The-Scenes Featurette (2019) - Paramount Pictures",
+        "key": "wcXOigIgGvw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "5d391ecde54d5d2533da7440",
+        "published_at": "2019-07-24T13:00:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Gemini Man (2019) - Official Trailer - Paramount Pictures",
+        "key": "AbyJignbSj0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5cbf2e5e0e0a26105af50241",
+        "published_at": "2019-04-23T13:00:03.000Z"
+      }
+    ]
+  }
+}

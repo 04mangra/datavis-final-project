@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "331313",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 331313,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Keeping Up With the Joneses | A Lot In Common | Now on Digital HD, Blu-ray & DVD",
+        "key": "MHbP6Urqekw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5876c338c3a3682d2b002991",
+        "published_at": "2017-01-11T20:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Keeping Up With the Joneses | Official Trailer [HD] | 20th Century FOX",
+        "key": "nPfYXXg65qA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "57975ba99251413b1800456c",
+        "published_at": "2016-06-22T13:28:36.000Z"
+      }
+    ]
+  }
+}

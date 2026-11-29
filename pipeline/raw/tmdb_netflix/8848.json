@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "8848",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 8848,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Bank Job - Trailer",
+        "key": "WB3oylmcFzg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "575ddb419251413eb2000773",
+        "published_at": "2011-09-28T11:32:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Bank Job - Trailer",
+        "key": "tdiWAhlVOBY",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "575ddd29c3a36879bb001651",
+        "published_at": "2011-01-01T22:57:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Bank Job - official UK trailer. Lionsgate Films",
+        "key": "P-yikylK5gI",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c956edfc3a3682e5ff43957",
+        "published_at": "2008-01-02T12:29:40.000Z"
+      }
+    ]
+  }
+}

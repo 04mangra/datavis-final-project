@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "18927",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 18927,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Stander (2003) 35mm film trailer, scope hard matte, 4K",
+        "key": "6f_yZ7gXaVw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "629f4ac985005d0052b91f9e",
+        "published_at": "2022-05-15T16:00:03.000Z"
+      }
+    ]
+  }
+}

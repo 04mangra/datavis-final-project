@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "1119173",
+  "video_languages": [
+    "en",
+    "da",
+    "null"
+  ],
+  "videos": {
+    "id": 1119173,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [Subtitled]",
+        "key": "8Yt1D8rj_RA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6459fa22156cc7013ff20aa2",
+        "published_at": "2023-05-09T07:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser",
+        "key": "JtgKAyxfM1k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "644ba38afba6250558d5c3e0",
+        "published_at": "2023-04-28T07:00:00.000Z"
+      }
+    ]
+  }
+}

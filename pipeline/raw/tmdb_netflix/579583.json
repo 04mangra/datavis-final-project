@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "579583",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 579583,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Pete Davidson vs Bill Burr",
+        "key": "r7fKGEhgmq8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "659f62810328b9012d8a8881",
+        "published_at": "2024-01-02T20:00:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Judd Apatow on The King of Staten Island | Live Q&A",
+        "key": "R1dRBn6zdVY",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "6237cd9d89f749004698878c",
+        "published_at": "2020-06-30T22:59:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Who Is Pete?",
+        "key": "7np6nTJ7VOU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "5ed06e7521c4ca001fdcd46c",
+        "published_at": "2020-05-11T22:57:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "azkVr0VUSTA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5eb584a4c3514c001f561bf3",
+        "published_at": "2020-05-08T04:28:54.000Z"
+      }
+    ]
+  }
+}

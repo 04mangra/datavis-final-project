@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "13333",
+  "video_languages": [
+    "en",
+    "cn",
+    "null"
+  ],
+  "videos": {
+    "id": 13333,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Fight Night",
+        "key": "GTY0-WFKWAc",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "64f9b0eee0ca7f00ec8a5be7",
+        "published_at": "2023-09-06T11:53:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Log fight (Long-lost unseen footage!)",
+        "key": "cOzZvpNXoVY",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": true,
+        "id": "64b7c290a806730144925bfb",
+        "published_at": "2023-07-19T10:36:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Arrow Trailer",
+        "key": "Wt6-3Sim6Gs",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "64b160112cde98012ead2236",
+        "published_at": "2023-07-14T14:14:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "B-G-jRhjCfE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f199681c1ffbd0033711ad0",
+        "published_at": "2016-09-21T02:23:32.000Z"
+      }
+    ]
+  }
+}

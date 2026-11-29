@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1107598",
+  "video_languages": [
+    "en",
+    "tr",
+    "null"
+  ],
+  "videos": {
+    "id": 1107598,
+    "results": [
+      {
+        "iso_639_1": "tr",
+        "iso_3166_1": "TR",
+        "name": "G\u0130ZEML\u0130 ADA MEN\u00c7UNA - 7 N\u0130SAN 2023 S\u0130NEMALARDA !",
+        "key": "YFYtDEbCSpI",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "6432ccd66dea3a0112e4d0f6",
+        "published_at": "2023-03-23T11:08:50.000Z"
+      }
+    ]
+  }
+}

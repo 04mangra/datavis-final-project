@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "853821",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 853821,
+    "results": [
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u300e\u30cf\u30cb\u30fc\u30ec\u30e2\u30f3\u30bd\u30fc\u30c0\u300f\u4e88\u544a60\u79d2\u301011/24(\u6c34)BD\uff65DVD\u767a\u58f2\uff06\u914d\u4fe1\u958b\u59cb\u60c5\u5831\u4ed8\u304d\u3011",
+        "key": "LMDZiAT5HP8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62f594f41d3143007a8fca83",
+        "published_at": "2021-09-02T14:58:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "[Trailer] Honey Lemon Soda (Raul \u00d7 Ai Yoshikawa)",
+        "key": "rT0uZtbCcvE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": false,
+        "id": "60fc4f7299d5c3007f0fb29c",
+        "published_at": "2021-03-24T13:15:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\u6620\u753b\u300e\u30cf\u30cb\u30fc\u30ec\u30e2\u30f3\u30bd\u30fc\u30c0\u300f\u672c\u4e88\u544a\u30107.9\uff08Fri\uff09ROADSHOW\u3011",
+        "key": "Ck3n4Y1Zy2g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "60fc4f482afb25002ceacee0",
+        "published_at": "2021-03-23T22:01:50.000Z"
+      }
+    ]
+  }
+}

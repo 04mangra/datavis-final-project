@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "491725",
+  "video_languages": [
+    "en",
+    "el",
+    "null"
+  ],
+  "videos": {
+    "id": 491725,
+    "results": [
+      {
+        "iso_639_1": "el",
+        "iso_3166_1": "GR",
+        "name": "THE BACHELOR 2 - TRAILER",
+        "key": "jlyk198jThM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5a2c288b9251410330134b77",
+        "published_at": "2017-11-30T10:31:55.000Z"
+      },
+      {
+        "iso_639_1": "el",
+        "iso_3166_1": "GR",
+        "name": "THE BACHELOR 2 - TEASER (please turn off your cell phone)",
+        "key": "4o_cdoB0A5U",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": false,
+        "id": "5a2c287392514103331386b3",
+        "published_at": "2017-10-10T09:35:54.000Z"
+      }
+    ]
+  }
+}

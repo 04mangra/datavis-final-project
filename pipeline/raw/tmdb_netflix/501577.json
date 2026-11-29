@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "501577",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 501577,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "DiO84V99UrQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5cb9f3f00e0a26105aed5a0e",
+        "published_at": "2019-03-26T19:24:38.000Z"
+      }
+    ]
+  }
+}

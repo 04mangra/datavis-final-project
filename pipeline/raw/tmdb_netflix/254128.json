@@ -1,0 +1,120 @@
+{
+  "tmdb_id": "254128",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 254128,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "San Andreas - Now Playing TV Spot [HD]",
+        "key": "0o9k9stwVR0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58f69756c3a36841e8003607",
+        "published_at": "2015-05-29T22:12:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "San Andreas - TV Spot 4 [HD]",
+        "key": "24a2bk3JnFM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58f6971bc3a36841900035fd",
+        "published_at": "2015-05-29T01:56:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "San Andreas - \"California Dreamin'\"",
+        "key": "F1ZewAPl7L0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58f696ddc3a368416d00379c",
+        "published_at": "2015-05-27T18:42:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "San Andreas - TV Spot 3 [HD]",
+        "key": "Nzc8u3czK1g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58f696fec3a36841900035f0",
+        "published_at": "2015-05-18T21:39:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "San Andreas - TV Spot 2 [HD]",
+        "key": "CUpzZtET3go",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58f6964dc3a3684190003585",
+        "published_at": "2015-05-09T01:13:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "San Andreas - Official Trailer 3 [HD]",
+        "key": "SzRbK9qIhBs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58ba5f499251416073019c44",
+        "published_at": "2015-05-04T17:00:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "San Andreas - TV Spot 1 [HD]",
+        "key": "uOh7x6WsNAw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58f69623c3a368416d003721",
+        "published_at": "2015-04-14T23:45:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "San Andreas - Official Trailer 2 [HD]",
+        "key": "23VflsU3kZE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58f695a09251415dec0038c7",
+        "published_at": "2015-03-10T03:35:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer",
+        "key": "Bz9e0PGSDeU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "548759d39251417005000217",
+        "published_at": "2014-12-09T18:00:01.000Z"
+      }
+    ]
+  }
+}

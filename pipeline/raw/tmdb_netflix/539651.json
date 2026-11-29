@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "539651",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 539651,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "DON'T LET GO | Official Together :15 | IN THEATRES AUGUST 30",
+        "key": "wi3VH-zDFYM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5d5b5c5860c75100138d54fd",
+        "published_at": "2019-08-15T17:19:50.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "DON\u2019T LET GO | FOUNDATION :30 | IN THEATRES AUGUST 30",
+        "key": "PXc-bbAGDrc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5d5b5c622495ab00182fd448",
+        "published_at": "2019-08-09T19:14:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "DON'T LET GO | TOGETHER :30 | IN THEATRES AUGUST 30",
+        "key": "hmqoKDPbM5A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5d5b5c815690b5397aff624a",
+        "published_at": "2019-08-09T19:13:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "DON\u2019T LET GO | OFFICIAL MOVIE TRAILER | IN THEATRES AUGUST 30",
+        "key": "-G4QuUXlLCk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d3531152f8d095259e0b8ca",
+        "published_at": "2019-07-16T15:53:37.000Z"
+      }
+    ]
+  }
+}

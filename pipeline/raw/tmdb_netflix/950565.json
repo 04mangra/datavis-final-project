@@ -1,0 +1,85 @@
+{
+  "tmdb_id": "950565",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 950565,
+    "results": [
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u3053\u308c\u304c\u6975\u4e3b\u592b\u9053\u6d41\u904b\u52d5\u4f1a\uff01\uff1f\u672c\u7de8\u6620\u50cf",
+        "key": "eF2wgUyvA2U",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62e8dd62357c000060be5a8f",
+        "published_at": "2022-05-24T03:36:33.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\uff1c\u500b\u6027\u8c4a\u304b\u306a\u30ad\u30e3\u30e9\uff1e\u7de8\u30002\u5206\u3067\u308f\u304b\u308b\uff01\u7279\u5225\u6620\u50cf",
+        "key": "3xplYryWwEw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "62e8dd596d9fe80059757c71",
+        "published_at": "2022-05-11T03:01:07.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u9f8d\u3068\u8fd1\u85e4\u521d\u5bfe\u6c7a\uff01\u3000\u672c\u7de8\u6620\u50cf",
+        "key": "Jm5poLIpYcU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "62e8dd52e640d6006289d5ed",
+        "published_at": "2022-04-27T03:02:09.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u672c\u4e88\u544a15\u79d2",
+        "key": "Ul1V3QJj5Nk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "62e8dd77357c000060be5a9e",
+        "published_at": "2022-04-06T05:54:57.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u672c\u4e88\u544a30\u79d2",
+        "key": "ioP_S62xbUU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "62e8dd6cf1b5710059573dd4",
+        "published_at": "2022-04-05T00:13:23.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u672c\u4e88\u544a60\u79d2",
+        "key": "nQnUwmIq9Fo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "645d49d0ad50f001388201c9",
+        "published_at": "2022-04-05T00:13:10.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "869334",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 869334,
+    "results": [
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300e\u30de\u30a4\u30fb\u30c0\u30c7\u30a3\u300f\u65b0\u4e88\u544a\u7de8",
+        "key": "oYQvc-sEhoU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "63e92e37d388ae008698e0d8",
+        "published_at": "2021-09-21T13:00:19.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u30e0\u30ed\u30c4\u30e8\u30b7\u521d\u4e3b\u6f14\u6620\u753b\u300e\u30de\u30a4\u30fb\u30c0\u30c7\u30a3\u300f\u672c\u4e88\u544a",
+        "key": "4nGiUHOjDRQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "63e92e3ca2e602007bb7c62b",
+        "published_at": "2021-08-01T23:00:00.000Z"
+      }
+    ]
+  }
+}

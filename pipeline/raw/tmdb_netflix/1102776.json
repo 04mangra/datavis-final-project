@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "1102776",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 1102776,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "AKA (2023) Bande annonce VF",
+        "key": "gWQ8dWfUDoo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6783ca85c5d2e96e267b8f1e",
+        "published_at": "2023-03-30T09:45:17.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Bande-annonce",
+        "key": "KzsUj_BUqHY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6425483fc044290213048f33",
+        "published_at": "2023-03-30T08:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [Subtitled]",
+        "key": "044PUmZQd1g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64263da29cc67b00779e9bb6",
+        "published_at": "2023-03-30T08:00:00.000Z"
+      }
+    ]
+  }
+}

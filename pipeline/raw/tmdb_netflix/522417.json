@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "522417",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 522417,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Scorpion King: Book of Souls | Jackals and Fight | Own it 10/23 on Blu-ray, DVD & Digital",
+        "key": "SXAO4ieyY3Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5caabcf1c3a3683f45630f7e",
+        "published_at": "2018-10-24T21:08:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Scorpion King: Book of Souls | Trailer | Own it 10/23 on Blu-ray, DVD & Digital",
+        "key": "5wyk2rK0kzI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "621b20acd185720044abebb8",
+        "published_at": "2018-09-10T19:46:35.000Z"
+      }
+    ]
+  }
+}

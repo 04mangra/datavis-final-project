@@ -1,0 +1,204 @@
+{
+  "tmdb_id": "809140",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 809140,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Father Stu: Reborn Extended Preview",
+        "key": "wT3MoXi8I2E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6426bf1dc0442901f001a9aa",
+        "published_at": "2023-03-29T16:00:41.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Back In Movie Theaters December 9",
+        "key": "1WAeuA1W7iY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6362a3e45ca7040091ecb227",
+        "published_at": "2022-11-02T17:01:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Extended Preview",
+        "key": "0HbZIMZSwf0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62959265f8e98200510a0512",
+        "published_at": "2022-05-28T00:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "International Trailer",
+        "key": "GTQ4ArOchf8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62a9f1855a5ed03269f4ccdd",
+        "published_at": "2022-04-27T09:08:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "You Don\u2019t Know Stu | Legacy",
+        "key": "y1b6JDBb2dQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6265ebe16eecee30f1d9b656",
+        "published_at": "2022-04-08T19:00:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "You Don\u2019t Know Stu | A Real Character",
+        "key": "0_-txl7veKY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "624fa459a055ef009dd0f4e8",
+        "published_at": "2022-04-06T16:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Vignette \u2013 Wild Stu",
+        "key": "PoQ02EC94wg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "624cf62118864b006be6001d",
+        "published_at": "2022-04-05T19:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "You Don\u2019t Know Stu | Always in Your Corner",
+        "key": "-vNGY7svzQM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "624cf5f4c39266009c09dd26",
+        "published_at": "2022-04-05T16:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "You Don\u2019t Know Stu | Apostle",
+        "key": "u4SITo8QD18",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "624b899971ffdf0067ea0171",
+        "published_at": "2022-04-04T16:00:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "You Don\u2019t Know Stu | Path to Priesthood",
+        "key": "k75oJ6P0r7Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6243eb25c50ad2005cde815d",
+        "published_at": "2022-03-29T16:00:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "You Don\u2019t Know Stu | Deciding To Be Catholic",
+        "key": "RmPTbbXFDHE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6242168fd71fb4005be16d34",
+        "published_at": "2022-03-28T20:00:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "You Don\u2019t Know Stu | Hollywood Dreams",
+        "key": "etkjBek_LLs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "623ea1fe2b113d008e44086f",
+        "published_at": "2022-03-25T16:00:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "You Don\u2019t Know Stu | The Boxer",
+        "key": "rEKctNRwTSQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "623b6fdea1c59d0093905a40",
+        "published_at": "2022-03-23T19:00:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Film Clip \u2013 Lent",
+        "key": "DblWVr8C5-0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6225b7578e2ba6006e634086",
+        "published_at": "2022-03-06T17:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Vignette - Passion Project",
+        "key": "zvKbRfrxtts",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "621eba6f6f31af006cac02ce",
+        "published_at": "2022-03-01T23:53:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "DHREzAdyCPs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6205541138e51000cd47de6b",
+        "published_at": "2022-02-10T18:00:04.000Z"
+      }
+    ]
+  }
+}

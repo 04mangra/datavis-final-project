@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "726654",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 726654,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\u6620\u753b\u300e\u65b0\u89e3\u91c8\u30fb\u4e09\u570b\u5fd7\u300f\u7279\u5831\u301012\u670811\u65e5(\u91d1)\u516c\u958b\u3011",
+        "key": "XgWv8rGmJhM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f183d46c92c5d00363a1465",
+        "published_at": "2020-07-15T01:00:03.000Z"
+      }
+    ]
+  }
+}

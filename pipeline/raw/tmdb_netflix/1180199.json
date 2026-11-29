@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "1180199",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 1180199,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [Subtitled]",
+        "key": "pqp_oZW85Fo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "65565103d4fe0400c4228688",
+        "published_at": "2023-10-25T23:00:00.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u300e\u30af\u30ec\u30a4\u30b8\u30fc\u30af\u30eb\u30fc\u30ba\u300f\u4e88\u544a\u7de8 - Netflix",
+        "key": "yjAtREXWjBs",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "655c7048d4fe04011b94746b",
+        "published_at": "2023-10-25T23:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser [Subtitled]",
+        "key": "5f67zosyvMo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6509829a8a88b201000aba6e",
+        "published_at": "2023-09-17T23:00:00.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u30c6\u30a3\u30fc\u30b6\u30fc\u4e88\u544a\u7de8",
+        "key": "bOzL9XyWTR8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "65098af942d8a57e98a7a2bd",
+        "published_at": "2023-09-17T23:00:00.000Z"
+      }
+    ]
+  }
+}

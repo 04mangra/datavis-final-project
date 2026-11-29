@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "23168",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 23168,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bullets and Sirens",
+        "key": "oUNDUGo9TFQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a5d9fbceef2735359324844",
+        "published_at": "2026-06-10T14:00:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Movie Preview",
+        "key": "oLFv3argVbk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "61d0b6ac8ee49c001dcdf205",
+        "published_at": "2021-01-06T18:59:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "uAjECYnrYks",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "61d0b647d8f44e001c61f667",
+        "published_at": "2013-02-22T00:30:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Town (2010)",
+        "key": "l-oUjbmz4e4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "68299d1a1a38ecabcb2f6ee9",
+        "published_at": "2012-06-30T07:02:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Town - Trailer",
+        "key": "bUYlUk1j68A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "67c23d92104765853253b381",
+        "published_at": "2011-04-06T18:09:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Town - Featurette",
+        "key": "otjBL_tAXg0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6829c29c64ff813d3b9e2ef5",
+        "published_at": "2010-09-29T16:57:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Promo",
+        "key": "bhaqdlXm2ms",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "6017be759d592c003d55f628",
+        "published_at": "2010-09-13T23:16:58.000Z"
+      }
+    ]
+  }
+}

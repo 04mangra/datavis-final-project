@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "1141228",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1141228,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser",
+        "key": "jrFlg1gRvKU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "64c7e82fcadb6b00e75e2851",
+        "published_at": "2023-07-28T17:30:00.000Z"
+      }
+    ]
+  }
+}

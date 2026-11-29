@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "8856",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 8856,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ice Chopping Bet",
+        "key": "BHEaNyRkdx4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6993ce5313dcb4a9582af9a3",
+        "published_at": "2026-02-06T16:00:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "siRMz-PyjZI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62cef690d144430241d6c8ae",
+        "published_at": "2022-04-04T14:15:04.000Z"
+      }
+    ]
+  }
+}

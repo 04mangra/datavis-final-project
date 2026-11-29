@@ -1,0 +1,132 @@
+{
+  "tmdb_id": "594767",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 594767,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Battle of Gods and Heroes",
+        "key": "BZuJorglKko",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "677e5b2112667968854e68bf",
+        "published_at": "2024-12-04T15:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clay With Me - Rachel Zegler & The Cast Play With Clay",
+        "key": "rg6ari5h8uY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6472f4a49408ec011f2bd499",
+        "published_at": "2023-05-25T20:00:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Behind The Scenes - The Rock of Eternity: Decked Out",
+        "key": "4nnT3SrM88U",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "6472ccd25cd16e0133e1acc7",
+        "published_at": "2023-05-23T16:07:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Billy's Dream Date",
+        "key": "79STS8HB9oU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "645cd53ffe077a5caedb20c5",
+        "published_at": "2023-05-09T14:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Movie Preview",
+        "key": "gardMnJszqc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "643468b3a1353300966aad05",
+        "published_at": "2023-04-07T16:00:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sky Cinema - The Cast on Taking Superhero Sequel to Next Level",
+        "key": "qnHwpQJluL4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "64124a1a323eba010b928606",
+        "published_at": "2023-03-10T20:02:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "AIc671o9yCI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63d2b27466ae4d008c926546",
+        "published_at": "2023-01-26T17:01:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer 21:9 ratio",
+        "key": "EHRmypwgsxU",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "6792e7b057975f1b0b1846e4",
+        "published_at": "2022-07-24T23:54:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 1",
+        "key": "Zi88i4CpHe4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62dc3da3e323f3036c0ee943",
+        "published_at": "2022-07-23T17:25:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Tease",
+        "key": "S3L32B4T5Mo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "62dc394c33a53300519505c1",
+        "published_at": "2021-06-04T01:50:26.000Z"
+      }
+    ]
+  }
+}

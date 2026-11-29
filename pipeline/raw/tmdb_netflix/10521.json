@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "10521",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 10521,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kate Hudson on The Lost R Rated Version of Bride Wars | A Life in Pictures",
+        "key": "TrQS1_XoxqI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "655ce8e1b5400214d82ef62b",
+        "published_at": "2022-12-23T12:00:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "KBDE4uznmIw",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "655ce903b5400214d071b108",
+        "published_at": "2009-03-25T21:24:01.000Z"
+      }
+    ]
+  }
+}

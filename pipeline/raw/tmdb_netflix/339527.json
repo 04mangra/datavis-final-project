@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "339527",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 339527,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Solace (2016 Movie) \u2013 Official Trailer",
+        "key": "kEu7BS8IsuA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5825e10ac3a368360b00aee2",
+        "published_at": "2016-11-10T17:00:10.000Z"
+      }
+    ]
+  }
+}

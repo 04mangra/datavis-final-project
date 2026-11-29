@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "302688",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 302688,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "My Big Fat Greek Wedding 2 - In Theaters March 25 (TV Spot 3) (HD)",
+        "key": "Xw9SAbYZMpc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "571ba26ec3a368195b00340f",
+        "published_at": "2016-03-14T17:07:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "My Big Fat Greek Wedding 2 - In Theaters March 25 (TV Spot 4) (HD)",
+        "key": "-YM4dTvc9vA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "571ba248c3a3682434001a0c",
+        "published_at": "2016-03-14T17:05:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "My Big Fat Greek Wedding 2 - In Theaters March 25 (TV Spot 1) (HD)",
+        "key": "ysqJmtrHdtw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "571ba22ac3a3686524001467",
+        "published_at": "2016-02-01T19:58:47.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "My Big Fat Greek Wedding 2 - Official Trailer (HD)",
+        "key": "JQ-1Ts3BChM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571ba1e4925141115f00590a",
+        "published_at": "2015-11-11T16:55:53.000Z"
+      }
+    ]
+  }
+}

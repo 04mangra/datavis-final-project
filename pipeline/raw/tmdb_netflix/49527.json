@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "49527",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 49527,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "MAN ON A LEDGE - Trailer",
+        "key": "sBJSfqdhyTg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "59c155ac9251417317000abe",
+        "published_at": "2011-09-22T22:48:02.000Z"
+      }
+    ]
+  }
+}

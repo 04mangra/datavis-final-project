@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "318846",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 318846,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"I Smell Money\"Full Scene",
+        "key": "k3DNWufdRHQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65e24d82d18572016228e753",
+        "published_at": "2024-02-23T13:59:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Academy Conversations: The Big Short",
+        "key": "RwLqpeTY5SE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "674629da8130e830b8609646",
+        "published_at": "2015-12-08T21:01:59.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Big Short - Trailer #2 \"Screwed\" (2015) - Paramount Pictures",
+        "key": "1kQc3mmtH-o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b1f29c49251416664011908",
+        "published_at": "2015-11-23T20:04:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Big Short Trailer (2015) \u2010 Paramount Pictures",
+        "key": "vgqG3ITMv1Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b1f29bb925141666b014f9f",
+        "published_at": "2015-09-22T12:44:46.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "558813",
+  "video_languages": [
+    "en",
+    "el",
+    "null"
+  ],
+  "videos": {
+    "id": 558813,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE BACHELOR 3 - FINAL TRAILER",
+        "key": "Cot7kQR3KEc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5c1e452cc3a3687011e95f35",
+        "published_at": "2018-11-22T14:15:54.000Z"
+      },
+      {
+        "iso_639_1": "el",
+        "iso_3166_1": "GR",
+        "name": "The Bachelor 3 - Official Trailer",
+        "key": "FiVcfO5hnQI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "604e373117b5ef0028f33b55",
+        "published_at": "2018-10-09T13:45:59.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE BACHELOR 3 - TEASER TRAILER",
+        "key": "1GCKcI75fnQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": false,
+        "id": "5c1e45b892514167fdbf2a8e",
+        "published_at": "2018-10-09T11:45:57.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE BACHELOR 3 - TEASER (please turn off your cell phone)",
+        "key": "gO6jO86oMSI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": false,
+        "id": "5c1e486e0e0a264dd8eb4dca",
+        "published_at": "2018-09-07T10:13:00.000Z"
+      }
+    ]
+  }
+}

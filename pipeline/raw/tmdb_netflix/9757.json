@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "9757",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9757,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Norbit (2007) - Trailer [4K] 35mm Scan (Widescreen) [5.1]",
+        "key": "IsJCWdwVdQ0",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "65d25358a0664501861abc92",
+        "published_at": "2024-01-30T17:31:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Dreamworks Norbit Trailer",
+        "key": "141205430",
+        "site": "Vimeo",
+        "size": 360,
+        "type": "Trailer",
+        "official": false,
+        "id": "5ff13db99affc00040f4f1b5",
+        "published_at": "2015-10-02T18:36:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "HFIdZpc2L6w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62c48bd47eb5f2004c3c3ca2",
+        "published_at": "2012-05-11T00:21:23.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "1041681",
+  "video_languages": [
+    "en",
+    "id",
+    "null"
+  ],
+  "videos": {
+    "id": 1041681,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 'Bayi Ajaib' | 19 Januari 2023 di Bioskop",
+        "key": "8TVPxHVUWS8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63a5566ffd6300008846b3c9",
+        "published_at": "2022-12-23T07:00:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer 'Bayi Ajaib' | 19 Januari 2023 di Bioskop",
+        "key": "ln_McsWpqY0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "63982b44a0f1a2007b399f3c",
+        "published_at": "2022-12-13T05:00:08.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "876002",
+  "video_languages": [
+    "en",
+    "uk",
+    "null"
+  ],
+  "videos": {
+    "id": 876002,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Laces (trailer)",
+        "key": "175533222",
+        "site": "Vimeo",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "61479de570309f0042606d63",
+        "published_at": "2016-07-20T11:54:44.000Z"
+      }
+    ]
+  }
+}

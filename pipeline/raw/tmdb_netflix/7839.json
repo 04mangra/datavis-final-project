@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "7839",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 7839,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "WEDDING DAZE - Trailer",
+        "key": "gVbyQARc-IY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5eb56ad5cc277c00206865bd",
+        "published_at": "2014-04-10T04:45:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "UK Trailer",
+        "key": "Bn10w6WQAJw",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "69739551a68fb528209d08f9",
+        "published_at": "2007-07-16T16:19:15.000Z"
+      }
+    ]
+  }
+}

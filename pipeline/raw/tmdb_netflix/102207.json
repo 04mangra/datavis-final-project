@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "102207",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 102207,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "\"I'm Alive\" Lambert Wilson x C\u00e9line Dion - Sur la piste du Marsupilami",
+        "key": "_DedzrZxcGk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6aac761766a92581db3cc12b",
+        "published_at": "2026-09-16T15:30:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer [Subtitled]",
+        "key": "2c8KARf7mTA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6a624c9d866c0cffdd9ff7e3",
+        "published_at": "2026-07-23T12:57:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Houba ! On the trail of the Marsupilami / Sur la piste du Marsupilami (2012) - Trailer",
+        "key": "aQlUPNzku-I",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "636ec5c8d7fbda00905d4fff",
+        "published_at": "2012-04-05T09:02:33.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Sur la piste du Marsupilami - Bande-annonce",
+        "key": "o-Lu7H-gKP0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec6ddc3a36854480083ac",
+        "published_at": "2012-02-20T14:39:40.000Z"
+      }
+    ]
+  }
+}

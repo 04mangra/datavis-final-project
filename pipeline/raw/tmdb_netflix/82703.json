@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "82703",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 82703,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "aMl2tTVwsZA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "573ba540c3a3683b000003bf",
+        "published_at": "2014-01-15T13:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Extended Trailer",
+        "key": "za56MdewGzM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "573ba57ec3a3683b18000467",
+        "published_at": "2013-10-25T23:55:30.000Z"
+      }
+    ]
+  }
+}

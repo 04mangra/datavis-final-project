@@ -1,0 +1,97 @@
+{
+  "tmdb_id": "527729",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 527729,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "ASTERIX LE SECRET DE LA POTION MAGIQUE - Extrait 3 VF",
+        "key": "rFbjhZ4ugCo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "5ce6cb21c3a3685ad71f02e0",
+        "published_at": "2019-04-25T16:11:22.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "ASTERIX LE SECRET DE LA POTION MAGIQUE - Extrait 2 VF",
+        "key": "Iyvs23Y6ECM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "5ce6cb0992514159e9b95233",
+        "published_at": "2019-04-15T14:28:22.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "ASTERIX LE SECRET DE LA POTION MAGIQUE - Extrait VF",
+        "key": "3f4yqr0vGo0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "5ca904840e0a264c71f29489",
+        "published_at": "2019-04-05T17:08:16.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "AST\u00c9RIX : LE SECRET DE LA POTION MAGIQUE - Spot",
+        "key": "HW9eCN-447U",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5bf87a6f9251417c1d08c1f4",
+        "published_at": "2018-11-23T11:02:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ast\u00e9rix: The Secret of the Magic Potion / Ast\u00e9rix - Le Secret de la potion magique (2018)",
+        "key": "5XuY0CktY-0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c6c16020e0a261aaf9d35fe",
+        "published_at": "2018-10-26T08:53:52.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "AST\u00c9RIX - LE SECRET DE LA POTION MAGIQUE // Bande-annonce",
+        "key": "gXbR3zonMRk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ca13f34925141557805bb85",
+        "published_at": "2018-10-16T10:00:37.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "ASTERIX : LE SECRET DE LA POTION MAGIQUE - Bande Annonce VF",
+        "key": "k8eAW7agoPA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b48c3b70e0a267ae501562b",
+        "published_at": "2018-07-13T11:58:41.000Z"
+      }
+    ]
+  }
+}

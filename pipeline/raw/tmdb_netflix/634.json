@@ -1,0 +1,120 @@
+{
+  "tmdb_id": "634",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 634,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bridget Jones\u2019 Birthday Dinner (Blue Soup Scene)",
+        "key": "X54b51lJQ-o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67b0a02570c8865ebd362989",
+        "published_at": "2025-02-15T14:00:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bridget Jones Gets A Confession From Mark Darcy",
+        "key": "0ztkwguYhTI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "673c7ced3555417913b149dd",
+        "published_at": "2024-11-18T22:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bridget's New Year\u2019s Resolution",
+        "key": "yYJorpPIfHc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "668d072810788ca91c1989b4",
+        "published_at": "2022-12-31T17:00:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bridget Jones at 20 - director Sharon Maguire in conversation | BFI Woman with a Movie Camera Q&A",
+        "key": "aI-O8tzTwy0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6328463ad7a70a007c799a14",
+        "published_at": "2021-12-29T11:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official 2022 Trailer",
+        "key": "xjlKnDWZYzc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62cc6611e004a60346f5f089",
+        "published_at": "2021-11-15T13:51:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bridget Jones's Diary (2001), 35mm film trailer, scope.",
+        "key": "7j-dAwSiEmw",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "6546062941a5613368836acd",
+        "published_at": "2020-09-18T23:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"All By Myself\"",
+        "key": "sYO6j_D8cg8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "668d06d84871d21e0e5c033c",
+        "published_at": "2019-12-31T17:00:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bridget Jones's Diary - Trailer",
+        "key": "PYPK3jPZkYI",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec655c3a36854480004c4",
+        "published_at": "2014-01-28T04:17:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "EH9CWWqb-6E",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "570656179251413ac400094a",
+        "published_at": "2013-11-28T18:05:10.000Z"
+      }
+    ]
+  }
+}

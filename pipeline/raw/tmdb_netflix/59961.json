@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "59961",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 59961,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Denzel Washington Hatches His Escape Plan - Extended Preview",
+        "key": "bwgZ37GxjOw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a5c24f3e461bc1596815094",
+        "published_at": "2026-07-18T17:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ryan Reynolds And Denzel Washington\u2019s Standoff",
+        "key": "_YIPBdglqeA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "645d45c81b70ae0145efcea0",
+        "published_at": "2023-05-06T16:00:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Getting Ready to Interrogate Tobin Frost Clip",
+        "key": "gX4SDn8loxg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "644b42f60c125505a17ac94c",
+        "published_at": "2023-04-27T14:00:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Criminal Walks into a Consulate... Extended Preview",
+        "key": "6FRAH_Ju2Y4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63734a30798e0600dc37730d",
+        "published_at": "2022-11-12T15:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "oWzTOoOpFa8",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec6b6c3a368544800627b",
+        "published_at": "2011-11-04T01:05:21.000Z"
+      }
+    ]
+  }
+}

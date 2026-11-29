@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "1948",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1948,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Crank (2006) Original Trailer [FHD]",
+        "key": "218nsccFpag",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "68e077dffd6add34fec26664",
+        "published_at": "2024-03-20T16:56:54.000Z"
+      }
+    ]
+  }
+}

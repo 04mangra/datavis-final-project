@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "633908",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 633908,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE STAND IN | Now Available | Paramount Movies",
+        "key": "uA8fWWOjQMs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5fe1e49af3b49a003f901150",
+        "published_at": "2020-12-21T16:59:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE STAND IN | Official Trailer [HD] | Paramount Movies",
+        "key": "b0ZKeBUUtr0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5fe7926807a808003f8a51ef",
+        "published_at": "2020-11-05T17:59:49.000Z"
+      }
+    ]
+  }
+}

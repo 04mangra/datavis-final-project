@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "778946",
+  "video_languages": [
+    "en",
+    "hi",
+    "null"
+  ],
+  "videos": {
+    "id": 778946,
+    "results": [
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Mission Majnu | Sidharth Malhotra, Rashmika Mandanna | Official Trailer | Netflix India",
+        "key": "Gw77Nx4eBMc",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "63edb47b8e8702008641cdda",
+        "published_at": "2023-01-09T11:06:53.000Z"
+      },
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Mission Majnu | Sidharth Malhotra, Rashmika Mandanna | Official Teaser | Netflix India",
+        "key": "Nyz7suxlrI4",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "639cc3141e259a008c08e6b7",
+        "published_at": "2022-12-16T14:14:05.000Z"
+      }
+    ]
+  }
+}

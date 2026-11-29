@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "581726",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 581726,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Mark Wahlberg Loses It - \u2018Could I Have My Pills, Please?\u2019",
+        "key": "m-v2Y-7bW4A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68305a50970b04bba072f073",
+        "published_at": "2025-05-23T10:59:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official UK Trailer",
+        "key": "a3RDnD9YVxA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "61cec04207216600926f043a",
+        "published_at": "2021-09-10T09:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clip - Buckle Up For High-Octane Sci-Fi Action",
+        "key": "19YBZR8KaSI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6125dd860257640043e961df",
+        "published_at": "2021-06-12T19:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Featurette",
+        "key": "ZAJK7GWNt34",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6125dc51944a5700422d19ee",
+        "published_at": "2021-06-11T20:50:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clip - Jolted Awake From A Mysterious Past",
+        "key": "SbSPPuUZ8c4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6125dce1bb105700633b3900",
+        "published_at": "2021-06-10T07:00:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clip - Welcome To The Thrill Of Several Lifetimes",
+        "key": "SYEBgUxFPwY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6125de14fdf8b70093e6e115",
+        "published_at": "2021-06-10T07:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clip - Forging A New Kind Of Hero",
+        "key": "41yajHXfG0A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6125dbba43250f0042022695",
+        "published_at": "2021-06-10T07:00:01.000Z"
+      }
+    ]
+  }
+}

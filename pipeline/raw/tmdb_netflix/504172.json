@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "504172",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 504172,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "4K Trailer",
+        "key": "0WhaleJ3Zik",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "623b633ca7e3630048557403",
+        "published_at": "2021-11-06T17:59:51.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot",
+        "key": "4hrzGEM1yOo",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "674fc29021e1eacac6f014c3",
+        "published_at": "2019-01-18T07:37:57.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Continuing The Legacy",
+        "key": "Eal7dC6r6_o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "674fc2dcfb7298c11a21603b",
+        "published_at": "2019-01-16T13:55:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "N_QksSzK7sI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5bb643a29251410ddd0121ca",
+        "published_at": "2018-10-04T16:01:03.000Z"
+      }
+    ]
+  }
+}

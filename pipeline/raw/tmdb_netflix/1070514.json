@@ -1,0 +1,85 @@
+{
+  "tmdb_id": "1070514",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 1070514,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [Subtitled]",
+        "key": "yhbWaJaYDiY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64b4db8be0ca7f00c8cf1349",
+        "published_at": "2023-07-16T21:00:01.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u4e88\u544a\u7de8",
+        "key": "HTQLKvQU7Ho",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64b4dbdf629b2c011ff8bc82",
+        "published_at": "2023-07-16T21:00:01.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u30c6\u30a3\u30b6\u30fc\u4e88\u544a\u7de8",
+        "key": "wPUmyzhgUAg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "64a12ed681da3900ad2c1610",
+        "published_at": "2023-07-01T23:10:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser [Subtitled]",
+        "key": "zKvLB-N2RdA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "64a12f0d4a52f801269501b6",
+        "published_at": "2023-07-01T23:10:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Making Of [Subtitled]",
+        "key": "uaGefHgVknU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "63b8132e24b33300c8277254",
+        "published_at": "2022-09-05T21:00:00.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u30e1\u30a4\u30ad\u30f3\u30b0\u6620\u50cf",
+        "key": "s2LApwZAE40",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "63b8138173520500d3db9492",
+        "published_at": "2022-09-05T21:00:00.000Z"
+      }
+    ]
+  }
+}

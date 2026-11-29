@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "863857",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 863857,
+    "results": [
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300e\u6c7a\u6226\u306f\u65e5\u66dc\u65e5\u300f\u7279\u5831\u30002022.1.7 FRI \u516c\u958b",
+        "key": "aqoq0Bf3JUk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6120622185c0a2007f20c06d",
+        "published_at": "2021-07-19T03:00:08.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "241254",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 241254,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE PRINCE (2014) Official HD Trailer",
+        "key": "uMNKLvD2F1k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "53ad9e74c3a3682ee2001c06",
+        "published_at": "2014-06-25T17:42:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "505177",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 505177,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "10x10 - Official Trailer",
+        "key": "3ZaMk8t98H8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5a86383b9251410a8902da09",
+        "published_at": "2018-02-14T18:15:01.000Z"
+      }
+    ]
+  }
+}

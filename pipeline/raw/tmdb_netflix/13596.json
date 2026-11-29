@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "13596",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 13596,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "My Best Friend's Girl (2008) second trailer",
+        "key": "PsIt1K1C2c4",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec675c3a368544800255f",
+        "published_at": "2010-01-03T01:30:16.000Z"
+      }
+    ]
+  }
+}

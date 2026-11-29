@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "336445",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 336445,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official UK Trailer",
+        "key": "HjRqok3v72U",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dd46815fe077a0011c1b0b0",
+        "published_at": "2016-11-10T12:48:08.000Z"
+      }
+    ]
+  }
+}

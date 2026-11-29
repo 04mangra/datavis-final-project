@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "326",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 326,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Samuel L. Jackson vs Snakes on a Plane",
+        "key": "dLRg5Q2OlnE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "697e563d702e347bae1c5785",
+        "published_at": "2026-01-31T18:00:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "5noedIVk8Cs",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "697922a956e58c5fb25ae4ff",
+        "published_at": "2026-01-27T12:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Arrow 4K UHD Unboxing",
+        "key": "6GDWZ0ApPvE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "696ffdb05eb32c9af87abf70",
+        "published_at": "2026-01-12T18:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Trailer",
+        "key": "r6gv98Cugfw",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "690503db022e519fe12fdf64",
+        "published_at": "2025-10-31T15:41:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Famous Line",
+        "key": "XLtGKH-9wQU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6903a37c12b0d6534cdb7332",
+        "published_at": "2025-10-25T14:01:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The High Mile Snake Club!",
+        "key": "nuimsHGGaxM",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "66c38a18bfdbea574f75db77",
+        "published_at": "2024-08-09T20:15:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spots",
+        "key": "WXkcJ5G04nI",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Teaser",
+        "official": false,
+        "id": "61f58a2fc3926600ffa9151a",
+        "published_at": "2008-12-24T06:30:59.000Z"
+      }
+    ]
+  }
+}

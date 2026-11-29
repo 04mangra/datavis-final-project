@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "339404",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 339404,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer - The Layover",
+        "key": "lvhnNd0RoT8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "596fe192c3a368712801584c",
+        "published_at": "2017-07-13T17:57:16.000Z"
+      }
+    ]
+  }
+}

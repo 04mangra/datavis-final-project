@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "840118",
+  "video_languages": [
+    "en",
+    "it",
+    "null"
+  ],
+  "videos": {
+    "id": 840118,
+    "results": [
+      {
+        "iso_639_1": "it",
+        "iso_3166_1": "IT",
+        "name": "GLI IDOLI DELLE DONNE (2022): Clip della commedia con Lillo e Greg",
+        "key": "LMG8uDRks7A",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": false,
+        "id": "6257c785a0b69012c4740e43",
+        "published_at": "2022-04-07T10:10:06.000Z"
+      },
+      {
+        "iso_639_1": "it",
+        "iso_3166_1": "IT",
+        "name": "GLI IDOLI DELLE DONNE (2022) - Trailer Ufficiale",
+        "key": "TXBPBQJMTNA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62336c49904f6d00752029b8",
+        "published_at": "2022-03-16T10:01:53.000Z"
+      }
+    ]
+  }
+}

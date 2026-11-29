@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "1034155",
+  "video_languages": [
+    "en",
+    "te",
+    "null"
+  ],
+  "videos": {
+    "id": 1034155,
+    "results": [
+      {
+        "iso_639_1": "te",
+        "iso_3166_1": "IN",
+        "name": "Gandeevadhari Arjuna (Telugu) - Official Trailer | Varun Tej | Praveen Sattaru | Sakshi Vaidya |SVCC",
+        "key": "wwCAv5rDEs8",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "64d6c4ecbf31f201ccbe47d6",
+        "published_at": "2023-08-10T10:35:02.000Z"
+      },
+      {
+        "iso_639_1": "te",
+        "iso_3166_1": "IN",
+        "name": "Gandeevadhari Arjuna - Official Teaser | Varun Tej | Praveen Sattaru | Sakshi Vaidya | SVCC",
+        "key": "M2r2xLnKGE8",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "64d6c5dcb6c2641154f8aaff",
+        "published_at": "2023-07-24T04:38:01.000Z"
+      },
+      {
+        "iso_639_1": "te",
+        "iso_3166_1": "IN",
+        "name": "Gandeevadhari Arjuna (Telugu) - Pre Teaser  | Varun Tej | Praveen Sattaru | Sakshi Vaidya | SVCC",
+        "key": "wmJbOme1r2k",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "64d6d1a8f495ee02942f75a4",
+        "published_at": "2023-07-12T04:38:00.000Z"
+      }
+    ]
+  }
+}

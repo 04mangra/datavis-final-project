@@ -1,0 +1,216 @@
+{
+  "tmdb_id": "293167",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 293167,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Creating the Mighty Kong - Behind the Scenes",
+        "key": "xC25xAAOqB4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "6963d9657cf42e3e24596aa6",
+        "published_at": "2026-01-11T13:01:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Movie Preview",
+        "key": "JeGHdKJBha4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6631604daafebd01265364ce",
+        "published_at": "2024-04-30T09:05:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Mire Squid vs. Kong",
+        "key": "FDhjSvaco50",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "661b1d9eaf6e94017ded7cef",
+        "published_at": "2024-04-13T14:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Magnificent Clip",
+        "key": "59rWL8QnrlY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6610e5b45b370d014a63c287",
+        "published_at": "2024-04-05T12:07:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Creating Skull Island",
+        "key": "r6t7DozRWO4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "6610c89fb09bde017ebc9e51",
+        "published_at": "2024-04-02T14:00:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Skullcrawler Attack",
+        "key": "imhXldKOoAk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6610c8aad768fe0162417314",
+        "published_at": "2024-03-30T14:00:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Creating a King, Realizing an Icon",
+        "key": "mjKTtE_BKO8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "65ff9e9a0929f6017e9c5840",
+        "published_at": "2024-03-20T14:00:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Skullcrawler",
+        "key": "3WZh0STyL_Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65fa3ef7a199a60162dd7328",
+        "published_at": "2024-03-16T14:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kong Helicopter Attack",
+        "key": "e21BHdEhP1g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65ff9791197de4016316fd82",
+        "published_at": "2024-03-02T15:00:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official 4K Trailer",
+        "key": "dBLdPIp-BuY",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "6209ed30cb8028637f50e22e",
+        "published_at": "2021-10-07T17:59:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kong Is King Featurette",
+        "key": "c8jHHJczUQo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "58f4e871c3a3680845026234",
+        "published_at": "2017-03-10T10:46:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "1930s Style Trailer",
+        "key": "7EOTp_QPzY0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "58c1552cc3a36826580090d4",
+        "published_at": "2017-03-07T21:38:54.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Final Trailer - Rise of the King",
+        "key": "44LdLqgOpjo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58bde2c9c3a368668604a10f",
+        "published_at": "2017-02-27T17:00:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "IMAX Experience Featurette",
+        "key": "LPjoUohkP5c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "58bde30e925141343500615a",
+        "published_at": "2017-02-21T19:45:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Monster Battle\" Clip",
+        "key": "mk6YZm1u_W4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "58bde2f4925141609b0522b6",
+        "published_at": "2017-02-18T02:31:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Final Trailer",
+        "key": "FEGNZETcuAk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6209ed6735a61e1486dc037a",
+        "published_at": "2016-11-18T08:01:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Comic-Con Trailer",
+        "key": "YK5hbs4LOI8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58f4e753c3a3680867027654",
+        "published_at": "2016-07-23T20:04:43.000Z"
+      }
+    ]
+  }
+}

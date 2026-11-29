@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "461130",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 461130,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "PrX1JJ5dduA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dc1ba8692e55b001978431d",
+        "published_at": "2019-10-30T20:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser",
+        "key": "BMzpSuhbCb8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5df0268dc5c1ef0015a0fcec",
+        "published_at": "2019-10-25T18:43:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Psyke Raid",
+        "key": "Av5VTjNWnwI",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": false,
+        "id": "5df50b189450fe0011248bba",
+        "published_at": "2019-02-13T17:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Indiegogo Campaign Video",
+        "key": "aKS7vAGQlnY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "5df4ff0c0486380019040dba",
+        "published_at": "2016-03-22T16:08:01.000Z"
+      }
+    ]
+  }
+}

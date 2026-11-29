@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "226486",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 226486,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Tammy - 'I'm Like A Cheeto' Clip - Official Warner Bros. UK",
+        "key": "A5rCC3sl6K0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "57213f21c3a3681e8000047d",
+        "published_at": "2014-07-04T13:41:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Tammy - 'Fired' Clip - Official Warner Bros. UK",
+        "key": "4_Q5sen6d8M",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "57213eb69251414235000f1b",
+        "published_at": "2014-07-01T18:03:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Tammy - 'Mark Twain' Clip - Official Warner Bros. UK",
+        "key": "VXqA-sNaBKQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "57213edac3a36811810010e9",
+        "published_at": "2014-06-30T10:24:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Tammy - Main Trailer - Official Warner Bros. UK",
+        "key": "4B_GllcxpuI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "57213e81925141202d000587",
+        "published_at": "2014-06-13T09:06:40.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Tammy - Official Trailer 2 [HD]",
+        "key": "eejJiKQe50k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "57213e36c3a36811810010d3",
+        "published_at": "2014-05-06T15:41:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Tammy - Official Teaser Trailer [HD]",
+        "key": "pX1-TNEpQ74",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "57213e74c3a3681e8000045f",
+        "published_at": "2014-02-13T01:12:52.000Z"
+      }
+    ]
+  }
+}

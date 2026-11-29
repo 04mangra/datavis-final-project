@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "3512",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 3512,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Trailer",
+        "key": "26vR3K-sNxk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6aece594b89b2a89e2ed004d",
+        "published_at": "2026-11-05T15:00:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Theatrical Trailer",
+        "key": "LorQZ4TfbTQ",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "63fe166fcf62cd009d192c6a",
+        "published_at": "2014-07-09T00:08:19.000Z"
+      }
+    ]
+  }
+}

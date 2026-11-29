@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "378236",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 378236,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Rapid Fire Questions With The Emoji Movie Cast",
+        "key": "r7XmpzKa7jQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "61573a238e2ba600433fa632",
+        "published_at": "2017-07-31T15:00:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The EMOJI Movie (2017) T.J. Miller \"Gene\" talks about his experience making the movie",
+        "key": "i2e4xMQuqzE",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": false,
+        "id": "61573a361c635b008f85c4c9",
+        "published_at": "2017-07-29T14:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE EMOJI MOVIE - Official International Trailer (HD)",
+        "key": "Rd85FEdJfTw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "591c0bbb9251414a7b007639",
+        "published_at": "2017-05-16T14:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE EMOJI MOVIE - Official Trailer (HD)",
+        "key": "r8pJt4dK_s4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "591c0ba2c3a368774e0079ef",
+        "published_at": "2017-05-16T13:30:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE EMOJI MOVIE - Official Teaser Trailer (HD)",
+        "key": "p3eg0JIc6d4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "615739ef156cc70045671269",
+        "published_at": "2016-12-20T20:26:58.000Z"
+      }
+    ]
+  }
+}

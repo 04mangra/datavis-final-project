@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1193708",
+  "video_languages": [
+    "en",
+    "xh",
+    "null"
+  ],
+  "videos": {
+    "id": 1193708,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [Subtitled]",
+        "key": "VU-LG3jG1Fg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "65573389b5400214d27bdaca",
+        "published_at": "2023-10-18T09:00:00.000Z"
+      }
+    ]
+  }
+}

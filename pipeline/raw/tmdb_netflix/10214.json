@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "10214",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 10214,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Son of the Mask (2005) - Teaser Trailer (rare)",
+        "key": "q4HyI0i1mPM",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Teaser",
+        "official": false,
+        "id": "5eb59ec37ac8290022244d7d",
+        "published_at": "2019-01-23T21:55:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Son Of The Mask (2005) Jamie Kennedy, Alan Cumming Comedy HD",
+        "key": "FKwtGHbpVDU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5eb59eb2e375c00020fd40bf",
+        "published_at": "2014-04-11T00:52:29.000Z"
+      }
+    ]
+  }
+}

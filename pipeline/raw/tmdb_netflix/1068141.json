@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "1068141",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1068141,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Big Mistake\" Sneak Peek",
+        "key": "80wTiCy6B5c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "643dbf2c7739410473f23154",
+        "published_at": "2023-04-17T15:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Once A Ranger\" Sneak Peek",
+        "key": "f3TEID9KHUU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6434d5b2af432400e02cef1f",
+        "published_at": "2023-04-10T14:00:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "ZKE2DC7Xzog",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "641b427df9aa470085088cdf",
+        "published_at": "2023-03-22T13:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Rangers Reunited",
+        "key": "1QN9fHIITZI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "63c6df32303c8500d386fa23",
+        "published_at": "2023-01-17T15:00:01.000Z"
+      }
+    ]
+  }
+}

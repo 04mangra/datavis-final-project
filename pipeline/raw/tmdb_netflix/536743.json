@@ -1,0 +1,108 @@
+{
+  "tmdb_id": "536743",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 536743,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Traffic Stop Goes Horribly Wrong - Extended Preview",
+        "key": "5bVTwYhepWo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65df806198f1f1017d9a1e95",
+        "published_at": "2024-02-27T17:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Can I Be Your Legacy?\" Ending Scene in 4K HDR",
+        "key": "6cuQLO5WdlQ",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "60f5dd8d53866e00466808b0",
+        "published_at": "2020-08-12T13:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Preview of Queen and Slim at the BFI Southbank hosted by We Are Parable",
+        "key": "0YeAA2Cmw3A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "68fdfae4a231818d713bf8f9",
+        "published_at": "2020-02-06T17:51:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Cast & Crew on the making of Queen & Slim | Interview",
+        "key": "G6hGslzXH_Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6294b40b5a4690510f7779db",
+        "published_at": "2020-02-03T18:57:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Create Change Featurette",
+        "key": "Sa1cqIzeYac",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5dd980fa23bcf400124b6759",
+        "published_at": "2019-11-04T16:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "Ip3iE416WxE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dd9809423bcf400124b6747",
+        "published_at": "2019-09-12T14:59:57.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "G6Th84oGDno",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dd980e223bcf400124b6755",
+        "published_at": "2019-07-31T14:59:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "First Look",
+        "key": "JW4RgX08xXw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d115a4e0e0a2641a5cb7a79",
+        "published_at": "2019-06-24T01:41:02.000Z"
+      }
+    ]
+  }
+}

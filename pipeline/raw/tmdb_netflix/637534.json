@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "637534",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 637534,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Stronghold / BAC Nord (2021) - Trailer (English subs)",
+        "key": "WJg1c3TyikY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62768b57e7868700676c999f",
+        "published_at": "2021-08-25T13:11:20.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "BAC NORD \u2013 Teaser #2 [VF]",
+        "key": "b_7Bu8qTouQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "60b9cdb165686e0078411415",
+        "published_at": "2021-06-03T14:00:57.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "BAC NORD \u2013 Bande Annonce [VF]",
+        "key": "iyVLnChTs8w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5fca04efdcf8750041402e96",
+        "published_at": "2020-12-03T10:01:20.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "BAC NORD \u2013 Teaser [VF]",
+        "key": "TYtFOC7SGuw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5f64835884448e003867c03c",
+        "published_at": "2020-09-18T09:32:19.000Z"
+      }
+    ]
+  }
+}

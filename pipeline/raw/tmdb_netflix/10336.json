@@ -1,0 +1,120 @@
+{
+  "tmdb_id": "10336",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 10336,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Rise of the Hellspawn",
+        "key": "QPa8DKiHxu0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69f6572f93d6eb383c60a9c3",
+        "published_at": "2026-02-23T15:00:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Spawn discovers his final form",
+        "key": "828HFhQqeJ0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a25f1ca3cf03e301dfd3ccf",
+        "published_at": "2026-02-21T13:00:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Wrath of Hellspawn",
+        "key": "rFhJOFow31c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69fe5a63349d38d949e91261",
+        "published_at": "2026-02-19T14:01:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Spawn Confronts Violator",
+        "key": "siyEL5BRQqk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69f658f322669abadb60a9ce",
+        "published_at": "2026-01-16T15:01:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Revenge at the Party",
+        "key": "EvdPes-n-UY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69fe5dc4a1b8cb5b9c34ce74",
+        "published_at": "2025-12-20T15:00:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "Yh8Eg0icV6U",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "68cd72d8a475e6826bbd110d",
+        "published_at": "2025-09-19T10:29:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Trailer",
+        "key": "UoeMuhP6Mp8",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "6883a55fcd0a0d7884f78078",
+        "published_at": "2025-07-25T15:16:47.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Violator",
+        "key": "rKV2k-SOk8Q",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Clip",
+        "official": true,
+        "id": "6883a50b1b63a0b008d9a4b4",
+        "published_at": "2012-07-03T01:17:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Payback",
+        "key": "r1ChkgqA9Vo",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Clip",
+        "official": true,
+        "id": "6883a4f26585bd4edbd9ab4f",
+        "published_at": "2012-07-03T01:16:50.000Z"
+      }
+    ]
+  }
+}

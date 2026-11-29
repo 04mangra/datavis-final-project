@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "738652",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 738652,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Copshop (Starring Gerard Butler) | Teddy Takes Advantage Of A False Alarm | Extended Preview",
+        "key": "lvPDvvjlDqM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6269aa3c001bbd154944074a",
+        "published_at": "2021-12-02T17:00:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Copshop - 'Drop The Gun' - On Digital Now",
+        "key": "K61WNFJzejo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6269aa85ea37e01195a97767",
+        "published_at": "2021-09-10T13:20:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Hitman\" TV Spot",
+        "key": "-gi0QMzjcrM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "63c2dad1d46537008a9acb43",
+        "published_at": "2021-08-26T01:55:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official UK Trailer",
+        "key": "uFlyLJbzCt4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "610c0ec8e7868700465be560",
+        "published_at": "2021-08-05T16:06:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "wgdLO-U2mDQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "610c0b8c7719d70045770a70",
+        "published_at": "2021-08-05T14:55:46.000Z"
+      }
+    ]
+  }
+}

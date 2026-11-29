@@ -1,0 +1,120 @@
+{
+  "tmdb_id": "417384",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 417384,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Season of the Witch Trailer Featuring Lana Del Rey",
+        "key": "FLsr5nsa8qg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d497e6fa0be285129a19514",
+        "published_at": "2019-08-05T19:27:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jangly Man Trailer",
+        "key": "7IQjZWz2JF0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d497e512d1e40161fbddae4",
+        "published_at": "2019-07-23T17:02:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "Vlya92LZqZw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5cf5bdb70e0a2643c6cf6121",
+        "published_at": "2019-06-03T18:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser Trailer",
+        "key": "N3J2k3Nhicw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5c9e3c92c3a3687e42f1dd0f",
+        "published_at": "2019-03-28T20:43:54.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Red Spot",
+        "key": "OlZQ4rkw5zg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5d497f75028f14001202301c",
+        "published_at": "2019-02-04T03:37:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Super Bowl Spot Compilation",
+        "key": "XdaW28kp2f0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5d497f48028f143e5c001c1f",
+        "published_at": "2019-02-04T03:37:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Pale Lady",
+        "key": "YRKDb6UvlLg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5d497f2aa0be287cfda2bccd",
+        "published_at": "2019-02-04T03:36:44.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Super Bowl Spot - Jangly Man",
+        "key": "-HaFTvgYhXA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5d497f0da0be281e5da1403c",
+        "published_at": "2019-02-03T23:40:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Big Toe",
+        "key": "u7mLqH7jNGg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5d497ed52d1e403ec5bdd722",
+        "published_at": "2019-02-03T23:40:42.000Z"
+      }
+    ]
+  }
+}

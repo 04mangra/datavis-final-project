@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "328111",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 328111,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Max Doesn't Like His New Roommate - Extended Preview",
+        "key": "UFH-pl1FUDU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a2c508a0a169158d1b87a47",
+        "published_at": "2022-05-17T16:00:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Norman's TV - Film Clip",
+        "key": "nxUzvi1BixY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a2c507988c8bafe84b87b88",
+        "published_at": "2016-12-02T19:16:59.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer #3",
+        "key": "eWI_Jsw9qUs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571cdcc792514115e2002fc4",
+        "published_at": "2016-04-12T04:44:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer #2",
+        "key": "UZJVc_JTI_w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571cdc239251414a8700191e",
+        "published_at": "2016-01-28T15:58:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kevin Hart Is Snowball",
+        "key": "k8T1EGEGuX0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571cdcdbc3a3686524004904",
+        "published_at": "2016-01-14T17:53:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer",
+        "key": "i-80SGWfEjM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571cdc48c3a3684e620018b8",
+        "published_at": "2015-06-17T14:56:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "482373",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 482373,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Dark AF Restricted Trailer",
+        "key": "dCDLPlZAoeY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "610f77068c44b9002fe4535d",
+        "published_at": "2021-08-04T16:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "gRbG2tjHYCA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "60dc8da7cb9f4b00802dcaed",
+        "published_at": "2021-06-30T15:00:32.000Z"
+      }
+    ]
+  }
+}

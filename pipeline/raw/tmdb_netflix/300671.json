@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "300671",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 300671,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "13 Hours: The Secret Soldiers of Benghazi - Trailer #2 RED BAND (2016) - Paramount Pictures",
+        "key": "Wpsqh73gB78",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "591ff4e79251414990041d80",
+        "published_at": "2015-11-04T01:00:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "13 Hours: The Secret Soldiers of Benghazi - Official Trailer",
+        "key": "4CJBuUwd0Os",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "591ff57b925141482f041868",
+        "published_at": "2015-07-28T23:29:22.000Z"
+      }
+    ]
+  }
+}

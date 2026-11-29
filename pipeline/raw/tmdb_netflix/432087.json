@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "432087",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 432087,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Back to Burgundy - Official U.S. HD Trailer",
+        "key": "v2hcDb7gJ4I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5cafee8ec3a36808a2a8acb1",
+        "published_at": "2018-02-09T21:31:28.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "CE QUI NOUS LIE - MAINTENANT EN DVD, BLU-RAY ET VOD",
+        "key": "YNmFmdc0J-Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5ca41be4c3a3685ab30bb2d9",
+        "published_at": "2017-10-19T09:43:24.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "CE QUI NOUS LIE - Bande annonce officielle - C\u00e9dric Klapisch (2017)",
+        "key": "fQZfFB0IecY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ca41bca0e0a26015ca7e929",
+        "published_at": "2017-05-11T09:07:56.000Z"
+      }
+    ]
+  }
+}

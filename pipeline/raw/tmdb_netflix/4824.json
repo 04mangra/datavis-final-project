@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "4824",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 4824,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Assassination Attempt on the First Lady",
+        "key": "OE-aYq3BZDU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "689b9a43e73fea5cef5d1d8c",
+        "published_at": "2025-08-12T19:00:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bruce Willis Tests Out a High-Tech Weapon... on Jack Black",
+        "key": "PguBXaQ44cc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "689b9a6600c4cdd17c5d1d79",
+        "published_at": "2021-11-27T14:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Jackal \u2263 1997 \u2263 Trailer",
+        "key": "_3UCCtpFET8",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "5976311492514106e202930a",
+        "published_at": "2017-07-24T17:40:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Jackal Official Trailer #1 - Bruce Willis Movie (1997) HD",
+        "key": "nszMBbCZKo4",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec65fc3a3685448000f46",
+        "published_at": "2012-01-10T07:19:24.000Z"
+      }
+    ]
+  }
+}

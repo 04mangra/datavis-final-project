@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "429351",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 429351,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "12 STRONG - \"Ready\" :60 TV Spot",
+        "key": "XUDmmuxaS8A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5a3fbc7c9251411f9d02279b",
+        "published_at": "2017-12-09T22:14:41.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "12 STRONG - Official Trailer 2",
+        "key": "Zxag9p-63RU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5a1dbdf0925141032606fa96",
+        "published_at": "2017-11-22T14:08:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "12 STRONG - Official Trailer",
+        "key": "-Denciie5oA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5a3fbc459251411fab022952",
+        "published_at": "2017-10-19T17:14:24.000Z"
+      }
+    ]
+  }
+}

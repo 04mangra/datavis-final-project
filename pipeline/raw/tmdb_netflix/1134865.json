@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "1134865",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1134865,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "George Michael and Andrew Ridgeley in WHAM!",
+        "key": "7fWzGF0tgcc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65ce7d24c4ad59017c62aa16",
+        "published_at": "2024-02-09T20:09:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "8huyeTjZjik",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "648c2d60559d2200ad8147ee",
+        "published_at": "2023-06-15T14:00:00.000Z"
+      }
+    ]
+  }
+}

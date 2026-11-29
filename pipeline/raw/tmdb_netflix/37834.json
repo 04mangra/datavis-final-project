@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "37834",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 37834,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Black Eyed Peas debut the theme song \"Someday\"",
+        "key": "OE76U6D3Eb0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6b06f68d7dca88bcbdaf898d",
+        "published_at": "2010-06-03T13:45:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Knight And Day - Three-Minute Super Trailer",
+        "key": "VDoNfrBlY3o",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "5818d0ae925141766c000031",
+        "published_at": "2010-05-27T14:51:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Knight and Day official UK trailer 2",
+        "key": "r73tMMDKjas",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "54b38613925141746c00593e",
+        "published_at": "2010-04-07T09:29:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Knight And Day teaser trailer",
+        "key": "CwbzV51Q9c0",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Teaser",
+        "official": true,
+        "id": "5818d0ddc3a3683c0c00004b",
+        "published_at": "2010-02-11T10:17:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Knight and Day | Official Trailer (HD) | 20th Century FOX",
+        "key": "JGPl86DBNNs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5818d033c3a36837c800007f",
+        "published_at": "2010-01-09T00:15:24.000Z"
+      }
+    ]
+  }
+}

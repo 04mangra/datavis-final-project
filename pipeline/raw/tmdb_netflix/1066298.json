@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "1066298",
+  "video_languages": [
+    "en",
+    "zh",
+    "null"
+  ],
+  "videos": {
+    "id": 1066298,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "Ju3iH89GeUI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "640f6f7fc390c500796f0dd0",
+        "published_at": "2023-03-07T15:01:36.000Z"
+      },
+      {
+        "iso_639_1": "zh",
+        "iso_3166_1": "CN",
+        "name": "Man Jiang Hong Date Announcement | \u6ee1\u6c5f\u7ea2",
+        "key": "p5bP1SHcKWI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": false,
+        "id": "63ac864e7ef3811f58c94ca1",
+        "published_at": "2022-12-27T03:02:18.000Z"
+      }
+    ]
+  }
+}

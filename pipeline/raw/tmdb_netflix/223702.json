@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "223702",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 223702,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Green Band Trailer",
+        "key": "GAJrBPUVDJM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dd2f9ea28723c00174c39e3",
+        "published_at": "2016-05-19T17:08:41.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Restricted Trailer",
+        "key": "c7fP9q_LyDc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dd2fa24c995ee00110d6278",
+        "published_at": "2016-03-15T04:54:06.000Z"
+      }
+    ]
+  }
+}

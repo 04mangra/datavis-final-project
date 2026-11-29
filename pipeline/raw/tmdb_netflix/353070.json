@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "353070",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 353070,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "GOING IN STYLE - Official Trailer",
+        "key": "hcdTN5soeQw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58f558f092514127b80046d0",
+        "published_at": "2016-12-16T17:00:45.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "205584",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 205584,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer \u2013 \u201cThe Journey Begins\u201d",
+        "key": "tuVg_6UaQsU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58af6af5c3a3682cf600122e",
+        "published_at": "2015-12-16T17:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer \u2013 \u201cBattle For Mankind\u201d",
+        "key": "cMVxECWC-vk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58af6ae7c3a3682d1b001519",
+        "published_at": "2015-11-18T18:00:02.000Z"
+      }
+    ]
+  }
+}

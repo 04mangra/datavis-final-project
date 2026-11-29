@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "617502",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 617502,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "JOLT - Official Trailer | Prime Video",
+        "key": "3BSSoD73TSk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "60dbbe10ef9d7200478975b2",
+        "published_at": "2021-06-29T19:29:46.000Z"
+      }
+    ]
+  }
+}

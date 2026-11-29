@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "323676",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 323676,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Boss - Official Trailer (HD)",
+        "key": "V8GAMZqJqjs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "594f11a09251413115041dba",
+        "published_at": "2015-11-20T05:00:01.000Z"
+      }
+    ]
+  }
+}

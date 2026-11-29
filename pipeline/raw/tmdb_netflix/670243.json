@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "670243",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 670243,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Adieu Monsieur Haffmann - Making-of Officiel HD",
+        "key": "fNjoldCTXOk",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "621cbc6f5a07f500445e262f",
+        "published_at": "2022-01-11T17:12:27.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Adieu monsieur Haffmann (2020) Bande annonce VF",
+        "key": "sDRankmsjG8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "61c2080521621d001b2a26c2",
+        "published_at": "2021-11-18T09:00:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "ynh8hXoLza8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6479c784cf4b8b00c3d17b30",
+        "published_at": "2021-11-18T09:00:22.000Z"
+      }
+    ]
+  }
+}

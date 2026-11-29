@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "2907",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 2907,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Wednesday Puts On a Bloody Good Show!",
+        "key": "a_RRaXSsGlU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68bb059b7c22ace9274e5508",
+        "published_at": "2025-09-05T12:59:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "ADDAMS FAMILY miniature effects",
+        "key": "VBQn7AtF5Ng",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Behind the Scenes",
+        "official": false,
+        "id": "689d21d56c45426dd35d2567",
+        "published_at": "2025-08-09T15:31:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Poison Lemonade Stand (Full Scene)",
+        "key": "_AE7oplR6JY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "688cf20ef74104556a261274",
+        "published_at": "2025-08-01T16:15:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "A6X4VAHdDVg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "688cf218a68de2d06b261125",
+        "published_at": "2020-10-24T16:59:49.000Z"
+      }
+    ]
+  }
+}

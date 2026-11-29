@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "592336",
+  "video_languages": [
+    "en",
+    "it",
+    "null"
+  ],
+  "videos": {
+    "id": 592336,
+    "results": [
+      {
+        "iso_639_1": "it",
+        "iso_3166_1": "IT",
+        "name": "Trailer ufficiale",
+        "key": "STdwYovczVg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f38f6da397df0003397fc5c",
+        "published_at": "2019-04-01T08:06:33.000Z"
+      }
+    ]
+  }
+}

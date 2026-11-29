@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "1018243",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1018243,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "OFFICIAL TRAILER: CHAGUO check description to watch.",
+        "key": "21aM7VSC4nQ",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "641a6e67688cd000c65a98e1",
+        "published_at": "2022-06-15T10:20:14.000Z"
+      }
+    ]
+  }
+}

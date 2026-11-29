@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "1164470",
+  "video_languages": [
+    "en",
+    "tl",
+    "null"
+  ],
+  "videos": {
+    "id": 1164470,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "VIDEO CITY OFFICIAL TRAILER",
+        "key": "xac0_TJ4SYw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "650590a942d8a500c4fb60e4",
+        "published_at": "2023-09-01T04:04:50.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Video City: Be Kind, Please Rewind | Official Teaser | Yassi Pressman and Ruru Madrid",
+        "key": "MWtncEgLB0k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": false,
+        "id": "650590ea3cd12c00ca5508e4",
+        "published_at": "2023-08-25T11:27:19.000Z"
+      }
+    ]
+  }
+}

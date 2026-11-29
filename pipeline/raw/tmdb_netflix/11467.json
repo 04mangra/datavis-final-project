@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "11467",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 11467,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"I'm In Love With Your Sister\"",
+        "key": "2010QNBAW84",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6435e014945d3600dfc80aa2",
+        "published_at": "2021-07-13T15:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kiki Confronts Eddie",
+        "key": "Imcs9MHrfgQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6435e025fd4f800077d33a18",
+        "published_at": "2021-07-12T15:00:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Morning After",
+        "key": "dbVpIvQfe4Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6435e04b945d36009aa2f160",
+        "published_at": "2021-07-10T15:00:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Eddie Kisses Kiki In A Moment Of Passion",
+        "key": "RqdCbtQXzj4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6435e03894631800bdff1eb3",
+        "published_at": "2021-07-09T15:00:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Eddie and Kiki's Impromptu Dinner",
+        "key": "nlZywrHsrvg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6435e061945d3600bca21398",
+        "published_at": "2021-07-08T15:00:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Eddie and Gwen Talk About Their Relationship",
+        "key": "pj6n6RNHf8I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6435e074fd4f8000b4a2d273",
+        "published_at": "2021-07-06T15:00:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "nE1ONQjgqqg",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "6435dfb19ac5350106277ef3",
+        "published_at": "2015-09-01T18:00:31.000Z"
+      }
+    ]
+  }
+}

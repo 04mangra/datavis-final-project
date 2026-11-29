@@ -1,0 +1,180 @@
+{
+  "tmdb_id": "141052",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 141052,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Batman Recruits the Flash",
+        "key": "b25uRGhMfQA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "649a1d05a6ddcb011d696318",
+        "published_at": "2023-06-20T16:00:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "DC Super Scenes: Superman vs The Justice League",
+        "key": "5PaXWmfTLWo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "648974b6e2726000e8c30a36",
+        "published_at": "2023-06-10T16:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "DC Super Scenes: Save One Person",
+        "key": "_ysby-2D2nw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63d04d85e72fe800e9e58989",
+        "published_at": "2023-01-24T20:00:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "4K Trailer",
+        "key": "PXrgvNXfN7M",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "60d40df6bf0f63005d72c803",
+        "published_at": "2021-04-28T17:59:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Movie Preview",
+        "key": "xXPEpHYXVbE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "615f9bd2eb14fa008c1f4db3",
+        "published_at": "2020-03-24T19:08:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Mind/Event",
+        "key": "MPuXL8z_e0w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5a3d1d5792514154750b2b02",
+        "published_at": "2017-10-26T04:22:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Team",
+        "key": "pbnSaCTtZ2Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5a3d1dbd925141547e0b1cbc",
+        "published_at": "2017-10-12T17:38:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Friends",
+        "key": "sLobJuwyRtM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5a3d1e00925141547b0b4b95",
+        "published_at": "2017-10-10T23:02:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Heroes Trailer",
+        "key": "r9-DM9uBtVI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "59da34afc3a36861df046ee1",
+        "published_at": "2017-10-08T12:59:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ezra & Ray",
+        "key": "kLkiEdGqiKE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5a3d1e8e925141547e0b1dec",
+        "published_at": "2017-09-28T16:01:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Casting The Flash",
+        "key": "EFVZConRIZ0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5a3d1e3dc3a36814b90b5ca8",
+        "published_at": "2017-09-27T01:07:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Comic-Con Sneak Peek",
+        "key": "g_6yBZKj-eo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5acf4f570e0a2631cc05dc98",
+        "published_at": "2017-07-22T19:44:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 1",
+        "key": "3cxixDgHUYw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "59b9112fc3a36813bc011164",
+        "published_at": "2017-03-25T15:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Special Comic-Con Footage",
+        "key": "gglkYMGRYlE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "59b91f6a9251417e23010fae",
+        "published_at": "2016-07-23T19:36:52.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "8976",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 8976,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Lot Like Love trailer",
+        "key": "MRPr34vEbC8",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec664c3a36854480014b4",
+        "published_at": "2008-04-09T20:48:56.000Z"
+      }
+    ]
+  }
+}

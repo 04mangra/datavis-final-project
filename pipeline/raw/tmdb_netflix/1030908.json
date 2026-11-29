@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "1030908",
+  "video_languages": [
+    "en",
+    "ro",
+    "null"
+  ],
+  "videos": {
+    "id": 1030908,
+    "results": [
+      {
+        "iso_639_1": "ro",
+        "iso_3166_1": "RO",
+        "name": "Mirciulic\u0103 - short teaser",
+        "key": "7DLYY_4znGI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": false,
+        "id": "6354a8d5946318007d5939fc",
+        "published_at": "2022-09-27T08:58:04.000Z"
+      },
+      {
+        "iso_639_1": "ro",
+        "iso_3166_1": "RO",
+        "name": "Mirciulic\u0103 - BTS",
+        "key": "OQv8ABZJ9rI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": false,
+        "id": "6354a8aa244182007f241c19",
+        "published_at": "2022-09-27T08:56:42.000Z"
+      },
+      {
+        "iso_639_1": "ro",
+        "iso_3166_1": "RO",
+        "name": "Mirciulic\u0103 - BTS1",
+        "key": "Xt-kXF82-Ys",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": false,
+        "id": "6354a860f8e98200817b98de",
+        "published_at": "2022-09-27T08:56:07.000Z"
+      },
+      {
+        "iso_639_1": "ro",
+        "iso_3166_1": "RO",
+        "name": "MIRCIULIC\u0102 - TRAILER OFICIAL",
+        "key": "PU9Mzd1g1Fc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6354a80fd8e2250082243162",
+        "published_at": "2022-06-26T17:00:12.000Z"
+      }
+    ]
+  }
+}

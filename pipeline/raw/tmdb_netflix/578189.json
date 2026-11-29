@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "578189",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 578189,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Black And Blue | Official Trailer",
+        "key": "-GnZc3Y4mMk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f45f1a52da84600323909f6",
+        "published_at": "2019-10-21T08:44:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "BLACK AND BLUE - Official Trailer (HD)",
+        "key": "QCfSeVCr7ng",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d1040ed925141524dbe1600",
+        "published_at": "2019-06-24T01:30:02.000Z"
+      }
+    ]
+  }
+}

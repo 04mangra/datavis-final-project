@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "852096",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 852096,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "We Have A Ghost Cast Describes the Film in 15 Seconds",
+        "key": "VXnHeAPUu-g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "63f93c4184f2490086143fd9",
+        "published_at": "2023-02-24T20:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Anthony and Jahi We Have a Ghost short",
+        "key": "uY7XZOMOqXU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "63f93cc325a536008362b439",
+        "published_at": "2023-02-20T19:00:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "82I1ErFD63U",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63d2c390e72fe8008e615950",
+        "published_at": "2023-01-26T15:00:00.000Z"
+      }
+    ]
+  }
+}

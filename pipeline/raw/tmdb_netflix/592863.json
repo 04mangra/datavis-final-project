@@ -1,0 +1,156 @@
+{
+  "tmdb_id": "592863",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 592863,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Aretha Franklin's Got 4 Albums, But No Hits - Extended Preview",
+        "key": "5tMrz-IBdm8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65ff8edd04733f017ded1f8a",
+        "published_at": "2024-03-14T17:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Screenwriter Tracey Scott Wilson on Respect",
+        "key": "KSxPJGKSws0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "63e2ec4377e1f6009867d113",
+        "published_at": "2023-01-09T21:15:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "RESPECT | The Origin of \u201cRespect\u201d Official Clip | MGM Studios",
+        "key": "qXaD9SuX9aQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "662da7b760c751012364a387",
+        "published_at": "2021-08-11T15:02:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "RESPECT |  \"Think\" Official Clip | MGM Studios",
+        "key": "-4MZr7v4Ces",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "662da7c1713ea60125689035",
+        "published_at": "2021-08-10T15:05:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "RESPECT | Jennifer Hudson and Marlon Wayans Teach You How to Demand Respect | MGM Studios",
+        "key": "D-GrTepKV3I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "662da7c9e33f830125215201",
+        "published_at": "2021-08-07T17:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "RESPECT | Official Clip: Jennifer Hudson as Aretha Franklin Performs \"Respect\" | MGM Studios",
+        "key": "Tsk83YuFeB8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "662da7e45a78840124c18ca1",
+        "published_at": "2021-07-30T15:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "RESPECT | The Queen\u2019s Court \u2013 Cast Featurette | MGM Studios",
+        "key": "RK2ur17LmVc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "662da83dc56d2d0129cc8fe1",
+        "published_at": "2021-07-20T16:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "RESPECT | In Theaters Now | MGM Studios",
+        "key": "sGtNwuQ5NCs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "662da829f6fd18012b228643",
+        "published_at": "2021-07-16T16:00:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "RESPECT | Jennifer Hudson Becomes Aretha Franklin \u2013 First Look Featurette | MGM",
+        "key": "f_ux1R1IJmY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "662da835f6fd18012b228657",
+        "published_at": "2021-06-21T16:05:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "F-aFpm5BKfs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "60ada4450a517c003f714929",
+        "published_at": "2021-05-19T13:10:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer",
+        "key": "PBfVR_u_lGQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5ef95654e93e950032b8124b",
+        "published_at": "2020-06-29T01:00:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jennifer Hudson is Aretha Franklin",
+        "key": "25U11a2HgcI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5dfd360426dac100145eaf5c",
+        "published_at": "2019-12-20T14:15:24.000Z"
+      }
+    ]
+  }
+}

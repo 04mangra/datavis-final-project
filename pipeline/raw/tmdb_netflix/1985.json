@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "1985",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1985,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Moment Dr. Lorbeer is Confronted at His Camp",
+        "key": "s46ZVIWFVvA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6ab9444b3c9912d657c3be88",
+        "published_at": "2026-09-25T21:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Justin Believes There Was a Conspiracy Against Tessa",
+        "key": "My6_G02JZYw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6ab9445c4e393ac8d615f526",
+        "published_at": "2026-09-24T21:00:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Tessa Believes That Doctor\u2019s Testing on Patients is Killing Them",
+        "key": "bnO4DATNh2A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6ab9446ebe29cf737440f56f",
+        "published_at": "2026-09-23T21:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "9FycLyDTCWQ",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "63e2fa4a00508a008c761bce",
+        "published_at": "2014-08-18T18:43:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Archival Talks: Ralph Fiennes, \"The Constant Gardener\"",
+        "key": "3uCrsL2vhwg",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": true,
+        "id": "63e2fa0c568463009242f38d",
+        "published_at": "2013-09-10T00:40:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Rachel Weisz Wins Supporting Actress: 2006 Oscars",
+        "key": "GhUvU_wIsIg",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": true,
+        "id": "63e3ba515ca7040093dbf17d",
+        "published_at": "2011-03-31T23:26:39.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "473149",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 473149,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TRAFFIK - Find it on Digital July 10 and on Blu-ray and DVD July 17!",
+        "key": "Cq9Q4dRLGzA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b411dd09251414f5c0090a1",
+        "published_at": "2018-06-01T19:00:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TRAFFIK (2018 Movie) Official TV Spot \u2013 \"Getaway\"",
+        "key": "eB6OY3cRcg0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5cafd7e80e0a2626e9c37910",
+        "published_at": "2018-04-16T18:37:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TRAFFIK (2018 Movie) Official TV Spot \u2013 \"Refuse\"",
+        "key": "XQBxCxMfT1c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5cafd7de0e0a2626cac38dd7",
+        "published_at": "2018-04-14T02:19:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer (Producers' Cut)",
+        "key": "x25pyA73rxE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5cafd7bbc3a3683c20ab3c1d",
+        "published_at": "2018-03-30T18:32:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "G7fBlPMLR3A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b40b18fc3a36840ab0034f8",
+        "published_at": "2018-01-12T20:55:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Traffik Trailer #1 (2018) | Movieclips Trailers",
+        "key": "oz-XiYNCo7o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5a5ab2dc0e0a267fd30162a6",
+        "published_at": "2018-01-12T18:00:03.000Z"
+      }
+    ]
+  }
+}

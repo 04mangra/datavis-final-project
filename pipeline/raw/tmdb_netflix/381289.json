@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "381289",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 381289,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bailey Returns to Ethan",
+        "key": "Ddl-Ks7ye2Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67d62a270525f3d74f014c90",
+        "published_at": "2025-03-15T19:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "1jLOOCADTGs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "590858e4c3a368588800a2b8",
+        "published_at": "2016-08-26T15:59:22.000Z"
+      }
+    ]
+  }
+}

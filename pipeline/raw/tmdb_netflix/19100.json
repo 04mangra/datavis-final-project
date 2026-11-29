@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "19100",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 19100,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "NOS JOURS HEUREUX | Extrait - Sortie piscine",
+        "key": "uUXAn1w81-g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69bb46a76e6cd1de3a501d51",
+        "published_at": "2026-03-18T10:46:31.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "\ud83d\ude02 NOS JOURS HEUREUX Bande Annonce VF 2006 HD",
+        "key": "pu-NYxy5epQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5f7758c97b7b4d00396d096f",
+        "published_at": "2019-01-09T19:08:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer THOSE HAPPY DAYS",
+        "key": "m9AVJneYFSg",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec67fc3a3685448002f96",
+        "published_at": "2008-04-07T14:08:59.000Z"
+      }
+    ]
+  }
+}

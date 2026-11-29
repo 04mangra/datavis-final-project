@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "14645",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 14645,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "LE P\u00c8RE NO\u00cbL EST UNE ORDURE | Extrait - Clash Katia / Z\u00e9zette",
+        "key": "oX5VCwq2t3Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69963c1054467b4df51b0a72",
+        "published_at": "2026-02-18T11:19:48.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Le p\u00e8re No\u00ebl est une ordure | bande annonce | France 2",
+        "key": "NH1-TVeV7V4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6946e6d3c961a0c6cd8eb297",
+        "published_at": "2025-12-20T14:16:34.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "LE P\u00c8RE NO\u00cbL EST UNE ORDURE - Extrait #2 - G\u00e9rard Jugnot / Marie-Anne Chazel / Christian Clavier",
+        "key": "19cfKTR0dOM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68fe8a269927659bc3bbf415",
+        "published_at": "2020-12-25T08:45:00.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "LE P\u00c8RE NO\u00cbL EST UNE ORDURE - Extrait #1 - G\u00e9rard Jugnot",
+        "key": "WA7A2ZPoHEM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68fe8a381d088d944dfb6fdf",
+        "published_at": "2020-12-23T17:45:01.000Z"
+      }
+    ]
+  }
+}

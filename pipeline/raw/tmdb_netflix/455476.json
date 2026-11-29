@@ -1,0 +1,144 @@
+{
+  "tmdb_id": "455476",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 455476,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Deleted Scene",
+        "key": "wMVwoqp_fwM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "64b1ea43378062013905fc61",
+        "published_at": "2023-07-12T22:00:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Mylock Animatics",
+        "key": "RBiVYjnGXYQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "64b1d95823d27801261981c2",
+        "published_at": "2023-07-11T22:00:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "On Set with the Stunt Team",
+        "key": "-y92BJwnEpM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "64a7fe74af2da800ae64aacf",
+        "published_at": "2023-07-06T22:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Extended Preview",
+        "key": "eppUGLfeULY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "649d6ad2c072a2012e239dd6",
+        "published_at": "2023-06-27T19:00:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Meet the Cast - Sean Bean / Alman Kido",
+        "key": "utzouOz69sw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6447135635818f0546f8ad8c",
+        "published_at": "2023-04-24T21:27:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Meet the Cast - Madison Iseman / Sienna",
+        "key": "nU5Yw5rYrco",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6447135021118f048ff2e8e8",
+        "published_at": "2023-04-24T17:03:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Mackenyu / Seiya",
+        "key": "sHJ-jjM4AJ8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "64471349397df004944b935b",
+        "published_at": "2023-04-17T20:59:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Behind the Scenes",
+        "key": "8Q8ntXKCffw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "6447134321118f048ff2e8dc",
+        "published_at": "2023-04-17T03:09:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clip - Marin Trains Seiya",
+        "key": "P_ZjIcbZuFg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6447133a21118f04e3f2e87c",
+        "published_at": "2023-04-14T18:03:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "gZ3o0lTfYOs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "641e2fe81e9225009702e601",
+        "published_at": "2023-03-24T22:02:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser",
+        "key": "qd1arecDhXk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "638956d4f3b49a009682b43a",
+        "published_at": "2022-12-01T22:01:14.000Z"
+      }
+    ]
+  }
+}

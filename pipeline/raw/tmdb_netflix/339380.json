@@ -1,0 +1,108 @@
+{
+  "tmdb_id": "339380",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 339380,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Why You're Occupying a Place at Harvard\" - Extended Preview",
+        "key": "wMAJHaBziM4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65fa3cd03fe160017df2e729",
+        "published_at": "2024-03-18T17:00:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Closing Scene\"",
+        "key": "YKPC_So_mmY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65cfc30431234500e79b989d",
+        "published_at": "2020-09-23T22:58:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Legacy Of RBG Featurette",
+        "key": "AL8mpPUKUfs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65cfc30d1b70ae0131196f2e",
+        "published_at": "2019-01-12T03:31:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"At The Same Time\" Clip",
+        "key": "uIqnm45JYNU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65cfc3281b70ae017d197031",
+        "published_at": "2018-12-14T18:02:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"I Apologize Ok\" Clip",
+        "key": "xmG0URrhV-4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65cfc33531234501649b9a2b",
+        "published_at": "2018-12-14T18:02:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "6f9n_mDR3QE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5bee6dbb9251415cc40100aa",
+        "published_at": "2018-11-13T16:00:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official International Trailer",
+        "key": "BgvBT-IO4lY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5bbabc7cc3a368241b03f3f3",
+        "published_at": "2018-10-02T11:00:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "28dHbIR_NB4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b4d18c7c3a36823e604cdb9",
+        "published_at": "2018-07-16T15:00:04.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "44912",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 44912,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "DC Super Scenes: The Faster You Burn",
+        "key": "vYiZXLbiDVs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64ed79cc594c94011c37f08d",
+        "published_at": "2023-08-28T18:13:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "DC Super Scenes: Green Lantern Corps",
+        "key": "9ORtxgeyYYw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "645d40973fe1600172268d37",
+        "published_at": "2023-05-04T19:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "3D Trailer",
+        "key": "ojYMekJgqJU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "68637a128c95d1c49a8c228d",
+        "published_at": "2011-05-23T21:48:59.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "7-GO9fo9DtM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "686379ca6e5cd72d13f186a9",
+        "published_at": "2011-05-04T00:30:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser Trailer",
+        "key": "ZgTTaNrX0Fo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "68637a369e3b429a41ccd9c0",
+        "published_at": "2010-11-17T18:22:55.000Z"
+      }
+    ]
+  }
+}

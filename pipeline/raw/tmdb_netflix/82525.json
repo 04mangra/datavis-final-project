@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "82525",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 82525,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Savages - I'm A Savage Trailer (2012) - Taylor Kitsch, Blake Lively Movie HD",
+        "key": "qDv2Di-emIk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6aeafd52df93f2f0e6aa345f",
+        "published_at": "2012-06-28T02:07:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "SAVAGES Trailer 2012 Movie - Official [HD]",
+        "key": "8imzQaoEwsA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec6cec3a36854480076c6",
+        "published_at": "2012-04-06T20:05:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Savages - Trailer",
+        "key": "jDZSt_MhU4Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6aeafc42171287382df2f534",
+        "published_at": "2012-04-06T19:20:29.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "9567",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9567,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Tears Of The Sun - Trailer",
+        "key": "DuTlpSfptO0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "55588a1c9251411e5b0084f3",
+        "published_at": "2014-07-11T04:25:59.000Z"
+      }
+    ]
+  }
+}

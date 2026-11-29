@@ -1,0 +1,73 @@
+{
+  "tmdb_id": "17350",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 17350,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "BRICE DE NICE - Le 9 avril, exclusivement au cin\u00e9ma",
+        "key": "atGT63Iy9Iw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67d2ec35a97c646cb5812cf2",
+        "published_at": "2025-02-21T16:00:06.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "BRICE DE NICE - Le 9 avril, exclusivement au cin\u00e9ma",
+        "key": "AK4AYdK6_gw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67d2ec2b2575f01b3a609e75",
+        "published_at": "2025-02-21T15:00:13.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Brice de Nice - Sc\u00e8ne culte - Le cours de Kass",
+        "key": "Zv-YMe9FY_Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "589a5b6a9251412387000167",
+        "published_at": "2017-01-15T02:23:06.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Brice de Nice - Sc\u00e8ne culte - Ca m'purifie, c'est important !",
+        "key": "DcZKmpCRwek",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "589a5bd2c3a3683aaa000198",
+        "published_at": "2017-01-15T02:19:35.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Brice de Nice - Sc\u00e8ne culte - Tu n'aurais pas vu un ptit chien ?",
+        "key": "J1pusaDmcfk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "589a5be6925141239000019b",
+        "published_at": "2017-01-15T02:13:57.000Z"
+      }
+    ]
+  }
+}

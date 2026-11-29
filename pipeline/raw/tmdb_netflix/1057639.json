@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "1057639",
+  "video_languages": [
+    "en",
+    "id",
+    "null"
+  ],
+  "videos": {
+    "id": 1057639,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer Jin dan Jun - Tayang 20 April di Bioskop. Lebaran 2023.",
+        "key": "HQ_BTzemhSI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6414568ea6c1040082545f00",
+        "published_at": "2023-03-10T11:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "JIN DAN JUN - Official Trailer | Tayang di XXI mulai 20 April 2023",
+        "key": "cD-I5uYKY3g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "640b06a53a4a12007c230bf8",
+        "published_at": "2023-03-10T08:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Jin dan Jun - Tayang Lebaran 2023",
+        "key": "BocvCFQMi3E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": false,
+        "id": "63f8e14b1f331900843bc40f",
+        "published_at": "2023-02-24T11:00:15.000Z"
+      }
+    ]
+  }
+}

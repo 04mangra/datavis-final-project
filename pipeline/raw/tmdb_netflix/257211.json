@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "257211",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 257211,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Movie Preview",
+        "key": "324pojjHOhI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "615f98b838e510008fa5fba0",
+        "published_at": "2020-07-04T17:59:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "f6dKhzYgksc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "560db488925141478200177d",
+        "published_at": "2015-08-03T11:30:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "ZU3Xban0Y6A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "560db46d925141478d0015c3",
+        "published_at": "2015-05-13T23:30:05.000Z"
+      }
+    ]
+  }
+}

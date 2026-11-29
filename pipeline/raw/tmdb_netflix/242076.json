@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "242076",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 242076,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'The Bag Man' Trailer",
+        "key": "FhxaFepjdLQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec724c3a368544800b8e4",
+        "published_at": "2014-01-23T21:30:38.000Z"
+      }
+    ]
+  }
+}

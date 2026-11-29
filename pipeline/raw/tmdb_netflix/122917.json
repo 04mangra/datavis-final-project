@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "122917",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 122917,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "4K Ultra HD",
+        "key": "BRg2QEeBLuY",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "5fc8b85b383df2003e56ab09",
+        "published_at": "2020-12-02T17:41:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Movie Preview",
+        "key": "1n1eat7lGjM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "615f9a87c3aa3f00678ce74b",
+        "published_at": "2020-05-08T17:59:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Main Trailer",
+        "key": "Y6Fv5StfAxA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "545bd86f0e0a261fa900258b",
+        "published_at": "2014-11-06T18:00:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer",
+        "key": "ZSzeFFsKEt4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "53d6b3540e0a26033a000012",
+        "published_at": "2014-07-28T19:00:03.000Z"
+      }
+    ]
+  }
+}

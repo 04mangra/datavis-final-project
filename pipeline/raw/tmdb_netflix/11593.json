@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "11593",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 11593,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Nobody's Fool (1994) Original Trailer [HD]",
+        "key": "Zh4nKGloiHk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "64cb0d4b764b9900ae119f15",
+        "published_at": "2023-07-24T14:34:53.000Z"
+      }
+    ]
+  }
+}

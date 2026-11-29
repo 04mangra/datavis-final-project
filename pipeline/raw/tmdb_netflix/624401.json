@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "624401",
+  "video_languages": [
+    "en",
+    "te",
+    "null"
+  ],
+  "videos": {
+    "id": 624401,
+    "results": [
+      {
+        "iso_639_1": "te",
+        "iso_3166_1": "IN",
+        "name": "RDX Love Release Trailer || Paayal Rajput, Tejus Kancherla, C Kalyan || Oct 11th Release",
+        "key": "se34F5vd8vQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5da2b89ab84f9400159ae3d3",
+        "published_at": "2019-10-02T11:56:13.000Z"
+      },
+      {
+        "iso_639_1": "te",
+        "iso_3166_1": "IN",
+        "name": "RDX Love Trailer || Paayal Rajput, Tejus Kancherla, C Kalyan || Haappy Movies || 4K",
+        "key": "DZXcTEwZYEw",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "5da2b8e3afe2240013eaf1f1",
+        "published_at": "2019-09-10T09:18:10.000Z"
+      },
+      {
+        "iso_639_1": "te",
+        "iso_3166_1": "IN",
+        "name": "RDX Love Teaser || Paayal Rajput, Tejus Kancherla, C Kalyan || Haappy Movies",
+        "key": "B4YlZquxKMU",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "5da2b9431967570017a9c135",
+        "published_at": "2019-08-29T06:03:20.000Z"
+      }
+    ]
+  }
+}

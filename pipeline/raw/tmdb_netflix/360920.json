@@ -1,0 +1,132 @@
+{
+  "tmdb_id": "360920",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 360920,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Merry Christmas",
+        "key": "deYzqygJ0nA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a0ca4b9cd39f489f8b8116f",
+        "published_at": "2024-12-25T09:00:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer - Now on Digital, Blu-Ray, & DVD",
+        "key": "kE1YmBRMzec",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6a0ca526dc22160114a2a94c",
+        "published_at": "2019-11-22T15:00:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "10 Minute Preview - Film Clip",
+        "key": "OFEc4Xe68XM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a0ca507d83851e80f0c0683",
+        "published_at": "2019-01-11T22:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Grinch (2018) - Featurette - Grinch Trivia",
+        "key": "yT8yLMTlWHM",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": false,
+        "id": "5be3b6e40e0a2614c302538b",
+        "published_at": "2018-11-08T03:41:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Grinch (2018) - Clips - Bricklebaum",
+        "key": "rWbWSPRbPZs",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": false,
+        "id": "5be3b696c3a36810bf02426d",
+        "published_at": "2018-11-08T03:41:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Grinch (2018) - Featurette - Attitude",
+        "key": "EUNZ2h6nfGU",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": false,
+        "id": "5be3b6d19251415c7a020ec3",
+        "published_at": "2018-11-08T03:41:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer #3",
+        "key": "_UOh0UX3alI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c0513d7c3a3685c370c1263",
+        "published_at": "2018-09-18T19:25:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer #2",
+        "key": "L8LWUyUy7jM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c0513ad92514110800c30d5",
+        "published_at": "2018-06-14T14:00:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "vjnqABgxfO0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c05137d0e0a2633a60c8106",
+        "published_at": "2018-03-08T16:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "In Theaters November 9 (TV Spot 1)",
+        "key": "2mNMvz85NG8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5a7ee86cc3a368189300b429",
+        "published_at": "2018-02-09T16:03:53.000Z"
+      }
+    ]
+  }
+}

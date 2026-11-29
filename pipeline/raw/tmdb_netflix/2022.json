@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "2022",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 2022,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "ASw47FiEhes",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62bbcbc9229ae21212d4c9fa",
+        "published_at": "2022-06-28T19:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "35mm Film Trailer",
+        "key": "6rYodk1i9GM",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "6269d4fd57176f00a138c87a",
+        "published_at": "2022-04-16T16:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Mr. Deeds \u2263 2002 \u2263 Trailer",
+        "key": "Xj3riAgLNYU",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "6686241d1a629b454c5eb974",
+        "published_at": "2019-08-06T19:18:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "FLNtwxIbQQM",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": false,
+        "id": "6269d53eec370c016b48c200",
+        "published_at": "2010-02-12T18:13:18.000Z"
+      }
+    ]
+  }
+}

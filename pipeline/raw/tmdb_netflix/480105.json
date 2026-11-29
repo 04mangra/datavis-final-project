@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "480105",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 480105,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Final Trailer",
+        "key": "AvXjx8SZbv8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d52902acee2f60011273db4",
+        "published_at": "2019-08-03T01:23:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "13w5naMdTXg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dd6f5e3b5bc210013c20e65",
+        "published_at": "2019-07-12T23:51:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser",
+        "key": "BhOJXUmvLQ8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5dd6f5ae7f1d83001362cd1c",
+        "published_at": "2019-05-29T18:21:27.000Z"
+      }
+    ]
+  }
+}

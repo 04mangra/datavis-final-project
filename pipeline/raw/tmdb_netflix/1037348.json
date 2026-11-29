@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "1037348",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 1037348,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer [Subtitled]",
+        "key": "DbJx5jKsYwI",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "6538d2d9f495ee00ad0aca9a",
+        "published_at": "2022-12-13T07:47:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\u6620\u753b\u300e\u308f\u305f\u3057\u306e\u5e78\u305b\u306a\u7d50\u5a5a\u300f\u4e88\u544a\u30103/17\u516c\u958b\u3011",
+        "key": "NyoYskNaYRk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64185c28e741460082178d65",
+        "published_at": "2022-12-12T20:00:11.000Z"
+      }
+    ]
+  }
+}

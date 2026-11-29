@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "365045",
+  "video_languages": [
+    "en",
+    "de",
+    "null"
+  ],
+  "videos": {
+    "id": 365045,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Heidi Official US Release Trailer (2017) - Anuk Steffen Movie",
+        "key": "eQrZ26kPSpM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "58cea0309251415a7402545f",
+        "published_at": "2017-03-17T13:38:58.000Z"
+      },
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "HEIDI | Trailer | Deutsch | Ab jetzt als DVD, Blu-ray & Digital!",
+        "key": "QQA8dczTSEA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "56e5868bc3a3685aa0007372",
+        "published_at": "2015-08-17T16:49:41.000Z"
+      }
+    ]
+  }
+}

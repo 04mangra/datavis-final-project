@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "256961",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 256961,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "It all begins April 17th!",
+        "key": "j9N0nvBITzk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "552061829251417be20016ba",
+        "published_at": "2015-04-03T01:24:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Blart is Back on April 17th!",
+        "key": "HoLb1ewNrbQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "550df47a92514133c30050fb",
+        "published_at": "2015-03-20T19:44:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "9caWuoYjFF4",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "54ad0d4d92514156790058cf",
+        "published_at": "2014-11-14T01:18:17.000Z"
+      }
+    ]
+  }
+}

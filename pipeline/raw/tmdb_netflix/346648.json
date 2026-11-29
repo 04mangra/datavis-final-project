@@ -1,0 +1,108 @@
+{
+  "tmdb_id": "346648",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 346648,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "PADDINGTON 2 -  US Trailer 2",
+        "key": "07Um1PY_P4o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5bfe4dcb0e0a262cfb03becc",
+        "published_at": "2017-12-26T17:01:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "PADDINGTON 2 - Full US Trailer",
+        "key": "sw7RElt-SvE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5bfe4da9c3a36863700432f3",
+        "published_at": "2017-11-28T17:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "PADDINGTON 2 - Teaser Trailer",
+        "key": "a6NNiM4fygc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5bfe4dbf925141132903d788",
+        "published_at": "2017-11-22T17:00:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "PADDINGTON 2 - Fairground Clip - Starring Hugh Grant",
+        "key": "oDLAmIQRois",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5a6c050f0e0a265f10003cf6",
+        "published_at": "2017-11-09T12:26:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "PADDINGTON 2 - Pop-Up Book Clip",
+        "key": "WhsnYE5xaVo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5a6c04fcc3a368556c0038ca",
+        "published_at": "2017-11-07T15:13:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "PADDINGTON 2 - Phoenix Buchanan/Hugh Grant Featurette",
+        "key": "jUmkq0yBAqU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5a6c055d0e0a265efe003fe2",
+        "published_at": "2017-11-07T12:15:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "PADDINGTON 2 - Visiting Room Clip",
+        "key": "raImbXjfGrQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5a6c052f92514105ed003ca9",
+        "published_at": "2017-11-02T17:31:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "PADDINGTON 2 - Official Film Trailer (International)",
+        "key": "52x5HJ9H8DM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5a6c048c0e0a265f0d003f0d",
+        "published_at": "2017-10-03T07:57:49.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "30620",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 30620,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Fake opening",
+        "key": "Ed_1LMNZysQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6ad51f83a021a0db7a5b488f",
+        "published_at": "2008-12-01T18:34:31.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "87101",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 87101,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Arnold Schwarzenegger vs. The T-3000",
+        "key": "n02hx9KkJ8w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68e40e329895836ecf25b7a9",
+        "published_at": "2025-10-04T12:59:56.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Golden Gate Bridge Chase",
+        "key": "DCNz-EpgMKQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "682ad26524aa9556cf5b5a16",
+        "published_at": "2025-05-17T10:59:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Arnold - Official Behind The Scenes",
+        "key": "DVG7lcRlT68",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "562bb0f6c3a3681b54005518",
+        "published_at": "2015-10-22T22:39:56.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "Dx3ShEjUId0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6a1af7988f114d14c9fb9318",
+        "published_at": "2015-09-02T18:29:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser Trailer",
+        "key": "_hLRtchRPE0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5cd22fecc3a3680b70dc0dfc",
+        "published_at": "2014-12-04T19:02:59.000Z"
+      }
+    ]
+  }
+}

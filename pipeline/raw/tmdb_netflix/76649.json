@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "76649",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 76649,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Pompeii - Official Trailer - Coming February 2014",
+        "key": "t6TRwfxDICM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "572202b29251412e9200235a",
+        "published_at": "2013-12-04T20:10:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Pompeii - Teaser Trailer - Coming February 2014",
+        "key": "eWDVBQkBBoE",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "572202ddc3a3683bf70014e1",
+        "published_at": "2013-08-21T23:15:07.000Z"
+      }
+    ]
+  }
+}

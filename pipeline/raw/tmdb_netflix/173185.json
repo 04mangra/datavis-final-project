@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "173185",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 173185,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "It Boy Trailer (20 ans d'\u00e9cart)",
+        "key": "AZFP0oIUit4",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": false,
+        "id": "53dd0917c3a3684345001327",
+        "published_at": "2013-07-23T00:41:32.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "20 ANS D'ECART Bande-annonce",
+        "key": "Sqrou_v8FFc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ab3be97c3a3686173009b70",
+        "published_at": "2012-12-18T17:52:04.000Z"
+      }
+    ]
+  }
+}

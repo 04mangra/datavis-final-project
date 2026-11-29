@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "1878",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1878,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Hunter S. Thompson Watches FEAR AND LOATHING IN LAS VEGAS",
+        "key": "zSNz3X9EAog",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6a6e37473f06b5007a9b19f2",
+        "published_at": "2026-08-01T18:00:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Lizards on the Ceiling",
+        "key": "HUV89CV4BRM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "682ace25781f6f2b9d5b59d1",
+        "published_at": "2025-05-17T19:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Theatrical Trailer",
+        "key": "Rx-EsbhLZLQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "621947023c4344001be928d9",
+        "published_at": "2019-09-02T14:32:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Three Reasons: Fear and Loathing in Las Vegas",
+        "key": "9xgZ8MqnPzQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "533ec659c3a3685448000a03",
+        "published_at": "2011-05-03T16:45:26.000Z"
+      }
+    ]
+  }
+}

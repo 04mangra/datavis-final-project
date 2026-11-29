@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "338967",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 338967,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "First 10 Minutes",
+        "key": "EpTSUDVEAhA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "658f82914f9a9902bd76df88",
+        "published_at": "2023-12-22T15:59:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "ZlW9yhUKlkQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d39d3965e14e50012face47",
+        "published_at": "2019-07-25T16:00:04.000Z"
+      }
+    ]
+  }
+}

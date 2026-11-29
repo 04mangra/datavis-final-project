@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "625501",
+  "video_languages": [
+    "en",
+    "it",
+    "null"
+  ],
+  "videos": {
+    "id": 625501,
+    "results": [
+      {
+        "iso_639_1": "it",
+        "iso_3166_1": "IT",
+        "name": "IL LADRO DI GIORNI - TEASER",
+        "key": "3iQ6D3VD4n8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5dd5659c2634620016b7b040",
+        "published_at": "2019-10-17T14:17:35.000Z"
+      }
+    ]
+  }
+}

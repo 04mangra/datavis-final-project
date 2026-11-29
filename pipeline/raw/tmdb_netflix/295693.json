@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "295693",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 295693,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Extended Preview Collection",
+        "key": "PCxDdh4Ohfk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "69bf08a37434d789a7d34135",
+        "published_at": "2026-03-20T18:00:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Everything Changed That Day - Extended Preview",
+        "key": "Ppc5MrsMT8c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "657c0c1fe93e952192cdc654",
+        "published_at": "2023-12-09T17:00:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Meet Your New Baby Brother\"",
+        "key": "NiBoIfb8vqA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a25b317ff37fbe1e3ccff01",
+        "published_at": "2021-08-28T16:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Boss Baby Talks Cute Face",
+        "key": "XvW-AzZ7ZIc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "58a30275925141537b0072a9",
+        "published_at": "2017-01-24T13:30:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "Ud8j5GaqH3c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58a3018d925141539b006e66",
+        "published_at": "2016-12-15T13:30:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser Trailer",
+        "key": "tquIfapGVqs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58a30166c3a3682902007529",
+        "published_at": "2016-10-17T13:00:05.000Z"
+      }
+    ]
+  }
+}

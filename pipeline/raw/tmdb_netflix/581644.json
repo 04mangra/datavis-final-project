@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "581644",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 581644,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "UK Trailer",
+        "key": "X2CQ4EXkdSA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62e3111b62f335005fc071ab",
+        "published_at": "2022-07-28T14:28:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Misfits - Official Clip \"Waiting for That Call\" -  In Theaters 6.11 & On Digital On Demand 6.15",
+        "key": "ROWf-WNdiiw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "62e10a964813820d529721c7",
+        "published_at": "2021-05-28T03:14:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Misfits - Official Clip - In Theaters June 11 & On Digital On Demand June 15",
+        "key": "FCrdE9zRebU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "62e10a81e9da6927465dfeff",
+        "published_at": "2021-05-28T02:22:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "lxhMLjt83KQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "60899d9a84448e0059f71530",
+        "published_at": "2021-04-28T15:59:54.000Z"
+      }
+    ]
+  }
+}

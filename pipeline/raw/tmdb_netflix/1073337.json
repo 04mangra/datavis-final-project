@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "1073337",
+  "video_languages": [
+    "en",
+    "tr",
+    "null"
+  ],
+  "videos": {
+    "id": 1073337,
+    "results": [
+      {
+        "iso_639_1": "tr",
+        "iso_3166_1": "TR",
+        "name": "\u0130yi Adam\u0131n 10 G\u00fcn\u00fc | Resmi Fragman | Netflix",
+        "key": "P5ZgU8wK4lA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63d8d6393dc31300c7facfcf",
+        "published_at": "2023-01-31T08:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [Subtitled]",
+        "key": "HNlEdUmROyM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63d9731fa6c1040093ce7a88",
+        "published_at": "2023-01-31T08:00:00.000Z"
+      },
+      {
+        "iso_639_1": "tr",
+        "iso_3166_1": "TR",
+        "name": "Fragman",
+        "key": "X7EHsHDW91A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63c113ac05a53300aecf8cc7",
+        "published_at": "2023-01-13T08:00:00.000Z"
+      }
+    ]
+  }
+}

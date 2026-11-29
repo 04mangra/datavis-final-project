@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "588084",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 588084,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "KASALA - Official Selection NollywoodWeek 2018",
+        "key": "FZQUnjZBIZc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5e3bb87798f1f1000f0b1ccd",
+        "published_at": "2018-04-13T20:17:36.000Z"
+      }
+    ]
+  }
+}

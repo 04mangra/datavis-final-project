@@ -1,0 +1,228 @@
+{
+  "tmdb_id": "8835",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 8835,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Elle Woods\u2019 Valedictorian Speech - Clip",
+        "key": "PRosgWfKJN8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a4e967cd6307e253c323115",
+        "published_at": "2026-07-07T19:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Best Of Elle's Friends",
+        "key": "smCaHjex9Wo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6a332ecccd3800203b0db06b",
+        "published_at": "2026-06-13T18:00:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "25th Anniversary 4K Restoration - Official Trailer",
+        "key": "yBSVBk1Add0",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "69fe6d56189e26e9c750e7e0",
+        "published_at": "2026-05-01T19:03:51.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "25th Anniversary",
+        "key": "1F54fjzt4ro",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "69dcf0d8d6eeb3193b9b898d",
+        "published_at": "2026-04-10T13:47:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The 'Legally Blonde' Costume That Made Elle Woods Iconic",
+        "key": "cGKsz1imoHE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "692f5ca4f3cb46ee893eab0f",
+        "published_at": "2025-07-11T16:15:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Elle Woods' First Trial",
+        "key": "q0MxGptN4TY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6557a2077f054018d41f30c7",
+        "published_at": "2023-11-11T17:00:40.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Elle Wood\u2019s Back-to-School Guide",
+        "key": "-q7BOhNHLBw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64ed7672c3c891011da04fc9",
+        "published_at": "2023-08-26T16:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Elle's First Day at Harvard Law",
+        "key": "uyIyi5QwbWc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62fe4a1935818f007afa0a0d",
+        "published_at": "2022-08-16T20:00:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Elle & Warren Breakup Scene",
+        "key": "sij4r12cVHo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62fb709a6e938a0091e1df99",
+        "published_at": "2022-08-15T20:00:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Elle Outsmarts the Sales Lady",
+        "key": "0cgbqOq6tZw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62fb70906e938a0091e1df95",
+        "published_at": "2022-08-13T20:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Top 20 Fun Film Facts",
+        "key": "ox_DsDGpaco",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "61edbf57cd204600bc75c383",
+        "published_at": "2021-07-24T16:17:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Elle Introduces Herself Scene",
+        "key": "PlOx9obQ2yg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "61edb8dee48860006dbb597a",
+        "published_at": "2021-07-17T13:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "vWOHwI_FgAo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "61edb828006b0100f8dbff1c",
+        "published_at": "2021-03-21T14:30:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Elle Woods' Harvard Video Essay",
+        "key": "ZbZndWCq6Gs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "61edb8f6028420001b6d8d51",
+        "published_at": "2021-03-20T14:30:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Favorite Elle Woods Quotes",
+        "key": "dDFjDaw1DuI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "61edb91d006b01009a89a5ac",
+        "published_at": "2021-01-08T15:15:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clip: Bend And Snap",
+        "key": "BBopMCrpmxk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62c17dc50bb07617a6f9abc9",
+        "published_at": "2019-02-25T22:23:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clip: Elle's Completely Brilliant Plan",
+        "key": "5MgAwgydXpo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62c17daf0bb07617a6f9abbc",
+        "published_at": "2019-02-25T22:22:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clip: Elle Wins Her Case",
+        "key": "rTOhGYf7ZAU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62c17dd0f1b5710059a962a9",
+        "published_at": "2019-02-25T22:22:12.000Z"
+      }
+    ]
+  }
+}

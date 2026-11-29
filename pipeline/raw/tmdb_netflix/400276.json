@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "400276",
+  "video_languages": [
+    "en",
+    "es",
+    "null"
+  ],
+  "videos": {
+    "id": 400276,
+    "results": [
+      {
+        "iso_639_1": "es",
+        "iso_3166_1": "ES",
+        "name": "Permitidos | Trailer  Oficial | Patagonik",
+        "key": "BNvZ4kIOBf4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6629505d3780620165da7c6f",
+        "published_at": "2016-05-25T00:30:23.000Z"
+      }
+    ]
+  }
+}

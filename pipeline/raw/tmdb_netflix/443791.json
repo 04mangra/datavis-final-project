@@ -1,0 +1,180 @@
+{
+  "tmdb_id": "443791",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 443791,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Safety\"",
+        "key": "Gex3rnQqh14",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5ea954cd07291c001eebf66b",
+        "published_at": "2020-01-09T01:09:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Dangerous\" Clip",
+        "key": "4SxZXPBQvRg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5ea95391cc9683001eaffaa4",
+        "published_at": "2020-01-06T22:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Idea\" TV Spot",
+        "key": "zLEU-xKK0s8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5ea9552811c066001eb79a62",
+        "published_at": "2020-01-05T17:00:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Life\" TV Spot",
+        "key": "X6BPYPdN0FI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5ea9554b426ae800264a042d",
+        "published_at": "2020-01-04T18:30:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Making of Underwater",
+        "key": "YLDn9ct6ETQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5ea954442d1e40001d849ed7",
+        "published_at": "2020-01-03T16:55:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Critical\" TV Spot",
+        "key": "SjBquJ8oGrc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5ea95461cc9683001eaffb25",
+        "published_at": "2019-12-31T17:00:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Breathe\"",
+        "key": "SPyKQi0kRKg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5ea952a2514c4a00268c9016",
+        "published_at": "2019-12-29T18:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"We Walk\" Clip",
+        "key": "QLtbGvaxxv0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5ea95573cc96830023afd7f1",
+        "published_at": "2019-12-28T18:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Panic\" TV Spot",
+        "key": "i5U2An3lguA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5ea953b0b7fbbd001d3a3065",
+        "published_at": "2019-12-26T17:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Happy Holidays!",
+        "key": "bZRT5NGu4QA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5ea9532f11c0660020b79276",
+        "published_at": "2019-12-23T17:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Deep Dive\" TV Spot",
+        "key": "FERnKglQFVs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5ea95595b7fbbd001d3a3323",
+        "published_at": "2019-12-22T17:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Walls Closing In\" TV Spot",
+        "key": "KZ_7UlL3HuQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5ea95491b7fbbd001b3a4275",
+        "published_at": "2019-12-19T17:15:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Awakened\" TV Spot",
+        "key": "Xz3fvLpDJ74",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5ea953622d1e40001d849dcf",
+        "published_at": "2019-12-08T17:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "jCFWEzIVILc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d5ac73b2495ab00172f1c79",
+        "published_at": "2019-08-19T12:59:53.000Z"
+      }
+    ]
+  }
+}

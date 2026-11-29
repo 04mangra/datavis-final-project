@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "500852",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 500852,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "MISS BALA - Official Trailer (HD)",
+        "key": "e-kPf-n4Mto",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5bc61e01c3a3682d44083ee9",
+        "published_at": "2018-10-16T16:00:10.000Z"
+      }
+    ]
+  }
+}

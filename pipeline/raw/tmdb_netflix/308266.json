@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "308266",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 308266,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Best Scenes",
+        "key": "NHL8_eq8Ki4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6a3b51f9be04738d1e03f092",
+        "published_at": "2026-05-25T14:00:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Find Your Hustle Trailer",
+        "key": "KWs5qnZnhfo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "57c56b6b9251417ef1001e5e",
+        "published_at": "2016-07-28T23:01:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "Rwh9c_E3dJk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571d3013c3a3684e98002387",
+        "published_at": "2016-03-24T20:00:29.000Z"
+      }
+    ]
+  }
+}

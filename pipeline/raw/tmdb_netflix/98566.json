@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "98566",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 98566,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "April Meets The Turtles",
+        "key": "z88vDU5pLxU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65ff8f89197de4016316f89d",
+        "published_at": "2024-03-15T16:51:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Scene - Snow Mountain Chase",
+        "key": "C15FB6nyNt0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "659f6101ed96bc01244f28ea",
+        "published_at": "2024-01-05T13:59:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Splinter vs. Shredder Full Scene",
+        "key": "ev-xhnCNt6I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "649a4a192975ca00e7e449c0",
+        "published_at": "2023-06-24T16:31:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer #2",
+        "key": "dwXFsrp6WBs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "53aa135b0e0a2646cc000a58",
+        "published_at": "2014-06-24T16:59:39.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "925603",
+  "video_languages": [
+    "en",
+    "hu",
+    "null"
+  ],
+  "videos": {
+    "id": 925603,
+    "results": [
+      {
+        "iso_639_1": "hu",
+        "iso_3166_1": "HU",
+        "name": "SZIA \u00c9LETEM! | Official trailer",
+        "key": "pYM_Eae2Qak",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "63abfcf75ad76b007dc5f70a",
+        "published_at": "2022-07-25T19:45:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "SZIA \u00c9LETEM! - teaser",
+        "key": "699470131",
+        "site": "Vimeo",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "629cb9c85507e93225b5197c",
+        "published_at": "2022-04-14T14:55:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "K\u00e9sz\u00fcl a SZIA, \u00c9LETEM!",
+        "key": "3Bu0GxWWUKs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": false,
+        "id": "61dcb4d3ccb15f006a31db80",
+        "published_at": "2020-06-18T09:02:02.000Z"
+      }
+    ]
+  }
+}

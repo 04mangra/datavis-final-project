@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "1160562",
+  "video_languages": [
+    "en",
+    "hi",
+    "null"
+  ],
+  "videos": {
+    "id": 1160562,
+    "results": [
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Friday Night Plan | Official Trailer | Babil Khan, Juhi Chawla Mehta & Amrith Jayan | Netflix India",
+        "key": "Lz_jlyGDoqM",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "64e3246f7ef38100e7788422",
+        "published_at": "2023-08-21T05:30:00.000Z"
+      },
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Friday Night Plan | Date Announcement | Babil Khan & Juhi Chawla Mehta | Netflix India",
+        "key": "0n6N4QLwBOo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "66dec2336e465c5781789cec",
+        "published_at": "2023-08-04T04:30:00.000Z"
+      }
+    ]
+  }
+}

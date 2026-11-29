@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "11398",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 11398,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Art of War (2000) Official Trailer",
+        "key": "rKFmSpB-uGQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "68c85166334d1fb57e868988",
+        "published_at": "2015-04-08T18:12:50.000Z"
+      }
+    ]
+  }
+}

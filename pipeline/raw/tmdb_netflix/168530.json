@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "168530",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 168530,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Shooting Range Gone Wrong",
+        "key": "8ou0y4DZrWM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "665d8a19708ff23684a0d0b2",
+        "published_at": "2024-06-01T19:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kevin Hart Becomes a Cop - Extended Preview",
+        "key": "8c3nQta0uyI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6654f70ba0b573c7384b5633",
+        "published_at": "2024-05-27T16:00:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "SD4cQwr7n5Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f3bc6e31fb94f0035af72a0",
+        "published_at": "2013-11-14T14:01:59.000Z"
+      }
+    ]
+  }
+}

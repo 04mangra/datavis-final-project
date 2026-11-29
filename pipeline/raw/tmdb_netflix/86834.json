@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "86834",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 86834,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Genesis Scene",
+        "key": "KuUS0Wd1bb0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69d3d1ae2bb99c69f4edee59",
+        "published_at": "2026-04-05T13:00:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "What Needs to Be Done Clip",
+        "key": "GDhCyUppdM0",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": true,
+        "id": "627314d099c964009c5af1a0",
+        "published_at": "2022-04-07T15:59:51.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Paramount Movies Trailer",
+        "key": "fdu10cX3pWA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5721e9f6925141221c000337",
+        "published_at": "2014-06-27T00:27:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2 - Emma Watson Intro",
+        "key": "iYSwdh-GznY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5721e98ac3a3685fba0003cb",
+        "published_at": "2014-03-11T16:04:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "UAfJulXFYlc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5721e926c3a36811810033c8",
+        "published_at": "2013-11-15T17:20:44.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official International Trailer",
+        "key": "A2sGw3w8_HA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5721e9adc3a3681187002ff2",
+        "published_at": "2013-11-14T16:00:04.000Z"
+      }
+    ]
+  }
+}

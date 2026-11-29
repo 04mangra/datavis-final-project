@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "773736",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 773736,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TINA (2021) Official Trailer | HBO",
+        "key": "w9IkVtLvflU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "605027d6871b34003c958b42",
+        "published_at": "2021-03-10T16:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Tina (2021): Official Teaser | HBO",
+        "key": "xaW4i5pSKAg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "60354cbb223e20004002e162",
+        "published_at": "2021-02-23T16:00:05.000Z"
+      }
+    ]
+  }
+}

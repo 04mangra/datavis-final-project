@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "22832",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 22832,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ninja Assassin - Trailer",
+        "key": "H6tg0YwLJQQ",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": false,
+        "id": "626ee2ca6f53e100679ccf01",
+        "published_at": "2011-07-25T22:01:30.000Z"
+      }
+    ]
+  }
+}

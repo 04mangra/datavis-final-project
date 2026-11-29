@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1058968",
+  "video_languages": [
+    "en",
+    "id",
+    "null"
+  ],
+  "videos": {
+    "id": 1058968,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 'The Day Before The Wedding' | 13 Januari 2023 di KlikFilm",
+        "key": "drWSy98dyEI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63b8a16fa802360087d93b7e",
+        "published_at": "2023-01-06T08:00:10.000Z"
+      }
+    ]
+  }
+}

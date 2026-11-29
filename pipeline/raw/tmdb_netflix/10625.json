@@ -1,0 +1,168 @@
+{
+  "tmdb_id": "10625",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 10625,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Rachel McAdams is the queen bee.",
+        "key": "4ykCB20oY2Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "69880142935f32a1abc1c68c",
+        "published_at": "2026-02-06T18:02:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Cady Wins The Mathletes State Championship",
+        "key": "99JUI_DnTFs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "689b8ec7bfab2d7e585d19bf",
+        "published_at": "2025-08-12T18:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\u201cShe doesn\u2019t even go here!\u201d Mean Girls Apology Speeches",
+        "key": "oNEKsY9BPu4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6890d21b65d7348aeeb23085",
+        "published_at": "2025-08-03T13:59:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\u201cI Can\u2019t Go Out, I\u2019m Sick\u201d 4 Way Call Scene",
+        "key": "vDV3keQLYnM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "688e1cd324f18fded3b226a0",
+        "published_at": "2025-08-02T13:59:47.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Fathom's Big Screen Classics: 20th Anniversary",
+        "key": "Ar5u4T15e6U",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "66d0d4250c0059006d0c07fd",
+        "published_at": "2024-08-23T19:02:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Burn Book Exposed Clip",
+        "key": "PiQnJyBbx_I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "662c1d4fcf48a1012a04ac09",
+        "published_at": "2024-04-26T12:59:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"She Doesn't Even Go Here\" Full Scene",
+        "key": "qL7grOZhEjc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65ce4e33a3b5e601852d04e7",
+        "published_at": "2024-02-04T20:02:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Meet The Plastics\" Full Scene",
+        "key": "MribRQNEPLQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "659f5429e24e3a01246e61c4",
+        "published_at": "2024-01-07T14:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"You Go Glen Coco!\" Full Scene",
+        "key": "6-tsyPQ6na0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "658a9f880721666729a6f41c",
+        "published_at": "2023-12-22T13:59:50.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Halloween Party - Full Scene",
+        "key": "ei__hV1R7jo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63600d49e18e3f0079f8ca0d",
+        "published_at": "2022-10-31T15:59:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jingle Bell Rock Full Dance",
+        "key": "4EY2Q_07iUw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "627315e529c626187c0bc346",
+        "published_at": "2021-12-08T16:59:54.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Mean Girls Turns 15: Behind-the-Scenes Secrets With the Cast",
+        "key": "SLexnZD6uZs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": false,
+        "id": "65e32983b7a154018678a6c3",
+        "published_at": "2019-05-01T16:30:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Trailer",
+        "key": "EMzEmGfTuM4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "659f3b546728a80149c667c6",
+        "published_at": "2018-07-10T21:43:56.000Z"
+      }
+    ]
+  }
+}

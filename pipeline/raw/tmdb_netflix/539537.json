@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "539537",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 539537,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Extended Preview",
+        "key": "8tElaYjaV1w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62aa0027907f2614f5c3ff86",
+        "published_at": "2020-04-14T21:39:54.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bear McCreary - Original Score (From the Original Motion Picture \u201cFantasy Island\u201d)",
+        "key": "4AQgOGHlM-c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "62aa007ec7c224006410b4ed",
+        "published_at": "2020-02-20T20:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jared Lee - Don\u2019t Wish Your Life Away (From the Original Motion Picture \u201cFantasy Island\u201d)",
+        "key": "Yu4gW6krxd8",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": true,
+        "id": "62aa00435a5ed0326a9c3167",
+        "published_at": "2020-02-18T17:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Final Trailer",
+        "key": "AuDROG1g6bM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5e967f6c2cefc200168db3b9",
+        "published_at": "2020-01-29T17:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "International Trailer",
+        "key": "9G3U5WzfN_s",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62aa006b22af3e5213dab734",
+        "published_at": "2019-11-11T18:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "a6O30nJ02PU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dca014b99259c0015868aaf",
+        "published_at": "2019-11-11T17:00:01.000Z"
+      }
+    ]
+  }
+}

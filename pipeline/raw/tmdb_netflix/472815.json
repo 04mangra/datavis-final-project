@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "472815",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 472815,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Buddy Games Official Trailer (2020)",
+        "key": "jDW2AUrTq-E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5fbc189c263462003d0d4e5b",
+        "published_at": "2020-10-06T17:36:33.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "tmdb_id": "615457",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 615457,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Hutch Protects His Family",
+        "key": "iWJKgODmrFQ",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "68db6bb65afb57f2ce5310f9",
+        "published_at": "2025-09-27T19:00:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bob Odenkirk Fights Everyone - Extended Preview",
+        "key": "ILWjDihCr70",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68a3e2065358da68c0fe5af0",
+        "published_at": "2025-08-18T17:00:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Final Shootout in 4K HDR",
+        "key": "-WzB5wqpkbg",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "661ecf1c96670e017dd9672c",
+        "published_at": "2024-04-16T19:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bob Odenkirk Defends His Family From a Home Invasion in 4K HDR",
+        "key": "epVRE3nWWAg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "639942c37cffda00a22b2edb",
+        "published_at": "2022-12-03T17:00:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Bus Fight in 4K HDR",
+        "key": "_2un1aU7mT0",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "62aee1e763e6fb008b68fb6b",
+        "published_at": "2022-01-08T17:00:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Thank You For Your Service",
+        "key": "cVGXfQU1QB4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a3d760116f2f67e4b042ed8",
+        "published_at": "2021-07-02T16:00:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Hutch Gets Into an Altercation on the Bus",
+        "key": "qkZk1nqzOuI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a3d7469fb393dbdb245d105",
+        "published_at": "2021-06-09T16:45:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Big Game Spot",
+        "key": "5E4YKeNqIcE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6022a3e0c5ada500407c1a78",
+        "published_at": "2021-02-07T22:48:56.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "wZti8QKBWPo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5fd248391bf266003f04c6fe",
+        "published_at": "2020-12-10T16:00:36.000Z"
+      }
+    ]
+  }
+}

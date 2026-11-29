@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1034947",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 1034947,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Banlieusards 2 | Bande-annonce officielle VF | Netflix France",
+        "key": "-edt-m2-y0o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64f1b0eb97a4e600e1a35405",
+        "published_at": "2023-09-01T09:00:00.000Z"
+      }
+    ]
+  }
+}

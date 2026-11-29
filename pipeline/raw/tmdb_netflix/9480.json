@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "9480",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9480,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Daredevil (2003) Original Trailer [FHD]",
+        "key": "t3Xc6FjRfoA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62d1b48c5b4fed004cd39ec3",
+        "published_at": "2021-11-20T14:26:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Daredevil (2003) Teaser",
+        "key": "3fYLMnSzP9A",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Teaser",
+        "official": false,
+        "id": "5dc8b8f27d2bc157983503b4",
+        "published_at": "2019-11-11T01:26:09.000Z"
+      }
+    ]
+  }
+}

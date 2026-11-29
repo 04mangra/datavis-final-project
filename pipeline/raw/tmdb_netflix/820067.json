@@ -1,0 +1,85 @@
+{
+  "tmdb_id": "820067",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 820067,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer #2 [English dub]",
+        "key": "AYxCeeA3LaI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "69a0eaae30bddc63f104df04",
+        "published_at": "2022-12-01T21:20:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [Subtitled]",
+        "key": "maS5nHFa1o8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6547ef546beaea012c8ef5b1",
+        "published_at": "2022-10-26T13:45:02.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u672c\u4e88\u544a\u52d5\u753b",
+        "key": "GTjfXPANIXY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6272baa206f98400a9468dfe",
+        "published_at": "2022-05-04T15:00:07.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u4e88\u544a\u7b2c2\u5f3e\u52d5\u753b",
+        "key": "8cQH4CELCSw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6272bb925800c40065f0a063",
+        "published_at": "2022-03-27T01:00:04.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u4e88\u544a\u52d5\u753b",
+        "key": "kB5dLElIVI4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6272bba35800c40050dc497f",
+        "published_at": "2021-12-29T15:00:22.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u7279\u5831",
+        "key": "TvEk_gJLSVA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "617e97380d5d8500438a260f",
+        "published_at": "2021-10-26T12:39:06.000Z"
+      }
+    ]
+  }
+}

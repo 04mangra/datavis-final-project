@@ -1,0 +1,108 @@
+{
+  "tmdb_id": "316727",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 316727,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Purge: Election Year | Girl Rampage in 4K HDR",
+        "key": "Twk6RYIOeH8",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "60f5d599c7a7e00076e39e21",
+        "published_at": "2021-04-17T13:00:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Purge: Election Year - Now Playing (HD)",
+        "key": "IXtI0UCJn3k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "60f5d5ef33a533007543bbde",
+        "published_at": "2016-07-01T20:07:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Purge: Election Year - Now Playing (HD)",
+        "key": "N8zd8JnHkfw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "60f5d5e412c6040074473dc9",
+        "published_at": "2016-07-01T18:40:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Purge: Election Year - Now Playing (HD)",
+        "key": "30H91bqrGYI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "60f5d5d65545ca002f743c4b",
+        "published_at": "2016-07-01T16:48:50.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Purge: Election Year - In Theaters Friday (HD)",
+        "key": "9pRnJZ8nVBg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "60f5d5cb33a533007543bb8f",
+        "published_at": "2016-06-28T00:18:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Purge: Election Year - Official Trailer 2 (HD)",
+        "key": "9rqIJcY9hMc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "60f5d5b75545ca007c92ab89",
+        "published_at": "2016-05-19T14:55:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Purge: Election Year - In Theaters July 1 (TV Spot 1) (HD)",
+        "key": "apN1ptgguzg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67396c06624a85b8899ebfc2",
+        "published_at": "2016-02-26T03:06:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Purge: Election Year - Official Trailer (HD)",
+        "key": "RXMp9fBomJw",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "56bb7c7f92514131e100016d",
+        "published_at": "2016-02-10T15:59:54.000Z"
+      }
+    ]
+  }
+}

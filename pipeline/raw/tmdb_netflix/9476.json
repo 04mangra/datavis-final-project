@@ -1,0 +1,120 @@
+{
+  "tmdb_id": "9476",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9476,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "25th Anniversary 4K Restoration | Official Trailer",
+        "key": "PVKVgkm-nkA",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "6981eba474e64ff3af6cd09b",
+        "published_at": "2026-02-03T12:27:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Knight's Tale (2001) [5.1] [4K] [FTD-1294]",
+        "key": "k3CWOjNy61k",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "6541473335818f011da97cc7",
+        "published_at": "2023-10-16T05:00:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "William's Act Of Love",
+        "key": "QpfBSm_Mwlg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6436722c9ac53500e3660c4e",
+        "published_at": "2022-01-11T15:59:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"How Can I Prove My Love To You?\"",
+        "key": "3zDrb9_Iy8Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6436721d945d3600dfc856d1",
+        "published_at": "2022-01-10T15:59:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Dance Scene",
+        "key": "Sv_E86eJELE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6436720a9ac5350129b42fc0",
+        "published_at": "2022-01-08T15:59:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Dance Training",
+        "key": "oSvlN-4SLoM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "643671f61f748b0077151849",
+        "published_at": "2022-01-07T15:59:47.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "William Charms Jocelyn In front Of Count Adhemar",
+        "key": "yiqCh_YTSKQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "643671e61f748b00f4486f72",
+        "published_at": "2022-01-06T15:59:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "William Is Entranced By Jocelyn",
+        "key": "wZYQlKShZ38",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "643671d7aede5900b6c17238",
+        "published_at": "2022-01-04T15:59:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "William's Love Letter",
+        "key": "X8npbCEWSws",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "643672af9463180077f1d630",
+        "published_at": "2021-05-11T15:00:12.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "8292",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 8292,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Four Brothers - Trailer",
+        "key": "vZPi0K6UoP8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec663c3a3685448001328",
+        "published_at": "2013-04-30T03:20:45.000Z"
+      }
+    ]
+  }
+}

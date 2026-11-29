@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "50544",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 50544,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "MxfaGMuiniI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5bb322dbc3a3681e16006ce9",
+        "published_at": "2011-03-18T19:20:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "FRIENDS WITH BENEFITS - Trailer",
+        "key": "VzXg-Vr1sMA",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "66cee625f02be4e143d3e180",
+        "published_at": "2010-11-16T00:42:06.000Z"
+      }
+    ]
+  }
+}

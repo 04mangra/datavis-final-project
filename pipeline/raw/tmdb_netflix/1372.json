@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "1372",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1372,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Blood Diamond (2006) Original Trailer [FHD]",
+        "key": "stEtrTrDlrw",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "68e472ba953d5a78f525bb59",
+        "published_at": "2024-12-30T12:41:52.000Z"
+      }
+    ]
+  }
+}

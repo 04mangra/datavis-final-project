@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "26367",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 26367,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Tyler Perry's I Can Do Bad All By Myself -  trailer",
+        "key": "nkUvBCW-tS4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "601e8e5c90cf51003c1aa9d6",
+        "published_at": "2009-07-22T18:51:32.000Z"
+      }
+    ]
+  }
+}

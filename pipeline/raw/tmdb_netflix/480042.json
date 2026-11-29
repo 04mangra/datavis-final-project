@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "480042",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 480042,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official International Trailer",
+        "key": "9QX_HA97hOk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6624ff7fb9a0bd0161d5024f",
+        "published_at": "2024-04-19T22:07:54.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Green Band Trailer",
+        "key": "YyL75IBXocE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "609ef1ece63571002a6e0d7d",
+        "published_at": "2019-06-12T15:05:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Red Band Trailer",
+        "key": "VoipQuCpQ9Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6624fe84258823016490ecec",
+        "published_at": "2019-06-12T15:05:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "UK Trailer",
+        "key": "gDqsV2YfCbY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6624fed72dda890187e22f43",
+        "published_at": "2019-06-12T14:45:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer",
+        "key": "fuXHuWYQTxs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5cdbedb8c3a3680fd4c49013",
+        "published_at": "2019-05-13T19:00:35.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "554805",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 554805,
+    "results": [
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u3010\u6700\u65b0\u6620\u50cf\u89e3\u7981\uff01\u3011\u6620\u753b\u300e\u30ad\u30f3\u30b0\u30c0\u30e0 \u904b\u547d\u306e\u708e\u300f\u4e88\u544a\u2461\u30102023\u5e747\u670828\u65e5(\u91d1)\u516c\u958b\u3011",
+        "key": "lizOlZ-r3II",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "645505ac33ad8f01380e234a",
+        "published_at": "2023-04-13T19:55:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "KINGDOM (2019) International Trailer | Shinsuke Sato Live-Action Period Epic",
+        "key": "aMTiFyDZmfc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "65a576fb18b7510128962e36",
+        "published_at": "2019-01-20T21:00:00.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300e\u30ad\u30f3\u30b0\u30c0\u30e0\u300f\u672c\u7de8\u6620\u50cf\u89e3\u7981\uff01",
+        "key": "iS63u7GP0PE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64cc261643cd5400c526d206",
+        "published_at": "2018-10-09T03:00:03.000Z"
+      }
+    ]
+  }
+}

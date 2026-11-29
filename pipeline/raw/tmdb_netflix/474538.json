@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "474538",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 474538,
+    "results": [
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300e\u5b64\u72fc\u306e\u8840\u300f\u4e88\u544a\u7de8",
+        "key": "1Hv1yAnFfjE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64d5dcb1b6c2641158c69d25",
+        "published_at": "2018-02-27T23:00:02.000Z"
+      }
+    ]
+  }
+}

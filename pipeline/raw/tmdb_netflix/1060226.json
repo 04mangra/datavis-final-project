@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "1060226",
+  "video_languages": [
+    "en",
+    "tr",
+    "null"
+  ],
+  "videos": {
+    "id": 1060226,
+    "results": [
+      {
+        "iso_639_1": "tr",
+        "iso_3166_1": "TR",
+        "name": "\u0130llegal Hayatlar | Fragman | 13 Ocak'ta sinemalarda",
+        "key": "G2bJsii1oaE",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "63a6361feb0932009373d7d4",
+        "published_at": "2022-12-23T13:27:21.000Z"
+      },
+      {
+        "iso_639_1": "tr",
+        "iso_3166_1": "TR",
+        "name": "\u0130llegal Hayatlar | Teaser | 13 Ocak'ta sinemalarda",
+        "key": "73DKV7B7KhU",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": false,
+        "id": "6396423f79b3d400a0bb1a72",
+        "published_at": "2022-11-04T13:54:16.000Z"
+      }
+    ]
+  }
+}

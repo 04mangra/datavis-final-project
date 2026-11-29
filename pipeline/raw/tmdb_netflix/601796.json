@@ -1,0 +1,241 @@
+{
+  "tmdb_id": "601796",
+  "video_languages": [
+    "en",
+    "ko",
+    "null"
+  ],
+  "videos": {
+    "id": 601796,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "ALIENOID Official Clip 1 | Kim Woo-bin, Jeon Yeo-been",
+        "key": "myMfVZX9Nso",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "630f9b00be55b70083c5fb1d",
+        "published_at": "2022-08-30T14:57:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "ALIENOID Official Clip 2 | Ryu Jun-Yeol",
+        "key": "b9TffdRfMpc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "630f9b0cd7a70a0092999622",
+        "published_at": "2022-08-29T15:25:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "ALIENOID Official Clip 3 | Kim Tae-Ri",
+        "key": "rJQjJBhaN2I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "630f9b1a0231f2007afdf2c5",
+        "published_at": "2022-08-24T17:19:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official US Trailer | English Subtitles",
+        "key": "o-EkDnotuMc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "630f9b74e942ee0092f9d96a",
+        "published_at": "2022-08-23T19:03:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "ALIENOID Official Clip 4 | So Ji-sub",
+        "key": "eOb6clLlBxU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "630f9b271511aa0080d6fb8d",
+        "published_at": "2022-08-19T16:00:30.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "[C\ub124\uce74\uba54\ub77c\ud83d\udcf8] \ub0b4 \ud3f0\uc774 \uc774\ub807\uac8c \ubc1d\uc558\uc5c8\ub098 \uc790\uccb4\ubc1c\uad11 [\uc678\uacc4+\uc778] 1\ubd80 \ud3ec\uc2a4\ud130 \ucd2c\uc601 \ud604\uc7a5",
+        "key": "Oex-N6dI_To",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "63022147b39e35007a857ad9",
+        "published_at": "2022-08-08T03:00:09.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "[\uc678\uacc4+\uc778] 1\ubd80 CG Before & After \uc2e0\uc138\uacc4 \uc601\uc0c1",
+        "key": "sPEtqKB-TPY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "63022137097c49007aa27088",
+        "published_at": "2022-08-06T09:00:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "ALIENOID Official Int'l Main Trailer | English Subtitles",
+        "key": "jUGZpd5sFNI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62e9e430e61e6d005a0c0fa1",
+        "published_at": "2022-08-02T01:55:48.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "[\uc678\uacc4+\uc778] 1\ubd80 \ucf00\ubbf8VS\uc561\uc158 +\ud50c\ub7ec\uc2a4 \ud3ec\uc778\ud2b8 \uc601\uc0c1",
+        "key": "GN4saCW2NHo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6302214fdfe31d00801083b6",
+        "published_at": "2022-07-31T08:59:50.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "\uc54c\uace0\ubcf4\ub2c8 220720% \uc9c4\uc9dc\uc600\ub358 \uc774\uc57c\uae30! \u2018[\uc678\uacc4+\uc778] 1\ubd80\uac00 \uad81\uae08\ud574?\u2019 \uc601\uc0c1",
+        "key": "mtFC9fQgRuQ",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": true,
+        "id": "630221c4b39e35007f67de2f",
+        "published_at": "2022-07-25T09:00:23.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "[\uc678\uacc4+\uc778] 1\ubd80 \uc0c8\ub85c\uc6b4 \uc138\uacc4\ub97c \ucc30\ub5a1\uac19\uc774 \uc990\uae30\ub294 \ubc95! \uc138\uacc4\uad00 \uc124\uba85\uc11c \uc601\uc0c1",
+        "key": "WcqvzYTzlf8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "630221abc2f44b007d24e4e4",
+        "published_at": "2022-07-25T01:02:24.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "[\uc678\uacc4+\uc778] 1\ubd80 \uace0\ub824\uc2dc\ub300  no.1 \ud2b8\ub80c\ub4dc\uc138\ud130 \u2018\uc0bc\uac01\uc0b0 \uc2e0\uc120\ub4e4\uc758 \uc2e0\ubb18\ud55c \ud648\uc1fc\ud551\u2019 \uc601\uc0c1",
+        "key": "Hkv6muiy-wg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "630221a4f056d5007993643c",
+        "published_at": "2022-07-24T01:11:39.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "[\uc678\uacc4+\uc778] 1\ubd80 \ub9ac\ubdf0 \uc601\uc0c1",
+        "key": "cdJE-KojKTw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6302219d33a376007f8772c1",
+        "published_at": "2022-07-20T01:32:13.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "[\uc678\uacc4+\uc778] 1\ubd80 \uba54\uc778 \uc608\uace0\ud3b8",
+        "key": "l9288UVTHkA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62ca737de8d028004f18fd7a",
+        "published_at": "2022-07-07T23:00:14.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "\uc0c1\uc0c1 \uadf8 \uc774\uc0c1, \uc5ed\ub300\uae09 \uce90\ub9ad\ud130\uc640 \uc2a4\ud1a0\ub9ac! [\uc678\uacc4+\uc778] 1\ubd80 \uce90\ub9ad\ud130\ub97c \ub9cc\ub098\ub2e4",
+        "key": "EbRLk_uln2M",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "62bee89212197e004fb10554",
+        "published_at": "2022-07-01T09:04:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "ALIENOID Official Int'l Teaser Trailer",
+        "key": "NgP9RBPDJQA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "62b5fc00b0040a008b60c599",
+        "published_at": "2022-06-24T05:58:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "ALIENOID Official Int'l Launching Trailer | English Subtitles",
+        "key": "-S6L1bSZMWQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62a7d29d05b54973b009093a",
+        "published_at": "2022-06-13T09:46:44.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "[\uc678\uacc4+\uc778] 1\ubd80 \ud2f0\uc800 \uc608\uace0\ud3b8",
+        "key": "SlnlEiXtxfE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "62a718c71684f7349ffe8b3f",
+        "published_at": "2022-06-12T23:00:07.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "[\uc678\uacc4+\uc778] 1\ubd80 \ub7f0\uce6d \uc608\uace0\ud3b8",
+        "key": "rfbwr5oPO7c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "627095c7903c521883641df4",
+        "published_at": "2022-05-02T23:00:12.000Z"
+      }
+    ]
+  }
+}

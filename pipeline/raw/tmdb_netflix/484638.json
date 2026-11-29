@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "484638",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 484638,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "L'INTERVENTION - Extrait 2 VF",
+        "key": "r9WmHFYbhXQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "5cf15fa8c3a3684bf01f3a9e",
+        "published_at": "2019-05-31T13:40:47.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "L'INTERVENTION - Extrait VF",
+        "key": "03IHZGnw7BE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "5ce6cb4ac3a368652b238399",
+        "published_at": "2019-04-19T14:31:30.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "L'INTERVENTION - Bande Annonce VF",
+        "key": "bEgVHVK2TUM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c33ad3692514122ac77bfef",
+        "published_at": "2018-12-14T12:00:17.000Z"
+      }
+    ]
+  }
+}

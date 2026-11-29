@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "937220",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 937220,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official US Trailer",
+        "key": "nBXsRgy_EtM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "649db172c9dbf900acba49a8",
+        "published_at": "2023-06-28T14:59:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "AUS/NZ Trailer",
+        "key": "N-JQX4aeRfQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6702dd03f878adfed085b3aa",
+        "published_at": "2023-02-24T01:29:27.000Z"
+      }
+    ]
+  }
+}

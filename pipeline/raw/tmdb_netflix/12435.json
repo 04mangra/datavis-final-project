@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "12435",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 12435,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Nanny Diaries Trailer [HD]",
+        "key": "Fwb8euJ-Evk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec672c3a3685448002274",
+        "published_at": "2010-10-30T13:42:46.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "948713",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 948713,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "eqCYw_o5lng",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64092b44175051007c682ecc",
+        "published_at": "2023-03-08T18:00:00.000Z"
+      }
+    ]
+  }
+}

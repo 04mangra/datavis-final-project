@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "382517",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 382517,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Open Season: Scared Silly (2016) Bloopers and Outtakes",
+        "key": "U28So4kWo7U",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "615736e6d2147c0026735b55",
+        "published_at": "2021-08-05T21:25:57.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Open Season 4 Layout Reel",
+        "key": "vEtE61P94lg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "615736f3ec1879008c708f14",
+        "published_at": "2016-09-01T01:52:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Open Season: Scared Silly - Editing with Maurissa Horowitz",
+        "key": "l9eWz_mHk08",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "61573711156cc700692a28c6",
+        "published_at": "2016-03-30T18:03:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "Z3nGcP8fews",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c95706e925141731876be1f",
+        "published_at": "2015-10-29T19:03:32.000Z"
+      }
+    ]
+  }
+}

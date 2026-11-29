@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1059025",
+  "video_languages": [
+    "en",
+    "ar",
+    "null"
+  ],
+  "videos": {
+    "id": 1059025,
+    "results": [
+      {
+        "iso_639_1": "ar",
+        "iso_3166_1": "SA",
+        "name": "\u0627\u0644\u0625\u0639\u0644\u0627\u0646 \u0627\u0644\u0631\u0633\u0645\u064a \u0644\u0641\u064a\u0644\u0645 #\u0646\u0628\u064a\u0644_\u0627\u0644\u062c\u0645\u064a\u0644 \u0623\u062e\u0635\u0627\u0626\u064a \u062a\u062c\u0645\u064a\u0644 \u0625\u0628\u062a\u062f\u0627\u0621\u064b \u0645\u0646 12 \u064a\u0646\u0627\u064a\u0631.",
+        "key": "DD7GJZFJfMM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "645f545de3fa2f0103a09960",
+        "published_at": "2022-12-27T12:05:50.000Z"
+      }
+    ]
+  }
+}

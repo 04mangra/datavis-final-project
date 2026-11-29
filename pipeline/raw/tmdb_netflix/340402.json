@@ -1,0 +1,144 @@
+{
+  "tmdb_id": "340402",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 340402,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Family's Final Christmas Miracle",
+        "key": "d1_sOkPbZ84",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "693c465b1bb861599c6ec576",
+        "published_at": "2025-12-09T20:00:41.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "3 Days 'til Christmas",
+        "key": "g8y9WWviXwU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67684853919287ef539131a2",
+        "published_at": "2024-12-21T20:00:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Aunt May's Interesting Dinner",
+        "key": "9B_czZ5-a6A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "657bf276a1d33229e25f1c59",
+        "published_at": "2023-12-12T20:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Gag Reel Bonus Feature",
+        "key": "sUVS2_dmKno",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Bloopers",
+        "official": true,
+        "id": "63a8414faaec7100a112ba6a",
+        "published_at": "2022-12-23T15:00:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Arguing Already? Extended Preview",
+        "key": "sNFHntO4gEI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "639937cae263bb00c4f93d86",
+        "published_at": "2022-12-08T14:00:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot 36",
+        "key": "TbcWEBZBPpg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "639937f66e44bf008129a289",
+        "published_at": "2016-11-11T16:54:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Look Inside",
+        "key": "YOYrb6wGR2I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "63993841e263bb00a77d4a8f",
+        "published_at": "2016-11-08T17:50:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Feel the Spirit",
+        "key": "y4QjFArnhwo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6399380477c01f0089824588",
+        "published_at": "2016-11-08T01:54:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot 4",
+        "key": "xapdvWbXnCA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6399381bc5840d00893a265a",
+        "published_at": "2016-10-20T17:37:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "-mw-Rhm8OIw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5caac2e8c3a3683f52633a2d",
+        "published_at": "2016-06-15T15:58:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser",
+        "key": "pSGlyffKFFg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "639937e46e44bf00794dea46",
+        "published_at": "2016-04-14T15:57:21.000Z"
+      }
+    ]
+  }
+}

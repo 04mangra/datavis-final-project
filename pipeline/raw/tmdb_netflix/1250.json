@@ -1,0 +1,120 @@
+{
+  "tmdb_id": "1250",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1250,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Blackheart vs. Ghost Rider",
+        "key": "OL5xZg4k6Fo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6460d4b4e3fa2f0187b887e1",
+        "published_at": "2022-08-23T14:30:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Prison Fight",
+        "key": "3Y1Jd0Hs2ls",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6460d4d0ef8b3200fe7d5122",
+        "published_at": "2022-08-20T14:30:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ghost Rider Fights Abigor",
+        "key": "LYeNAMU0hX0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6460d484e3fa2f0124461406",
+        "published_at": "2022-08-18T14:30:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ghost Rider Escapes The Cops",
+        "key": "-kvolFBEits",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6460d508dbbb420119f4dc5f",
+        "published_at": "2022-08-17T14:30:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Johnny Blaze's Transformation",
+        "key": "eaAIm7fqUSg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6460d49aa672540122120ff0",
+        "published_at": "2022-08-13T14:30:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Johnny Blaze Sells His Soul",
+        "key": "Y5xrWPBPpb4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6460d4e58c44b90153db5760",
+        "published_at": "2022-08-11T14:30:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "nu6R7ypaz5g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "620d74ffa39d0b006ac5ae11",
+        "published_at": "2022-02-16T22:00:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "One Last Ride",
+        "key": "_alAgKKnhHE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62b5c7b0a34911006175af85",
+        "published_at": "2020-07-23T15:45:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ghost Rider - Official\u00ae Trailer [HD]",
+        "key": "tp12CD2A4NA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": false,
+        "id": "6210eace41465c001b83d4f6",
+        "published_at": "2013-07-16T16:43:08.000Z"
+      }
+    ]
+  }
+}

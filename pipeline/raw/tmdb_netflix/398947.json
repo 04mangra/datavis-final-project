@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "398947",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 398947,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "LE PETIT SPIROU - Teaser - Fran\u00e7ois Damiens, Pierre Richard, Philippe Katerine",
+        "key": "lCYdfW-gEfc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5a86f8f80e0a26540c038a1f",
+        "published_at": "2017-03-28T10:10:27.000Z"
+      }
+    ]
+  }
+}

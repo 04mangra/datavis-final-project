@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "256274",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 256274,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Extended Resticted Trailer",
+        "key": "lVGDpcNmZxs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "57213c79c3a368117a000ec5",
+        "published_at": "2014-08-29T20:31:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Exclusive Trailer",
+        "key": "wVuv1Ey3oIM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "57213c3bc3a36879f2000647",
+        "published_at": "2014-04-24T16:00:39.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "608165",
+  "video_languages": [
+    "en",
+    "tr",
+    "null"
+  ],
+  "videos": {
+    "id": 608165,
+    "results": [
+      {
+        "iso_639_1": "tr",
+        "iso_3166_1": "TR",
+        "name": "Bor\u00e7 Har\u00e7 | Fragman | 18 Ocak 2019",
+        "key": "NU9lUExhLfo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5ea8c917b7fbbd001b39c02b",
+        "published_at": "2018-11-30T06:57:33.000Z"
+      }
+    ]
+  }
+}

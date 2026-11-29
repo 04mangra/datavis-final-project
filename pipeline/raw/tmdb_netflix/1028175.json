@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1028175",
+  "video_languages": [
+    "en",
+    "tr",
+    "null"
+  ],
+  "videos": {
+    "id": 1028175,
+    "results": [
+      {
+        "iso_639_1": "tr",
+        "iso_3166_1": "TR",
+        "name": "Oregon | Fragman | 28 Nisan'da Sinemalarda",
+        "key": "nFkS3kUjLts",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "65251cd40cb33516f63ba71e",
+        "published_at": "2023-03-29T15:40:34.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "526051",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 526051,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LOOK AWAY Trailer",
+        "key": "wuLJHROphdM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5baed94ec3a3682d8c001d50",
+        "published_at": "2018-09-28T00:14:23.000Z"
+      }
+    ]
+  }
+}

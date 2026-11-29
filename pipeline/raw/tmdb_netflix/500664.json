@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "500664",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 500664,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Moments Before Disaster - Extended Preview",
+        "key": "MFvLLwmaWCI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67355a7071ef66978cfacf1a",
+        "published_at": "2024-11-12T18:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Life Changing Event Extended Preview",
+        "key": "TuKzEM9nyME",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "649a4ad40e5aba00acf1e353",
+        "published_at": "2023-06-22T14:00:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Now Playing",
+        "key": "sFkb073ZxVU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "678f0e718a20ceeeb7aaa928",
+        "published_at": "2018-05-30T00:55:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "gEnRNIvEKu8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "638be9657d5db51001dc0949",
+        "published_at": "2018-04-06T01:23:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Red Band Trailer",
+        "key": "1hTLGlgZ4Z8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ac3bec00e0a260c2a03f455",
+        "published_at": "2018-04-03T17:00:24.000Z"
+      }
+    ]
+  }
+}

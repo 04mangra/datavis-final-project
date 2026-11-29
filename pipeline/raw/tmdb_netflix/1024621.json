@@ -1,0 +1,85 @@
+{
+  "tmdb_id": "1024621",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 1024621,
+    "results": [
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u300e\u3061\u3072\u308d\u3055\u3093\u300f\u672c\u7de8\u6620\u50cf\uff0f\u201c\u306e\u3053\u306e\u3053\u201d\u306e\u5e38\u9023\u5ba2\u3092\u4e0a\u624b\u304f\u3042\u3057\u3089\u3046\u3061\u3072\u308d\u3055\u3093",
+        "key": "wiHQI0-5968",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": true,
+        "id": "63ef2fadea84c70084b6afa4",
+        "published_at": "2023-02-16T09:17:59.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u300e\u3061\u3072\u308d\u3055\u3093\u300f\u672c\u7de8\u6620\u50cf\uff0f\u3044\u305f\u305a\u3089\u3063\u5b50\u306e\u30de\u30b3\u30c8\u306b\u300c\u5927\u4eba\u8210\u3081\u3093\u306a\uff01\u300d\u3068\u4e00\u559d\u3059\u308b\u3061\u3072\u308d\u3055\u3093",
+        "key": "eVase8ECGqw",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": true,
+        "id": "63ef2fb545765d008dc9419d",
+        "published_at": "2023-02-16T09:17:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Call Me Chihiro | Official Trailer | Netflix",
+        "key": "_X7xl1_C3c8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63fbaa2fe4b576007c7637c3",
+        "published_at": "2022-12-13T05:00:00.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u4e88\u544a",
+        "key": "eIg4H1o1gMk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63cf8e260d2f5301d1efb5b3",
+        "published_at": "2022-12-06T00:00:11.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u672c\u4e88\u544a\u7de8",
+        "key": "2iwSlCsubJU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63cfb3feb6cff1008eed40fb",
+        "published_at": "2022-12-06T00:00:00.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u7279\u5225\u6620\u50cf",
+        "key": "xP0o2wFBXBs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "63228f51b09bde007bc2f664",
+        "published_at": "2022-08-09T23:00:00.000Z"
+      }
+    ]
+  }
+}

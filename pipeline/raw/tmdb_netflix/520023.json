@@ -1,0 +1,132 @@
+{
+  "tmdb_id": "520023",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 520023,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jordan & Alice Argue About Greg",
+        "key": "ffcp5Y_8bhk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "672402a012d1a073a38d6b9b",
+        "published_at": "2024-10-31T19:00:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Podcast",
+        "key": "xtkNdnGZyyQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63c431cdd7fbda007d43e307",
+        "published_at": "2022-10-18T21:00:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Special Feature 'Making a Gen Z Film'",
+        "key": "SN7mZ82nmA0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "63503f835f4b7300835b6d62",
+        "published_at": "2022-10-18T17:00:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Outtakes",
+        "key": "DVEreGkeXYU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "63c431ed871b3400b5e77c14",
+        "published_at": "2022-10-18T13:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Camp Song",
+        "key": "6RdAHCbyYlc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63503f76f3b49a007a834bb7",
+        "published_at": "2022-10-17T19:03:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sophie's Here",
+        "key": "9zX7FrrxWFU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63c43240aaec710094680eb5",
+        "published_at": "2022-09-30T13:00:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "He's Not Hot",
+        "key": "iXMWsJECvl8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63c43265871b34009039b86c",
+        "published_at": "2022-09-28T13:00:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Preview",
+        "key": "_g761JA7TkM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63c43250871b340089b65de5",
+        "published_at": "2022-09-27T21:30:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "cTzGKsZjBOY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62ce8ccd68b1ea0067fee048",
+        "published_at": "2022-07-12T13:00:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "DMgLMaLlK9k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6267ed2b001bbd154b27ee50",
+        "published_at": "2022-04-26T13:00:35.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "999104",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 999104,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sneak Peek - Big Sky River - Hallmark Movies & Mysteries",
+        "key": "CdnKH3DBShQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "64c03f9917c443013da3acbe",
+        "published_at": "2022-08-05T21:00:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Preview - Big Sky River - Hallmark Movies & Mysteries",
+        "key": "-51_AgN7IAM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64c03f8301757f011ca8ed95",
+        "published_at": "2022-07-12T01:01:50.000Z"
+      }
+    ]
+  }
+}

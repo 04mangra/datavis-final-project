@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "379441",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 379441,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Greater: Official Trailer",
+        "key": "gfmygLVJETU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5be740269251415828009c9b",
+        "published_at": "2016-06-14T20:28:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Learn More About Greater",
+        "key": "pNPOD7p5mcs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "5be740610e0a263c0a019829",
+        "published_at": "2015-12-30T00:31:53.000Z"
+      }
+    ]
+  }
+}

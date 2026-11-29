@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "402331",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 402331,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "See You in the Ring",
+        "key": "CyE7qfCXvec",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5f2f0c29d6c3000037bf3446",
+        "published_at": "2016-09-06T22:03:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Where's the Ring",
+        "key": "jLa-EpaS8Fs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5f2f0bdd559d220036719912",
+        "published_at": "2016-09-06T22:03:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Your Life Is Gonna Be Safer - Film Clip",
+        "key": "bX9ko4SUB9Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5f2f0b78d6c3000038beef8b",
+        "published_at": "2016-09-06T22:03:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "xL_KDD0_ZsU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f2f0ca3d6c3000038bef01b",
+        "published_at": "2016-06-15T17:06:18.000Z"
+      }
+    ]
+  }
+}

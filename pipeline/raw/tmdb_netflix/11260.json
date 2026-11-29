@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "11260",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 11260,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Meet Dave trailer BRAND NEW EDDIE MURPHY MOVIE!!",
+        "key": "8GCeBhbo_W0",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "5d086a4b925141170cb842ff",
+        "published_at": "2008-06-17T17:35:39.000Z"
+      }
+    ]
+  }
+}

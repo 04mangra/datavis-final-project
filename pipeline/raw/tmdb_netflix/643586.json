@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "643586",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 643586,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Nicolas Cage VS Gus Gorilla",
+        "key": "H567mbfBdkU",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "668c3ffb330f1a80eddd3aec",
+        "published_at": "2024-07-08T18:30:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "0v27rfaoB2Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "60020e972f7915003c999adf",
+        "published_at": "2021-01-15T21:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser",
+        "key": "Gfh8_X3sH5s",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5fff4fb17d5db5003ec96989",
+        "published_at": "2020-10-30T19:08:38.000Z"
+      }
+    ]
+  }
+}

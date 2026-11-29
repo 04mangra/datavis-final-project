@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "601635",
+  "video_languages": [
+    "en",
+    "hi",
+    "null"
+  ],
+  "videos": {
+    "id": 601635,
+    "results": [
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Laal Singh Chaddha Teaser | Now Streaming | Aamir Khan | Netflix India",
+        "key": "AKYole6-_Wk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "66e03b8528cf70140c2baaf1",
+        "published_at": "2022-10-06T03:30:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Laal Singh Chaddha | Aamir Khan Interview",
+        "key": "gNrkcV_s3Wo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "62f4e717b39e35008f7688aa",
+        "published_at": "2022-08-10T10:54:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [Subtitled]",
+        "key": "6Tg5BLRmTcg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62990cbbcddbbc6e08a77494",
+        "published_at": "2022-06-02T16:01:13.000Z"
+      },
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Official Trailer",
+        "key": "R6savS7m0Fg",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "62990ca63faba000663e52d9",
+        "published_at": "2022-05-29T15:46:53.000Z"
+      }
+    ]
+  }
+}

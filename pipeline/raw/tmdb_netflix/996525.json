@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "996525",
+  "video_languages": [
+    "en",
+    "ko",
+    "null"
+  ],
+  "videos": {
+    "id": 996525,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Gangnam Zombie | Official Trailer | Horror Brains",
+        "key": "d13ekNJcQEQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "64e769675258ae00eaa38301",
+        "published_at": "2023-08-24T14:25:42.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "\uc601\ud654 [\uac15\ub0a8\uc880\ube44] \ud2f0\uc800 \uc608\uace0\ud3b8: \uc9c0\uc77c\uc8fc, \uc9c0\uc5f0(\ud2f0\uc544\ub77c), \uc870\uacbd\ud6c8, \ucd5c\uc131\ubbfc: 2022.11 \ucf54\ubbf9 \uc880\ube44 \uc561\uc158",
+        "key": "wZ-2Bf3vCNo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": false,
+        "id": "63625de77f6c8d007dcd816d",
+        "published_at": "2022-10-27T09:56:01.000Z"
+      }
+    ]
+  }
+}

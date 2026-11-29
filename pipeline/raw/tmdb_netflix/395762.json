@@ -1,0 +1,73 @@
+{
+  "tmdb_id": "395762",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 395762,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "P\u00e8re Fils Th\u00e9rapie - Spot - UGC Distribution",
+        "key": "X47QuDL944w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5ca456edc3a3685ab60bf19f",
+        "published_at": "2016-12-22T11:50:50.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "P\u00e8re Fils Th\u00e9rapie - Extrait 3 - UGC Distribution",
+        "key": "BVqIVFkOgKM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5ca456d39251412dff1dc193",
+        "published_at": "2016-12-19T17:07:22.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "P\u00e8re Fils Th\u00e9rapie - Extrait 2 - UGC Distribution",
+        "key": "d7EVZJhRtfQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5ca456dec3a3685abe0bea0f",
+        "published_at": "2016-12-19T17:04:16.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "P\u00e8re Fils Th\u00e9rapie - Extrait 1 - UGC Distribution",
+        "key": "TmEDrEGfeH8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5ca456c7c3a3685abc0bebed",
+        "published_at": "2016-12-12T10:08:20.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "P\u00e8re Fils Th\u00e9rapie ! - Bande Annonce Officielle - UGC Distribution",
+        "key": "vFazjHZZS-0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "585ba945c3a3683150083766",
+        "published_at": "2016-10-28T08:32:30.000Z"
+      }
+    ]
+  }
+}

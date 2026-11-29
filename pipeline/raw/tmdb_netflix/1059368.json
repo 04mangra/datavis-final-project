@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "1059368",
+  "video_languages": [
+    "en",
+    "id",
+    "null"
+  ],
+  "videos": {
+    "id": 1059368,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [ENG SUB]",
+        "key": "XUI4w2VF3Ec",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "649b46c2af58cb00c5cf54c7",
+        "published_at": "2023-06-27T03:00:00.000Z"
+      },
+      {
+        "iso_639_1": "id",
+        "iso_3166_1": "ID",
+        "name": "Trailer Resmi",
+        "key": "ZHL8teh4-R0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "649ca9da3e6f2b01392c9619",
+        "published_at": "2023-06-27T03:00:00.000Z"
+      }
+    ]
+  }
+}

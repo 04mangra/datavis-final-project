@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "331836",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 331836,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Babysitting 2 (2015) - Trailer (English subs)",
+        "key": "jZFmZk02rIk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "629ccaee5507e9322615ce31",
+        "published_at": "2016-02-23T16:17:41.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Babysitting 2 / Extrait \"La Grotte\" [Au cin\u00e9ma le 2 d\u00e9cembre 2015]",
+        "key": "agVK-8wG214",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5abdeb76c3a368443f007499",
+        "published_at": "2015-11-25T14:05:38.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Babysitting 2 / Extrait \"La Panth\u00e8re\" [Au cin\u00e9ma le 2 d\u00e9cembre 2015]",
+        "key": "izAK7ZYTM9w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5abdeb690e0a264a600084b6",
+        "published_at": "2015-11-13T11:31:01.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Babysitting 2 - Bande Annonce VF",
+        "key": "EOlk67dEqEk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5abdeb4dc3a368444e00843a",
+        "published_at": "2015-09-16T17:13:14.000Z"
+      }
+    ]
+  }
+}

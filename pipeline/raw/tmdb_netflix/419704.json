@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "419704",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 419704,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Antenna",
+        "key": "ykC_wu6ffOU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5d894d5cd9f4a600204da4ea",
+        "published_at": "2019-09-16T13:00:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Lima Project",
+        "key": "Nvb9cDDFHtk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5d894d5179b3d4002782dd61",
+        "published_at": "2019-09-09T12:59:59.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Moon Rover",
+        "key": "stOVFXuyyWQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5d894d21d9f4a6000e4dc169",
+        "published_at": "2019-09-05T13:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ad Astra | IMAX Trailer [HD] | 20th Century FOX",
+        "key": "BsCNKuB93BA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f1bac4266a7c30038fdecaf",
+        "published_at": "2019-08-21T13:00:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer #3",
+        "key": "t6g0dsQzfqY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d894d8a79b3d4001f832e8d",
+        "published_at": "2019-08-21T13:00:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer #2",
+        "key": "nxi6rtBtBM0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d313d7c326c1900101eba51",
+        "published_at": "2019-07-18T14:00:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer #1",
+        "key": "P6AaSMfXHbA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5cf81bfb92514153b7b9e733",
+        "published_at": "2019-06-05T07:00:11.000Z"
+      }
+    ]
+  }
+}

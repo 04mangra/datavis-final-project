@@ -1,0 +1,144 @@
+{
+  "tmdb_id": "9614",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9614,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Happy Gilmore Wins, Shooter McGavin Loses",
+        "key": "SGmbd8xm24o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68a604e5f3372804013e87a3",
+        "published_at": "2025-08-19T19:00:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Price Is Wrong, Bitch",
+        "key": "f2gMTRQqUZ8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6890da3a17ec4cd512de6ffc",
+        "published_at": "2025-08-01T17:00:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Endless Love: the perfect soundtrack to every romantic scene",
+        "key": "DdwozzHSpEs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68a50562eba556c5f325edab",
+        "published_at": "2025-07-07T21:00:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Happy Gilmore (1996) Original Trailer [FHD]",
+        "key": "VJFdK0Owxlc",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "68eeee1aa540b6782daedd71",
+        "published_at": "2025-05-10T13:05:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Happy\u2019s sad place",
+        "key": "0-wx8OqZVXI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67e1dabbeba79f6ff7f05409",
+        "published_at": "2025-03-19T17:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Shooter really thought he did something there",
+        "key": "Qu4ddeSbTCM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67de177829923784937a904c",
+        "published_at": "2023-11-29T18:00:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Just Tap It In",
+        "key": "NlJ5yeYgG2A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65579d9553866e00ff0817ce",
+        "published_at": "2023-11-07T23:00:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Focusing on anything BUT getting the golf ball into the hole",
+        "key": "cfuTLAbYUf4",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": true,
+        "id": "681024dc4603571ead0fb38a",
+        "published_at": "2023-09-23T14:30:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "I will put you to sleep",
+        "key": "zFWu61qXY4U",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67de165b338e77783ff580fb",
+        "published_at": "2022-11-11T17:00:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Throwing Punches with Bob Barker",
+        "key": "6CajdyoaSM0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67d11fe6b5ee0e397c60bbf3",
+        "published_at": "2021-02-17T14:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "This Place is Perfect",
+        "key": "v5PWvcfRjbM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67de16e25f977836ab7a95a0",
+        "published_at": "2021-02-16T17:00:17.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "399796",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 399796,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Speech to Remember (or Forget)",
+        "key": "qLPq9-LyjMA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "678004d81431e0591abb0cdf",
+        "published_at": "2024-12-03T15:01:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Movie Preview",
+        "key": "hGByR06Szxg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "615f99e238e51000293ea7c3",
+        "published_at": "2020-05-22T17:59:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Life of the Party Trailer #1",
+        "key": "tyuPsEdUP94",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b2803aa0e0a267780000f7d",
+        "published_at": "2018-06-14T19:05:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "bYxTrpYXduY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5caef31cc3a3683c2ba9fac4",
+        "published_at": "2018-04-19T00:30:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 1",
+        "key": "T1B1CxmAXLk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5a8562390e0a26545301fabb",
+        "published_at": "2018-02-05T23:30:51.000Z"
+      }
+    ]
+  }
+}

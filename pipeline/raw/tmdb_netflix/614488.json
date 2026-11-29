@@ -1,0 +1,85 @@
+{
+  "tmdb_id": "614488",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 614488,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Banlieusards - Le Making Of de la sc\u00e8ne du Concours d'\u00c9loquence [VF]",
+        "key": "uBc4k6D9mEw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "5da820a3a2423200177b1779",
+        "published_at": "2019-10-16T12:32:57.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Banlieusards - Le Making Of [VF]",
+        "key": "uiCx8Vh85WU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "5da49d26afe2240013eefcac",
+        "published_at": "2019-10-12T13:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "BANLIEUSARDS Bande Annonce (Netflix 2019) Kery James",
+        "key": "Ui9woY0lHKA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5da29410e860170017aebd5a",
+        "published_at": "2019-09-27T10:33:25.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Banlieusards\u00a0- Bande Annonce [VF]",
+        "key": "KfMZKVfODP8",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d8de3a4172d7f001f53f6b1",
+        "published_at": "2019-09-27T10:00:04.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Kery James - Les yeux mouill\u00e9s (feat. Youssoupha) [Clip Officiel]",
+        "key": "H0hOYEpHbGM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "5d7bb2b3069f0e066d32f430",
+        "published_at": "2019-09-13T10:06:17.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Kery James feat. Orelsan - \u00c0 qui la faute ? [Clip Officiel]",
+        "key": "VsGkZEC2cVs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "5d261250c86b3a00112020fb",
+        "published_at": "2019-07-10T10:00:03.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "9291",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9291,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "1 On 1 Basketball Game ft. Adam Sandler",
+        "key": "dOs2GMBLln4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6885cea198c597f11a8a6b7f",
+        "published_at": "2025-07-26T13:59:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Crewe's Big Distraction",
+        "key": "D-r5h1P7amc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "66d4fbc0ac52e3192fb193af",
+        "published_at": "2024-09-01T12:59:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Longest Yard (2005) Trailer [FHD]",
+        "key": "pKqv0NcaOak",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62cef1024a4bfc004f6c16fa",
+        "published_at": "2022-04-24T12:18:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Longest Yard (2005) - Trailer",
+        "key": "Cl--Ye9pmAQ",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "590c1764c3a368014800766a",
+        "published_at": "2012-09-25T20:04:05.000Z"
+      }
+    ]
+  }
+}

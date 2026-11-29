@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "522098",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 522098,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "ON DVD, BLU-RAY & DIGITAL NOW",
+        "key": "G0LGRjAdscw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6589af7fdd258971ae6ba4df",
+        "published_at": "2020-11-11T10:10:57.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official UK Trailer",
+        "key": "4qgayhcNRyg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f20d50822df2e0036c39ce1",
+        "published_at": "2020-07-27T13:02:59.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Babyteeth Q&A with Shannon Murphy, Eliza Scanlen & Toby Wallace",
+        "key": "HdZmrWatbXA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6589af4968b76669502d0015",
+        "published_at": "2020-06-19T12:10:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official US Trailer",
+        "key": "M6E8gPmz7n4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5eb57cebc3514c0020586487",
+        "published_at": "2020-05-07T14:35:20.000Z"
+      }
+    ]
+  }
+}

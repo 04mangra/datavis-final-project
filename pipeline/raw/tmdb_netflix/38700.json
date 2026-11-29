@@ -1,0 +1,144 @@
+{
+  "tmdb_id": "38700",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 38700,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "BAD BOYS FOR LIFE \u2013 Alternate Ending \u201cTerrace Showdown\u201d (Now on Digital)",
+        "key": "uIU0P-unS2E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Bloopers",
+        "official": true,
+        "id": "665dba3f1eb7150e422cfd5b",
+        "published_at": "2020-04-26T13:30:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "BAD BOYS FOR LIFE \u2013 Special Features \u201cWill & Martin\u201d (Now on Digital!)",
+        "key": "6cDTrN4Bl78",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "665dbac36308db8282a0d564",
+        "published_at": "2020-04-13T13:45:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "BAD BOYS FOR LIFE \u2013 Special Features \u201cMichael Bay Easter Egg\u201d (Now on Digital!)",
+        "key": "DDXBGiV6uOM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "665dba75d7d56d2720ab4730",
+        "published_at": "2020-04-06T15:15:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "BAD BOYS FOR LIFE \u2013 Deleted Scene \u201cThe Police Station\u201d (Now on Digital)",
+        "key": "bW8YXBhSAZY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Bloopers",
+        "official": true,
+        "id": "665dba92c7249900c02cfd57",
+        "published_at": "2020-04-01T14:00:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "BAD BOYS FOR LIFE: \"The Boys Are Back\" TV Spot. Watch At Home on Digital Now!",
+        "key": "aeVPg1tY6ts",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "665dba25fd9313d0d3a0de67",
+        "published_at": "2020-04-01T00:25:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "BAD BOYS FOR LIFE: First 9 Minutes of the Movie! Buy Now. Watch It At Home!",
+        "key": "50dlkPYz56s",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "665dbabb3d7781c898586001",
+        "published_at": "2020-03-31T16:11:54.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "BAD BOYS FOR LIFE - Premiere Sizzle",
+        "key": "xVrXYLFa0kg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "665dbab0fd9313d0d3a0de72",
+        "published_at": "2020-01-16T23:49:44.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "BAD BOYS FOR LIFE Clip - Good Men",
+        "key": "pNMCoTZZwsg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "665dba64a997f074ca7993f5",
+        "published_at": "2020-01-16T01:42:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Welcome to Miami",
+        "key": "-P-C6I-jZwQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5f1d3fe80bb0760034f53278",
+        "published_at": "2020-01-10T20:52:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "BAD BOYS FOR LIFE - Official Trailer #2 (HD)",
+        "key": "R228yPrwqTo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "665dba1b77ab3af5cba026ac",
+        "published_at": "2019-11-05T14:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "jKCj3XuPG8M",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d76dcc739549a001095c028",
+        "published_at": "2019-09-04T15:55:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "tmdb_id": "302699",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 302699,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Who Is The Black Badger?",
+        "key": "vCzSoeJ8iEk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "679955113d5e6b33ec279194",
+        "published_at": "2025-01-27T15:01:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Movie Preview",
+        "key": "RzE1tQQXDZo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67995574f2ff0dde55c0bf6b",
+        "published_at": "2020-05-29T17:59:51.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Home Entertainment Trailer",
+        "key": "J_8OsnCTRx8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "679956c0bd75caacdfc0bfff",
+        "published_at": "2019-12-12T16:31:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Alternate Scene",
+        "key": "E05ghaCHFpE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "679955c0b4b6f91453a96272",
+        "published_at": "2019-12-12T16:22:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Training Episode 3",
+        "key": "rVAvapoeo8E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "679956a1fc14d24e35a962ad",
+        "published_at": "2016-09-27T21:06:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot 4",
+        "key": "hM-K-IUiyFA",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "679955abf2ff0dde55c0bf94",
+        "published_at": "2016-06-08T03:59:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot 3",
+        "key": "BKWNTSSDjTE",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "679955cfb4b6f91453a96281",
+        "published_at": "2016-06-08T03:58:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot 2",
+        "key": "zzmhagp1vRE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6799562f83d7aae2f0279152",
+        "published_at": "2016-06-08T03:58:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kevin on Dwayne Featurette",
+        "key": "w9LKjTB2UO4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6799558b306b6a1356279243",
+        "published_at": "2016-05-27T01:10:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Dwayne on Kevin Featurette",
+        "key": "3dGoWxiZdo4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "67995610fc14d24e35a9625d",
+        "published_at": "2016-05-27T01:02:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot 1",
+        "key": "9ALVevHUpPo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "571c9260925141345d00020c",
+        "published_at": "2016-04-11T15:36:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "MxEw3elSJ8M",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571c91c7c3a3684e62000d37",
+        "published_at": "2016-03-16T15:00:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer",
+        "key": "QrgXU1zHfFI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571c91eb92514135ff003f1f",
+        "published_at": "2015-11-20T17:01:16.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "539885",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 539885,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ava | Official Trailer (HD) | Vertical Entertainment",
+        "key": "ozUuAcGOhPs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ef4bfeb81a7fc0034bdacc3",
+        "published_at": "2020-06-24T18:03:36.000Z"
+      }
+    ]
+  }
+}

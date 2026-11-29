@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "505436",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 505436,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Qu'est-ce qu'on a encore fait au Bon Dieu ? - Extrait [VF]",
+        "key": "WdY4yxRJhYs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5c7047c092514144d38af8e7",
+        "published_at": "2019-02-22T17:39:23.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Qu'est-ce qu'on a encore fait au Bon Dieu ? - Le Clip avec Medi Sadoun",
+        "key": "pwGMLCcatjs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5c5cbbf6c3a3683cd18aa364",
+        "published_at": "2019-01-05T08:00:03.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Qu'est-ce qu'on a encore fait au Bon Dieu ? - Bande Annonce [VF]",
+        "key": "l66t3NUHAgQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5beee45e9251415cd70186d2",
+        "published_at": "2018-11-12T06:00:03.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "QU'EST-CE QU'ON A ENCORE FAIT AU BON DIEU ? Bande Annonce (Com\u00e9die, 2019)",
+        "key": "hhIhEkZzA_8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "622ee7e02866fa001b51ac70",
+        "published_at": "2018-11-11T19:21:48.000Z"
+      }
+    ]
+  }
+}

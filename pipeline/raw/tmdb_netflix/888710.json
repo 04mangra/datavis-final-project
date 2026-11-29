@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "888710",
+  "video_languages": [
+    "en",
+    "hi",
+    "null"
+  ],
+  "videos": {
+    "id": 888710,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "OMG2 - Official Trailer | Akshay Kumar, Pankaj Tripathi, Yami Gautam | Amit Rai | In Theatres Aug 11",
+        "key": "Y6ZKXqM7HNQ",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "6523acff74507d01395efb63",
+        "published_at": "2023-08-03T05:31:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "OMG 2 - Official Teaser | Akshay Kumar, Pankaj Tripathi, Yami Gautam | Amit Rai | In Theatres Aug 11",
+        "key": "xZ1FXdIGf9Q",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "64ad17f8e24b9300c6b078bf",
+        "published_at": "2023-07-11T05:30:50.000Z"
+      }
+    ]
+  }
+}

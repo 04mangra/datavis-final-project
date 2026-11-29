@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "488689",
+  "video_languages": [
+    "en",
+    "pt",
+    "null"
+  ],
+  "videos": {
+    "id": 488689,
+    "results": [
+      {
+        "iso_639_1": "pt",
+        "iso_3166_1": "PT",
+        "name": "Uma Quase Dupla | Trailer Oficial",
+        "key": "dUuIxIUtMoc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6840e166bd31116436fcb584",
+        "published_at": "2018-06-06T21:31:37.000Z"
+      }
+    ]
+  }
+}

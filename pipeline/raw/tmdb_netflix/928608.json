@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "928608",
+  "video_languages": [
+    "en",
+    "id",
+    "null"
+  ],
+  "videos": {
+    "id": 928608,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 'Pelangi Tanpa Warna' I 17 Februari di Bioskop",
+        "key": "702ZWUwgU2Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "620ce40567e0f7001bbb862a",
+        "published_at": "2022-01-20T07:00:12.000Z"
+      }
+    ]
+  }
+}

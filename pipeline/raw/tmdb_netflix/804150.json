@@ -1,0 +1,156 @@
+{
+  "tmdb_id": "804150",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 804150,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "When a Bear Eats Blow",
+        "key": "s-Vm-HIAGIo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6603234bb02f5e017d2159fb",
+        "published_at": "2024-03-26T19:00:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Michael Spicer Can't Handle The CRINGE Of This Date \ud83d\ude2c  | Cinema Dates",
+        "key": "U59TNLQYekc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "658f27e29ac535290404ec0c",
+        "published_at": "2023-11-09T18:02:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Cocaine Vs Bear - Who Wins?",
+        "key": "TL9aloRGuz8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "652c7c571f3e6000c58a1346",
+        "published_at": "2023-10-15T16:01:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "My Universal Story: Abbey Greene",
+        "key": "v4qD0aU2hVM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "64f9df5edc1cb400c8bec7fe",
+        "published_at": "2023-08-16T17:46:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Top Most Terrifying Scene from Cocaine Bear",
+        "key": "Hr39beLiyCw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "645ccedc77d23b015395f8ac",
+        "published_at": "2023-05-10T16:00:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Cocaine Side Effects For Bears? Clip",
+        "key": "t8ZhVol2oRg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "645d4606ad50f001722b459f",
+        "published_at": "2023-05-07T16:00:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Did You Feed it Cocaine?\" Clip",
+        "key": "uYmWPXloGJY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "645cc5dc1b70ae00e2ae0116",
+        "published_at": "2023-05-03T16:00:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Good Luck in Nature... Or Bad Luck?  Clip",
+        "key": "RXEx6aoUPnU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6452292ec044290143e2a39b",
+        "published_at": "2023-04-30T16:00:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Elizabeth Banks in ALL Her Director Glory",
+        "key": "X-RjAZpE828",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "64484aa1f2cf2504e2ad71c0",
+        "published_at": "2023-04-25T16:00:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Making Of Cocaine Bear",
+        "key": "sB-sEqu_wSY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "6447116c025764052826f798",
+        "published_at": "2023-04-24T16:00:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Camping Trip From HELL - Extended Preview",
+        "key": "Ejl2dv61O04",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6422400523be4600c0f68bb1",
+        "published_at": "2023-03-23T15:00:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "DuWEEKeJLMI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63879e631b157d00c9fa50e2",
+        "published_at": "2022-11-30T17:59:16.000Z"
+      }
+    ]
+  }
+}

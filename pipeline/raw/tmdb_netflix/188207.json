@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "188207",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 188207,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE LEGEND OF HERCULES - Official Trailer [HD] - 2014",
+        "key": "g0GMzQwO2l0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5390773ec3a36860ca0007cb",
+        "published_at": "2013-11-28T06:04:57.000Z"
+      }
+    ]
+  }
+}

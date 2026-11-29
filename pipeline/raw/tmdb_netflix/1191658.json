@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "1191658",
+  "video_languages": [
+    "en",
+    "de",
+    "null"
+  ],
+  "videos": {
+    "id": 1191658,
+    "results": [
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "VFX Breakdown",
+        "key": "sbGahpMtnsE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "665673a2513d8cb15f512b33",
+        "published_at": "2023-11-23T12:22:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [Subtitled]",
+        "key": "ZoAEA1gO9Zg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6536434c2b2108011de03fea",
+        "published_at": "2023-10-23T07:00:00.000Z"
+      },
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "Offizieller Trailer",
+        "key": "clr-0aV7Bc8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "65368e44c14fee0100ea331c",
+        "published_at": "2023-10-23T07:00:00.000Z"
+      }
+    ]
+  }
+}

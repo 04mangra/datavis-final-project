@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "956502",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 956502,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "All I Want Is You",
+        "key": "yMFGJ5SthYM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64f09f1fcaa508010ae6a330",
+        "published_at": "2023-08-31T14:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "Tn6T_ZzBh0Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64d30bd2bf31f201c94c3c39",
+        "published_at": "2023-08-01T14:00:00.000Z"
+      }
+    ]
+  }
+}

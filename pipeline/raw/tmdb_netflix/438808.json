@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "438808",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 438808,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "WHITE BOY RICK: Age Restricted Extended Preview",
+        "key": "8gW9vSIJzvc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5c13919892514132c909b65d",
+        "published_at": "2018-12-03T18:49:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "WHITE BOY RICK: Blu-ray and Digital SPECIAL FEATURES \"True Story Rick Wershe Jr\"",
+        "key": "C-mNF-GdRD4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5c139158c3a36866c735ae27",
+        "published_at": "2018-12-03T18:30:59.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "White Boy Rick (2018) - TV Spot - True Story",
+        "key": "6DrcCIuAwuo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": false,
+        "id": "5be429279251415c7a027815",
+        "published_at": "2018-11-08T11:46:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "WHITE BOY RICK - Official Trailer (HD)",
+        "key": "qns48PtK2io",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b188c050e0a261faa00204a",
+        "published_at": "2018-06-04T20:00:23.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "345887",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 345887,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Right or Left? Are You Right or Left-Handed?",
+        "key": "jyI5wgItJKM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "6998344ca8d31e4aa1d2cd8d",
+        "published_at": "2023-01-03T17:07:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Equalizer 2 - Red-Band Extended Preview",
+        "key": "zxF5W3-Y2hY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5dd439f53faba00015f33105",
+        "published_at": "2018-12-14T20:41:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE EQUALIZER 2 - Official Trailer #2",
+        "key": "EiaVnU18pcs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dd43997e267de00139bb316",
+        "published_at": "2018-06-25T00:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE EQUALIZER 2 - Official Trailer (HD)",
+        "key": "HyNJ3UrGk_I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ad89ad09251413cd0011f16",
+        "published_at": "2018-04-19T13:00:02.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "412117",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 412117,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Max and Duke Have A New Adventure - Extended Preview",
+        "key": "RmfeU--vNa4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6925f22077cc5b7167245071",
+        "published_at": "2025-11-22T18:00:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "New Adventures For The Pets - Extended Preview",
+        "key": "tGint9jAKjc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62c0cebb1056110ecf312db3",
+        "published_at": "2022-05-21T16:00:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Max and Duke Go on a Road Trip!",
+        "key": "NXgROcXOVKg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a25b2c737f1d6616efd3949",
+        "published_at": "2020-05-17T15:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "mYocfuqu2A8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "638686490398ab007f8ad795",
+        "published_at": "2019-04-11T07:00:57.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Rooster Trailer",
+        "key": "U_8cQYEXEZE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c7013400e0a267281100421",
+        "published_at": "2019-02-20T16:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Max Trailer",
+        "key": "pKLGUuJftl0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5be4ce420e0a2614ac0377ea",
+        "published_at": "2018-11-07T16:00:03.000Z"
+      }
+    ]
+  }
+}

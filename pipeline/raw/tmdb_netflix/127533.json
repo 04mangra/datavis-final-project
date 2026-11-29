@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "127533",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 127533,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Rurouni Kenshin: Origins Official US Release Trailer (2016) - Emi Takei Movie",
+        "key": "SZCAIAvQeAM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5788ead5c3a3683573001006",
+        "published_at": "2016-07-14T18:31:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\u300eRUROUNI KENSHIN\u300f Trailer2 \uff08English\uff09",
+        "key": "bzeHq9blYC8",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec6edc3a3685448009088",
+        "published_at": "2012-08-06T02:58:38.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300e\u308b\u308d\u3046\u306b\u5263\u5fc3\u300f\u4e88\u544a\u7de8 2012\u5e748\u670825\u65e5\u516c\u958b",
+        "key": "2-tid3v4cQ0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62ee8b27176a94007eec2766",
+        "published_at": "2012-06-28T05:26:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\u300eRUROUNI KENSHIN\u300f Trailer1 \uff08English\uff09",
+        "key": "lc_JmcRxdx8",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec6edc3a3685448009087",
+        "published_at": "2012-03-13T09:50:39.000Z"
+      }
+    ]
+  }
+}

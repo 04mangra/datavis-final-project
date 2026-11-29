@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "311324",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 311324,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Final Battle in 4K HDR",
+        "key": "n6PEwsmOJq0",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "66316ac183ee6701243fb9f0",
+        "published_at": "2024-04-30T19:00:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Making a Stand for Humanity - Extended Preview",
+        "key": "jXxQ_mOke04",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "651b337674507d00ac45fb32",
+        "published_at": "2023-10-01T16:00:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "Bnsesxk5LF4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "651b3480c50ad2014dcea636",
+        "published_at": "2016-10-08T17:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 1",
+        "key": "6SKI9rgqFck",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "651b348cc50ad200c91c5810",
+        "published_at": "2016-07-28T15:03:11.000Z"
+      }
+    ]
+  }
+}

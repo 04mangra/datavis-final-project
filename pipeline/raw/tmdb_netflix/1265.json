@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "1265",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1265,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bridge to Terabithia (2007) Trailer #1 | Josh Hutcherson, AnnaSophia Robb, Zooey Deschanel",
+        "key": "VxSs4mpFFRk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6a6aac7ffa79902b643253c8",
+        "published_at": "2025-06-12T13:00:53.000Z"
+      }
+    ]
+  }
+}

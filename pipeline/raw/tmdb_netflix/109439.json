@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "109439",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 109439,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "96TelFMZwHc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f2bf1752b531d0039031d7b",
+        "published_at": "2013-04-11T17:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer",
+        "key": "NKE-RXR_XIs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5caab69e0e0a264c7df5b834",
+        "published_at": "2013-03-07T18:00:03.000Z"
+      }
+    ]
+  }
+}

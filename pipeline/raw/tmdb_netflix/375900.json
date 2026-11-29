@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "375900",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 375900,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Bande annonce TOUT SCHUSS - Le 13/01 au cin\u00e9ma !",
+        "key": "nNlvsK1qD1E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "568aae01c3a3684bcc02d59e",
+        "published_at": "2015-12-11T14:41:14.000Z"
+      }
+    ]
+  }
+}

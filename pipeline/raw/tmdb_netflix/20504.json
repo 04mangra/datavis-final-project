@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "20504",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 20504,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Trailer",
+        "key": "vjUGsbGDNF8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6afdc261e08793294d4af6b2",
+        "published_at": "2026-11-18T15:00:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Shootout with Carnegie's Gang",
+        "key": "p8_GIpHmNSI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6afdec1d82d2cf382581b754",
+        "published_at": "2024-08-05T14:00:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Theatrical Trailer",
+        "key": "VNPaYCIklD4",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "6afdec858599483d6881b784",
+        "published_at": "2014-07-08T23:51:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Lost Tales: Billy",
+        "key": "SAz7Sgnq62g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6afdec6e6e9869b714380595",
+        "published_at": "2012-11-19T18:51:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Deleted Scenes",
+        "key": "xSAzPoxvDLE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6afdf05792d707f751828fea",
+        "published_at": "2012-11-19T18:51:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot 2",
+        "key": "2U3kl0lidXQ",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "6afdebb8f4c12a105b4afab8",
+        "published_at": "2009-12-16T18:27:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot 1",
+        "key": "5Fnw-1O8JaU",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "6afdeb9cc3e648bd1ec55813",
+        "published_at": "2009-12-16T18:25:24.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "228165",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 228165,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "SpongeBob and Plankton Time Travel TOGETHER?",
+        "key": "fTNf0Hy2eP0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67a768c658d93cefedc8b3c4",
+        "published_at": "2025-02-07T12:59:56.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "SpongeBob Out of Water & Inside The Real World - Full Scene",
+        "key": "1suAGyCEzXo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65d7c47391f0ea0162e687e1",
+        "published_at": "2024-02-18T13:59:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The SpongeBob Movie: Sponge Out of Water (2015) - A Sponge in Time Scene (4/10) | Movieclips",
+        "key": "gs3GHB24IaM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "649266eac2823a0139d68e27",
+        "published_at": "2019-01-30T20:48:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Spongebob Movie: Sponge Out Of Water: Behind the Scenes Voice Recording | ScreenSlam",
+        "key": "GviOhEI8-2U",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": false,
+        "id": "64a8e4073e2ec8014f478454",
+        "published_at": "2015-02-02T20:37:56.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer #1",
+        "key": "TGjbpO1toTc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "542c334f0e0a26584f000992",
+        "published_at": "2014-07-31T13:00:07.000Z"
+      }
+    ]
+  }
+}

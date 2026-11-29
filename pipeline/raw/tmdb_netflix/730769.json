@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "730769",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 730769,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official US Trailer",
+        "key": "-tU637RjFxQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "632a2532e194b000836151b4",
+        "published_at": "2022-09-20T16:02:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "UK Trailer",
+        "key": "bQKDjLDjEgQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "61fa91e6559d220043caa3c1",
+        "published_at": "2022-02-02T12:57:30.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Barbaque - Teaser d\u00e9jeuner",
+        "key": "i5baI4qD6ac",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "616dc3686728a80063908d00",
+        "published_at": "2021-10-01T13:24:46.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Barbaque - Teaser",
+        "key": "1D6EHX0imYQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "616dc33ce004a6005f0b59ec",
+        "published_at": "2021-09-22T08:30:17.000Z"
+      }
+    ]
+  }
+}

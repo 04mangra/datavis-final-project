@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "9600",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9600,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Big Momma's House - Trailer HQ",
+        "key": "QPEzzJYsPbY",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": false,
+        "id": "6956b50f92e133af1674f879",
+        "published_at": "2014-11-09T06:20:50.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Big Momma's House - Trailer",
+        "key": "njhwlzuPXv4",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec666c3a3685448001712",
+        "published_at": "2011-06-23T00:53:41.000Z"
+      }
+    ]
+  }
+}

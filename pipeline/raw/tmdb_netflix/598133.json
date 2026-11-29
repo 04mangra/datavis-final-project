@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "598133",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 598133,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Fuck It List",
+        "key": "IaWDH-5aTHg",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": false,
+        "id": "6005a2a2f9a3fb003e36bd3b",
+        "published_at": "2020-07-06T22:45:13.000Z"
+      }
+    ]
+  }
+}

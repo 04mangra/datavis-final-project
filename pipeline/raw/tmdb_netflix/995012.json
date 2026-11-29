@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "995012",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 995012,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Where Were You",
+        "key": "5sb0M4F6jmc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "641de9588de0ae007b96c2d4",
+        "published_at": "2023-03-20T17:36:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "We Are All Just Broken",
+        "key": "Rt5ehBQV8P4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64126fefb4224200d866b7bf",
+        "published_at": "2023-03-14T18:12:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "eafG5ovX3-U",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63ff9748c7176d009d6e6dcd",
+        "published_at": "2023-03-01T18:18:09.000Z"
+      }
+    ]
+  }
+}

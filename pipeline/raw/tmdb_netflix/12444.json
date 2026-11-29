@@ -1,0 +1,120 @@
+{
+  "tmdb_id": "12444",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 12444,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Harry Escapes to The Burrow - Full Scene",
+        "key": "cgaQvxI4XUE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a184773818dc480f1eadb09",
+        "published_at": "2026-04-25T14:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Breaking into the Ministry of Magic - Full Scene",
+        "key": "QMlbuHF8EXA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a184789165206450ae71d24",
+        "published_at": "2026-04-24T19:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ron Destroys A Horcrux",
+        "key": "78w3eQ_Iefc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "690ed7650ff15da6849ab667",
+        "published_at": "2025-11-07T15:00:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Harry Potter Gets Moved To A Safe House",
+        "key": "XhF4xArr1g0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6675d4cb2fb8bba29616ea9a",
+        "published_at": "2024-06-21T18:00:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Tale of the Three Brothers",
+        "key": "nD5UWd_4kyA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a18463f8af3f11d0be715c3",
+        "published_at": "2023-07-09T13:00:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Movie Preview",
+        "key": "CBjMbbFSZMI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "615f9dc143d9b1004374e95b",
+        "published_at": "2020-06-20T17:59:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Harry confronts Dolores Umbridge",
+        "key": "p9JWRlLeV60",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63afa440be4b3600d73fc35f",
+        "published_at": "2014-02-19T18:17:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Main Trailer",
+        "key": "Su1LOpjvdZ4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f4abdb1271ca5003635a284",
+        "published_at": "2010-09-23T01:51:47.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot #1",
+        "key": "JrjZdVSzBMA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "65dd53a7dcb6a3018585c0a6",
+        "published_at": "2010-09-10T22:30:07.000Z"
+      }
+    ]
+  }
+}

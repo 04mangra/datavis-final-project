@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "123380",
+  "video_languages": [
+    "en",
+    "ru",
+    "null"
+  ],
+  "videos": {
+    "id": 123380,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "BETRAYAL Trailer",
+        "key": "FZ1nBJpnaWA",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec6eac3a3685448008ea9",
+        "published_at": "2013-03-14T13:58:53.000Z"
+      }
+    ]
+  }
+}

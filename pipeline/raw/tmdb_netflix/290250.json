@@ -1,0 +1,156 @@
+{
+  "tmdb_id": "290250",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 290250,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Nice Guys - In Cinemas Friday",
+        "key": "bhKS_QDtOUc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "66f220dc583c56cdb12641df",
+        "published_at": "2017-07-11T12:07:51.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Nice Guys  - 70s Trailer (2016)",
+        "key": "gtWlJCd6w0M",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "66f220b0fc009839148d5aed",
+        "published_at": "2016-09-20T09:33:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Nice Guys - TV Spot #3 (2016)",
+        "key": "8AzeADb--D0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "66f221180315b91f463b46bc",
+        "published_at": "2016-06-07T15:06:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Nice Guys - TV Spot (2016)",
+        "key": "GbaIatqrAmo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "66f221060315b91f463b46aa",
+        "published_at": "2016-06-07T15:06:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Nice Guys - TV Spot #2 (2016)",
+        "key": "MjuXECylmV4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "66f22110583c56cdb12641f4",
+        "published_at": "2016-06-07T15:06:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Nice Guys - Slowing Me Down Clip",
+        "key": "rjSFLAUnXC4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "66f220e62d98d59ce13b347b",
+        "published_at": "2016-06-03T09:10:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Nice Guys - Porn is Bad Clip",
+        "key": "ILk9BuvHIIM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "66f220d4583c56cdb12641d7",
+        "published_at": "2016-06-02T10:57:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Question the Mermaids Clip",
+        "key": "P-wFyaN6hok",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "66f22084fc009839148d5ad7",
+        "published_at": "2016-05-31T09:19:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Nice Guys - UK Premiere Introduction with Russell Crowe & Ryan Gosling",
+        "key": "nO3rxl6el60",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "66f220b97ff2bf57cd26e120",
+        "published_at": "2016-05-19T19:50:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Nice Guys - UK Press Conference (Full Version)",
+        "key": "LdOiBuBUFDA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "66f220c17ff2bf57cd26e12e",
+        "published_at": "2016-05-19T13:06:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Main Trailer",
+        "key": "GQR5zsLHbYw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571d2f499251416b910003c9",
+        "published_at": "2016-03-22T22:32:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "Ihb8vCrj2kc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571d2f0b92514151b1002476",
+        "published_at": "2015-12-05T18:00:25.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "tmdb_id": "552178",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 552178,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Rob Bilott Makes A Discovery",
+        "key": "VJ2EKwjiZr4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "689426af4bd77c6cb3c37f61",
+        "published_at": "2025-08-06T16:00:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official TV Spot",
+        "key": "ZTC4pgONGPk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6857a539cfb7c1dd3553ca52",
+        "published_at": "2020-02-13T14:56:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Own it now on Digital, Blu-ray & DVD",
+        "key": "NDhyCcWfpwo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6857a503702c42c22ccb4ccc",
+        "published_at": "2020-01-09T15:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Dark Waters Q&A with Mark Ruffalo",
+        "key": "Xh4h6cRRORo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6857a54f58c2ebe881398ccc",
+        "published_at": "2019-12-18T23:29:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Mark Ruffalo Takes Us Inside the Making of 'Dark Waters'",
+        "key": "JyE4_7j6UdQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5df8e9ed26dac10014570d8c",
+        "published_at": "2019-12-17T14:36:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Those Who Were There Featurette",
+        "key": "6UQ3Osb48MI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "638e3854596a9100c16f87bf",
+        "published_at": "2019-12-05T23:00:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Academy Conversations: Dark Waters",
+        "key": "zn4XQAGgT4A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6857a571287d00b891a794a5",
+        "published_at": "2019-11-27T00:29:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "My First Gig with Mark Ruffalo",
+        "key": "0yoW2evDc14",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "638e37f2bd990c00cae2a814",
+        "published_at": "2019-11-22T20:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Stories From Set | Dark Waters | Ep3",
+        "key": "SBV9NLPJBEM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "638e37e16f974600980731b0",
+        "published_at": "2019-11-20T23:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Mark Ruffalo and Todd Haynes on Dark Waters and Challenging Systems of Power",
+        "key": "uj7dLDHmJZI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6857a55a592c9f761cded94e",
+        "published_at": "2019-11-18T21:55:41.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Cross the Line",
+        "key": "7aoxlv5G04A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "638e380a6f97460078feab4d",
+        "published_at": "2019-11-15T00:23:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Tire",
+        "key": "RKIbZGOeldU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "638e3820bd990c007c3f53a1",
+        "published_at": "2019-11-15T00:22:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "RvAOuhyunhY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d823e4dd34eb30024505ee6",
+        "published_at": "2019-09-18T14:00:09.000Z"
+      }
+    ]
+  }
+}

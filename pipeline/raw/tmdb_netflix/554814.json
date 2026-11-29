@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "554814",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 554814,
+    "results": [
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u300e\u7fd4\u3093\u3067\u57fc\u7389\u300f\u3000\u7279\u5831",
+        "key": "HoX79t7D9Ho",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6120721a594c94007c1ef400",
+        "published_at": "2018-08-16T23:00:03.000Z"
+      }
+    ]
+  }
+}

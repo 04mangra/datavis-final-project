@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "1018228",
+  "video_languages": [
+    "en",
+    "hi",
+    "null"
+  ],
+  "videos": {
+    "id": 1018228,
+    "results": [
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Official Trailer",
+        "key": "0B4fbzWGub4",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "654d5c171ac2927b302a46e1",
+        "published_at": "2023-03-04T13:38:29.000Z"
+      },
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Chor Nikal Ke Bhaga | Official Teaser | Yami Gautam, Sunny Kaushal | Netflix India",
+        "key": "uHBLwhFt2tA",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "632ebf19abdafc0081a9ac1a",
+        "published_at": "2022-09-24T05:52:00.000Z"
+      },
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "First Look | Chor Nikal Ke Bhaga | Yami Gautam Dhar, Sunny Kaushal | Netflix India",
+        "key": "Y22eDTdgbr0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "630c875abbcae0007b4f09fe",
+        "published_at": "2022-08-29T08:09:36.000Z"
+      }
+    ]
+  }
+}

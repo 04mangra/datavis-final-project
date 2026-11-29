@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "353577",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 353577,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official First Look",
+        "key": "0-fVANWP2_g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64e34864076ce843b65371eb",
+        "published_at": "2023-08-18T16:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "j0kro6SuwxM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64acc46f43494f01032bd850",
+        "published_at": "2023-07-10T16:00:00.000Z"
+      }
+    ]
+  }
+}

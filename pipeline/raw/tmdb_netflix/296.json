@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "296",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 296,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The T-X vs. The Terminator",
+        "key": "P9fa2XCH4y0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "677c72eca6def0111a74daa8",
+        "published_at": "2024-12-23T15:00:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer 1",
+        "key": "ysQizA7Una8",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "677c734e15cafe8aad749d1f",
+        "published_at": "2014-07-08T23:17:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Terminator 3: Rise Of The Machines - Trailer",
+        "key": "zdYYI_2Tudg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5d09e76192514150c1ba956d",
+        "published_at": "2014-07-03T00:13:43.000Z"
+      }
+    ]
+  }
+}

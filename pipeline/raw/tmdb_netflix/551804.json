@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "551804",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 551804,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Butcher's Massacre - Extended Preview",
+        "key": "psx7VvhxGAE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65d928710f0da50148321d0e",
+        "published_at": "2024-02-23T17:00:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Millie Becomes the Blissfield Butcher in 4K HDR",
+        "key": "RVi3FMW3zuo",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "635d918c0c3ec80079058d7d",
+        "published_at": "2022-10-29T16:00:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "One by One Extended Preview",
+        "key": "zYiACxnjjEo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "634cd0728d52c90081818969",
+        "published_at": "2022-10-14T14:00:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Freaky | Best Friends | Bonus Clip | Own it now on Digital, DVD & Blu-ray",
+        "key": "YSVVCC6gaNM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "67d6ddcf85d13921b5011fde",
+        "published_at": "2021-01-26T20:00:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Freaky | Trailer | Own it Now on Digital, Blu-ray & DVD",
+        "key": "exaWubuGRfE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67d6ddc285d13921b5011fd5",
+        "published_at": "2021-01-19T18:35:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "EqPnIcDW9g0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f5a2983079a970034b77a4b",
+        "published_at": "2020-09-10T13:00:23.000Z"
+      }
+    ]
+  }
+}

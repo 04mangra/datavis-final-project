@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "1043780",
+  "video_languages": [
+    "en",
+    "pl",
+    "null"
+  ],
+  "videos": {
+    "id": 1043780,
+    "results": [
+      {
+        "iso_639_1": "pl",
+        "iso_3166_1": "PL",
+        "name": "Seksoholizm",
+        "key": "xMaHJ8vKZiU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "66434afbd00483a8442b401b",
+        "published_at": "2023-07-19T07:26:41.000Z"
+      },
+      {
+        "iso_639_1": "pl",
+        "iso_3166_1": "PL",
+        "name": "Oficjalny zwiastun",
+        "key": "9sYMUBPXcAY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "65536bfeea84c7109226966b",
+        "published_at": "2023-07-17T08:21:15.000Z"
+      },
+      {
+        "iso_639_1": "pl",
+        "iso_3166_1": "PL",
+        "name": "Teaser",
+        "key": "zFbH2rG0ZfA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "64a7f76e965220013a22e9cb",
+        "published_at": "2023-04-20T07:19:14.000Z"
+      }
+    ]
+  }
+}

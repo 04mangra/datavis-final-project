@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "794719",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 794719,
+    "results": [
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300e\u8b77\u3089\u308c\u306a\u304b\u3063\u305f\u8005\u305f\u3061\u3078\u300f\u672c\u4e88\u544a\uff0860\u79d2\uff09",
+        "key": "e8Smm4cnyY8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62e09ffd481382004cbdc82c",
+        "published_at": "2021-07-05T22:00:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "IN THE WAKE_Long Teaser Trailer",
+        "key": "i6-mluCeiGo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6163b4bb9d592c00613360ab",
+        "published_at": "2021-06-02T03:50:47.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300e\u8b77\u3089\u308c\u306a\u304b\u3063\u305f\u8005\u305f\u3061\u3078\u300f\u7279\u5831\uff08\u30ed\u30f3\u30b0ver.\uff09",
+        "key": "BUZjSfEo_3A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "62e0a00655bc35027e7c7877",
+        "published_at": "2021-04-07T23:21:19.000Z"
+      }
+    ]
+  }
+}

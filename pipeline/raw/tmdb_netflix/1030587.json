@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "1030587",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 1030587,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Doraemon the movie: Nobita's sky utopia Trailer | Adventure movie | Ster-Kinekor",
+        "key": "Ol6Z_QR-OH8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6a3a20e36ed41f371da91574",
+        "published_at": "2023-08-16T07:39:37.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "3\u5206\u30c0\u30a4\u30b8\u30a7\u30b9\u30c8",
+        "key": "ityXbrdfCMI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "67a36e6d4fcf6595cc8a7c0a",
+        "published_at": "2023-03-29T09:00:34.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u4e88\u544a\u7de8",
+        "key": "GbdEbIQeuMw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "639f423c2f3b1700ba03e86a",
+        "published_at": "2022-12-18T13:00:07.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u7279\u5831",
+        "key": "DKHad8YOuxg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67a36b4c0d5b4b980a9fdb28",
+        "published_at": "2022-07-05T23:00:06.000Z"
+      }
+    ]
+  }
+}

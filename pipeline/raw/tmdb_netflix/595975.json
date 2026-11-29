@@ -1,0 +1,97 @@
+{
+  "tmdb_id": "595975",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 595975,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "La Belle Epoque - Making of : \"Nicolas Bedos\" [VF]",
+        "key": "6Y1je-dwkZk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "5dcda6b6cc277c0017e35454",
+        "published_at": "2019-11-14T13:25:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "La Belle \u00c9poque - Official Trailer - In Theatres Dec 13",
+        "key": "1fUovd1thLk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dd65e783faba00013f69cfa",
+        "published_at": "2019-11-07T20:42:17.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "La Belle Epoque - Making of : \"Fanny Ardant et Daniel Auteuil\" [VF]",
+        "key": "8N7X_J3HAJM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "5dc2837e99259c0018791bc2",
+        "published_at": "2019-11-05T08:55:24.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "La Belle Epoque - Making of : \"Doria Tillier et Guillaume Canet\" [VF]",
+        "key": "hHFURHRx8OY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "5dc283ada9b9a400131b79f4",
+        "published_at": "2019-11-05T08:55:06.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "La Belle Epoque - Bande Annonce [VF]",
+        "key": "j-J7dpDR06s",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d91c35c66a7c3000f8d1fb1",
+        "published_at": "2019-09-30T07:55:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LA BELLE \u00c9POQUE Trailer | TIFF 2019",
+        "key": "0j50LGau1Wk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5d62973a39a45d0014c062a1",
+        "published_at": "2019-08-23T23:01:49.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "La Belle Epoque - Teaser [VF]",
+        "key": "-k9gWdnYDyw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5ce6d6660e0a265256d5a1e8",
+        "published_at": "2019-05-21T13:12:46.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "204922",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 204922,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "BEFORE I GO TO SLEEP (US) Official Trailer",
+        "key": "Sx_BayaYx_0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "572174769251412e5b000f87",
+        "published_at": "2014-10-07T14:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Before I Go To Sleep - Teaser Trailer (US Version)",
+        "key": "hYAKCukpmM8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "572174d0c3a36811930018f5",
+        "published_at": "2014-08-19T20:09:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Before I Go To Sleep - Clip #1 - Nicole Kidman, Colin Firth, Mark Strong",
+        "key": "1f5b3JArmg4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5721756d925141202d00113c",
+        "published_at": "2014-08-19T11:55:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "BEFORE I GO TO SLEEP OFFICIAL TRAILER [AUSTRALIA] October 16",
+        "key": "L6ckwpaFbBM",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "572174de9251414242001a27",
+        "published_at": "2014-07-21T00:12:04.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "20367",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 20367,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bill Hader on Detour",
+        "key": "gxPg4ZdGc70",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "66cbbe3de59fcb2f4f749da9",
+        "published_at": "2024-08-25T19:43:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "Ne8zro4clBQ",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "5c86c22cc3a3687f84d3b673",
+        "published_at": "2018-11-09T14:59:40.000Z"
+      }
+    ]
+  }
+}

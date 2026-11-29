@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "479040",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 479040,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official International Trailer",
+        "key": "lpVEZN1YlUE",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "64b4617c0bb076014e4f4317",
+        "published_at": "2023-07-13T22:49:40.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "UK Trailer",
+        "key": "6jISB8YXBR8",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "63ce980be16e5a02c52a358c",
+        "published_at": "2018-02-26T12:55:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Good News",
+        "key": "1YFLf65gD_c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63ce97507f054000d9cd4b97",
+        "published_at": "2018-01-10T14:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "j3fL63AKrmU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5a24764cc3a3680b8a0cc7bf",
+        "published_at": "2017-11-30T20:08:33.000Z"
+      }
+    ]
+  }
+}

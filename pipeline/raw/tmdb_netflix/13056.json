@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "13056",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 13056,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Music Video Cutdown",
+        "key": "3EfDIJgiXVg",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Teaser",
+        "official": true,
+        "id": "6695d01aebcd5d7ded04c5ec",
+        "published_at": "2008-11-12T17:56:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer #1",
+        "key": "liABMxEvPAc",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec673c3a36854480023cb",
+        "published_at": "2008-11-12T17:23:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'Reborn' TV Spot",
+        "key": "zWpwZ9Pq_-I",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Teaser",
+        "official": true,
+        "id": "6695d026e67653c1441537dc",
+        "published_at": "2008-11-12T02:12:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser Trailer",
+        "key": "b7uRxTGycX8",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Teaser",
+        "official": true,
+        "id": "6695d000c0d3ae3f647b72ef",
+        "published_at": "2008-11-10T22:13:11.000Z"
+      }
+    ]
+  }
+}

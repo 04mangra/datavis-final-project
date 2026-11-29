@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "417859",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 417859,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Dance Fight - Extended Preview",
+        "key": "sttC3fAXsyE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "66b0388737c278d62abdbe52",
+        "published_at": "2024-08-03T16:00:56.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Ultimate Dance Battle - Extended Preview",
+        "key": "90vA2sfstRU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6335d151edeb43007a1f01a3",
+        "published_at": "2022-09-29T16:00:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "Znuq-daWfLE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "57ec385d9251416b58000c0e",
+        "published_at": "2011-06-24T18:05:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser Trailer",
+        "key": "JcxL43SircA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "57ec39619251416b8b000cea",
+        "published_at": "2011-03-05T00:43:22.000Z"
+      }
+    ]
+  }
+}

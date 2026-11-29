@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "500475",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 500475,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "SUPERFLY Clip - Everyone Loves A Hustler",
+        "key": "mrdUCMfkHAo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "60f5e26bf1759c005f31e81b",
+        "published_at": "2018-06-05T14:48:54.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "SUPERFLY Clip - Hug This",
+        "key": "G-YVau7pJUg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "60f5e250ad87f70073a9b858",
+        "published_at": "2018-06-04T01:28:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "SUPERFLY Clip - Casino",
+        "key": "mq4gwljQXYo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "60f5e2455545ca005c1ace83",
+        "published_at": "2018-06-04T01:28:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "SUPERFLY Clip - I Want Out",
+        "key": "c-beDOqi6qk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "60f5e25b42d8a5005e715a9e",
+        "published_at": "2018-06-03T23:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "SUPERFLY - Official Trailer (HD)",
+        "key": "MQIvV800Atk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "60f5e217f90b19002d1b67fb",
+        "published_at": "2018-05-04T15:59:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "SUPERFLY - Official Teaser Trailer (HD)",
+        "key": "aNvRdg1lR7c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "60f5e230e263bb002ef5cd0a",
+        "published_at": "2018-03-23T04:00:10.000Z"
+      }
+    ]
+  }
+}

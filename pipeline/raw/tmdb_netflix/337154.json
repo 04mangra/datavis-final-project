@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "337154",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 337154,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Meddler | Official Trailer HD (2016)",
+        "key": "Y2KtQz2bhLg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5bce02c5925141057400066a",
+        "published_at": "2016-03-04T16:01:46.000Z"
+      }
+    ]
+  }
+}

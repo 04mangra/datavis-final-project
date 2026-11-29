@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "754",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 754,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "3zebJ_NoduE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec656c3a3685448000589",
+        "published_at": "2013-04-30T03:43:22.000Z"
+      }
+    ]
+  }
+}

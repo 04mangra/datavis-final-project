@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "9387",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9387,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Real Reason They Hid The Original Ending | Conan the Barbarian (1982)",
+        "key": "C0InKT66920",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "6a6bec119e98ab420bcfc1b7",
+        "published_at": "2026-07-30T20:20:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Trailer",
+        "key": "mwLBes2Gr8E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "654bceacfd4f80013ceb21a3",
+        "published_at": "2023-11-08T17:27:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "40th Anniversary Spot",
+        "key": "ul_vP-H2u78",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "638399635e14e500862fbc20",
+        "published_at": "2022-11-11T16:31:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Conan the Barbarian 1982 Trailer | Arnold Schwarzenegger",
+        "key": "Nok-jOYn6Dg",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": false,
+        "id": "5938baa5c3a368788c006981",
+        "published_at": "2017-06-07T11:19:11.000Z"
+      }
+    ]
+  }
+}

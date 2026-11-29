@@ -1,0 +1,204 @@
+{
+  "tmdb_id": "507086",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 507086,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Quetzalcoatlus Attacks The Plane",
+        "key": "NJJN3lmKJHY",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "6939c1c446b19df2b41feff1",
+        "published_at": "2025-12-10T14:00:44.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Apex Predator",
+        "key": "eVoEh483th4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "661c4256498ef90164d7739a",
+        "published_at": "2024-02-26T14:00:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Put A Finger Down Challenge",
+        "key": "wo6Y-czXa5w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6315bb32ba131b007c55ab40",
+        "published_at": "2022-08-31T19:00:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bonus Clip | Dinosaur Design Concepts",
+        "key": "3YnyrArziY0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "62ffe6aab39e35007f671b20",
+        "published_at": "2022-08-17T16:46:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Dinosaur Rescue Mission Preview",
+        "key": "ioeRePJAQVA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62fbce95dfe31d008cf872ef",
+        "published_at": "2022-08-16T16:00:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Art Appreciation with Jeff Goldblum Bonus Feature",
+        "key": "r8GSgT0tN2Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "62f97587a313b8007cf42057",
+        "published_at": "2022-08-14T16:00:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Creature Workshop Tour Bonus Feature",
+        "key": "wskgifBNtXo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "62f7de83a313b80084e6bce0",
+        "published_at": "2022-08-13T16:00:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Family: A Look Back Bonus Feature",
+        "key": "Hb__zDKhbHk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "62f57d075b2f47007a76e2ae",
+        "published_at": "2022-08-10T17:59:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Exclusive Bonus Feature Clip",
+        "key": "1xFpOQQvYbw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": false,
+        "id": "62fa04079a6435009879c29c",
+        "published_at": "2022-08-10T16:23:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Extended Version",
+        "key": "O0fBhH8eSRI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "62f33cacdb72c0007fce39d8",
+        "published_at": "2022-08-09T17:06:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Do You Know Your Dinosaurs with the Colin Trevorrow and Isabella Sermon | \u2018Jurassic World Dominion\u2019",
+        "key": "A8yqG3kaUQI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "63d11fc4a410c812385c9878",
+        "published_at": "2022-06-10T21:07:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "End of an Era | Interview with Director Colin Trevorrow",
+        "key": "aRxo1N8yb0A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "655ddb64266778010c1fa131",
+        "published_at": "2022-06-06T21:24:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer 2",
+        "key": "DtQycgMD4HQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "626abd9e7d41aa00a6b0a689",
+        "published_at": "2022-04-28T15:00:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [4K]",
+        "key": "UtxAPXT4174",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "62055d650ce1bc004279c008",
+        "published_at": "2022-02-10T13:58:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Prologue [4K]",
+        "key": "585pQJRlnz0",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "619f72195e12000063c61919",
+        "published_at": "2021-11-24T21:01:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Extended Look Tease",
+        "key": "PuzRfhlk8mU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "60d9990466a7c3002f18b07a",
+        "published_at": "2021-06-21T16:00:23.000Z"
+      }
+    ]
+  }
+}

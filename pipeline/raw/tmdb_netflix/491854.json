@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "491854",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 491854,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "FOXTROT SIX - Official Trailer",
+        "key": "K6n3VPO1oGE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c10d1cd0e0a2638bc0f8711",
+        "published_at": "2018-12-04T10:00:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "FOXTROT SIX - Official Teaser 2",
+        "key": "TJdEmjNJRLs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5c70b6220e0a262c0f79af73",
+        "published_at": "2018-10-27T11:58:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Foxtrot Six - Official Teaser",
+        "key": "QvE-p_weGm4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5c70b615c3a3685a321182b1",
+        "published_at": "2018-08-08T07:00:08.000Z"
+      }
+    ]
+  }
+}

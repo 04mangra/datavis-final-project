@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "323675",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 323675,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ride Along 2 - Official Trailer #2 (HD)",
+        "key": "Eh0w35EiG_I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571c8a6892514151b1000d82",
+        "published_at": "2015-11-30T16:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ride Along 2 - Official Trailer (HD)",
+        "key": "iWfmmwdCHTg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571c8a3e925141342b0000cc",
+        "published_at": "2015-08-13T15:58:33.000Z"
+      }
+    ]
+  }
+}

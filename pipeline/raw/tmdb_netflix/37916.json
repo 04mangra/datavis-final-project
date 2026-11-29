@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "37916",
+  "video_languages": [
+    "en",
+    "it",
+    "null"
+  ],
+  "videos": {
+    "id": 37916,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Re-Release Trailer [Subtitled]",
+        "key": "3rz8zh7tBro",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "687633889fbb599aa6733145",
+        "published_at": "2025-01-14T17:50:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Swept Away (1974) ORIGINAL TRAILER [HD 1080p]",
+        "key": "LQeEBcHgrbk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "67239a1d974a676c6df37bdb",
+        "published_at": "2020-01-23T07:27:28.000Z"
+      }
+    ]
+  }
+}

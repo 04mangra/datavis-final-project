@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "714521",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 714521,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Big Ugly | Official Trailer (HD) | Vertical Entertainment",
+        "key": "AYZdyNo1GWM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ef4c4c754508d0034c40fc2",
+        "published_at": "2020-06-11T19:27:30.000Z"
+      }
+    ]
+  }
+}

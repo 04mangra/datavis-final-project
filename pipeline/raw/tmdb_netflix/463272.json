@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "463272",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 463272,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ophelia\u2019s Failed Assassination Attempt",
+        "key": "CHrCXjA9VCw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67f8346cd3ab7d7a8bad6a7c",
+        "published_at": "2025-04-10T19:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer #2",
+        "key": "__c_SVavGF4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "694b8ace0387d39733b1d862",
+        "published_at": "2018-08-28T10:00:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "-Qv6p6pTz5I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5bd2bc78c3a3687433005a04",
+        "published_at": "2018-04-05T07:00:36.000Z"
+      }
+    ]
+  }
+}

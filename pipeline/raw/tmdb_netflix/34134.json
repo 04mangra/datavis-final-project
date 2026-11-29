@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "34134",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 34134,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Barbie in A Mermaid Tale - Trailer",
+        "key": "hfYKJdIPvRA",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": false,
+        "id": "5f32799a8ed03f0035f1628c",
+        "published_at": "2013-11-29T05:13:24.000Z"
+      }
+    ]
+  }
+}

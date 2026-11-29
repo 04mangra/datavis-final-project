@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "860852",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 860852,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "30 Second TV Spot",
+        "key": "lW6EPj6kpEI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "63ce63c2e16e5a02c52a1e87",
+        "published_at": "2022-03-08T17:22:44.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "30 Second Social Spot",
+        "key": "LowgG7lAIaY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "63ce63d25bce9e00b66952a9",
+        "published_at": "2022-03-08T17:12:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Tyson's Run - \"If You Believe\" Lyric Video - Yolanda Adams",
+        "key": "cAE11ZY_OB8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "63ce639d3c4344009db98392",
+        "published_at": "2022-02-24T21:46:44.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Tyson's Run - Featurette",
+        "key": "wJpKLpYmsKk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "61f1aace9e458600d91eb48b",
+        "published_at": "2022-01-24T13:44:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "hEqSj5esw7k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63ce636f63536a00b7fae9f6",
+        "published_at": "2021-11-22T22:30:49.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "572",
+  "video_languages": [
+    "en",
+    "no",
+    "null"
+  ],
+  "videos": {
+    "id": 572,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Next Door (Naboer)",
+        "key": "4d0NHS0TUhA",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": false,
+        "id": "64b757a6f263ba00e23c0f87",
+        "published_at": "2020-04-11T09:34:28.000Z"
+      }
+    ]
+  }
+}

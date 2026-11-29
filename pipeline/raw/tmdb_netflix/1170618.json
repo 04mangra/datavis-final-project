@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "1170618",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1170618,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "LCazff4vj_s",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "651cadb174507d00e20fd3bc",
+        "published_at": "2023-10-03T19:00:00.000Z"
+      }
+    ]
+  }
+}

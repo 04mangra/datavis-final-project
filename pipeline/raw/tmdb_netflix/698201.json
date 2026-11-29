@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "698201",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 698201,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TOKYO REVENGERS - English PV \u3010Fuji TV Official\u3011",
+        "key": "UY_diXXl4UM",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "60f97a9d960331004725f0a3",
+        "published_at": "2021-07-01T00:00:06.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u5317\u6751\u5320\u6d77\u3001\u6749\u91ce\u9065\u4eae\u3068\u63e1\u624b\u3059\u308b\u3068\u30bf\u30a4\u30e0\u30ea\u30fc\u30d7\uff1f\u4eca\u7530\u7f8e\u685c\u3092\u6551\u3046\u305f\u3081\u904e\u53bb\u3078\uff01\u300c\u6771\u4eac\u30ea\u30d9\u30f3\u30b8\u30e3\u30fc\u30ba\u300d\u30ad\u30e3\u30e9\u30af\u30bf\u30fcPV\u7b2c2\u5f3e\u3000\u30bf\u30b1\u30df\u30c1\u00d7\u30ca\u30aa\u30c8ver.",
+        "key": "yL99k5YJZAc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "60b6ba4057d378004288aa52",
+        "published_at": "2021-06-01T22:00:18.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300e\u6771\u4eac\u30ea\u30d9\u30f3\u30b8\u30e3\u30fc\u30ba\u300f\u672c\u4e88\u544a 2021\u5e747\u67089\u65e5\uff08\u91d1\uff09\u516c\u958b",
+        "key": "pACrEIToG5Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63bb0e9ff8595800c84af543",
+        "published_at": "2021-04-20T22:06:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Tokyo Revengers Live-Action Teaser Trailer",
+        "key": "hnJHJqNIJ-4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6023e688dd2589003ebb4f4f",
+        "published_at": "2021-01-04T02:24:28.000Z"
+      }
+    ]
+  }
+}

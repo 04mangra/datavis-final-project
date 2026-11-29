@@ -1,0 +1,156 @@
+{
+  "tmdb_id": "454626",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 454626,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sonic always knows exactly what to do.",
+        "key": "UrPtjigztHc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6998d76d6e9eff2880a72dd5",
+        "published_at": "2026-02-20T17:58:51.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sonic Gets His First Pair of Red Shoes - Full Scene",
+        "key": "S7-Zn2T32rM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "681fdfb7bf6c2054817e7503",
+        "published_at": "2025-05-09T10:59:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Dr. Robotnik Tracks Down Sonic",
+        "key": "AhCKU7ySiUw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6744c1457b825e685b4ec857",
+        "published_at": "2024-11-23T13:59:47.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Super Charged Sonic vs Dr. Robotnik",
+        "key": "-8jLxzt8ZvU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65afb65e6af8f8010c975af8",
+        "published_at": "2024-01-13T13:59:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Top 18 Easter Eggs in Sonic The Hedgehog",
+        "key": "9jS5mMW4ebI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65afb69d39756100cb22c201",
+        "published_at": "2023-12-15T13:59:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Extended Preview",
+        "key": "RJ0V-5uj77E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "629c28497ad08c4e6710309a",
+        "published_at": "2020-04-01T15:00:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Drive",
+        "key": "hoRLCr5NG3Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5e344b714ca67600144f11d1",
+        "published_at": "2020-01-30T20:16:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Super",
+        "key": "t-mee176CNk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5e344b9c43250f0015bf8df7",
+        "published_at": "2020-01-30T20:16:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Big Game Spot",
+        "key": "hshTmTjI1Vs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5e343aa6ac8e6b0018c25fa5",
+        "published_at": "2020-01-30T14:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Classic",
+        "key": "MDgs6JRSJvg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5e318333326c1900121e540d",
+        "published_at": "2020-01-22T20:58:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "New Official Trailer",
+        "key": "szby7ZHLnkA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dcac05a6e44bf000fef48e7",
+        "published_at": "2019-11-12T10:54:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sonic the Hedgehog Trailer #1 (2019) | Movieclips Trailers",
+        "key": "SfEpqmdXhiU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6a10c92c114ed27e535e620d",
+        "published_at": "2019-04-30T13:26:42.000Z"
+      }
+    ]
+  }
+}

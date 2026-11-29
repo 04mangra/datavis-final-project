@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "821488",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 821488,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "In conversation with Queen of Glory, Nana Mensah & Kelley Robins Hicks",
+        "key": "hZtZk31PUwA",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "68b87eb255ff55b5e58cd90c",
+        "published_at": "2022-08-23T12:23:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "Q8Bq4M2IAII",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62b153143cd12c00932cd1eb",
+        "published_at": "2022-06-16T15:11:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "QUEEN OF GLORY Trailer | VIFF 2021",
+        "key": "3CIQrwWo6QY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "61ddd467a6fdaa001d9a9922",
+        "published_at": "2021-09-13T20:09:32.000Z"
+      }
+    ]
+  }
+}

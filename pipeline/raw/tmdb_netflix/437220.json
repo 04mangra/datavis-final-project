@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "437220",
+  "video_languages": [
+    "en",
+    "zh",
+    "null"
+  ],
+  "videos": {
+    "id": 437220,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Have a Nice Day Trailer #1 (2017) | Movieclips Indie",
+        "key": "sLjiPsX3pAw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5a2d4f6292514103291548da",
+        "published_at": "2017-12-08T22:04:24.000Z"
+      }
+    ]
+  }
+}

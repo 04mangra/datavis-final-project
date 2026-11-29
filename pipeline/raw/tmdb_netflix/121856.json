@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "121856",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 121856,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Final Trailer",
+        "key": "vzWVVla8WWA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58ba7eb5c3a368663001ad26",
+        "published_at": "2016-12-10T18:07:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sit-Down with Composer and Director",
+        "key": "LPcCzVJOvj0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "584b52ef92514133ad004592",
+        "published_at": "2016-12-09T21:26:54.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Science of the Animus",
+        "key": "f0jwSdE2u1Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "584088f8c3a36832d2001db5",
+        "published_at": "2016-11-30T14:00:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "4haJD6W136c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58ba7e4b925141607701d741",
+        "published_at": "2016-10-18T13:00:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Behind the Scenes Featurette",
+        "key": "qUtn5yHJRTk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5794cb57c3a3687709004079",
+        "published_at": "2016-06-13T21:30:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "xLBZ1_J1xvM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58ba7ec9c3a368666b01a395",
+        "published_at": "2016-05-13T03:46:37.000Z"
+      }
+    ]
+  }
+}

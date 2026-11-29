@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "125395",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 125395,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Associ\u00e9s contre le crime - Bande annonce",
+        "key": "ULHcPGSTV44",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec6ecc3a3685448008f81",
+        "published_at": "2012-06-25T14:50:11.000Z"
+      }
+    ]
+  }
+}

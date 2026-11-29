@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "153518",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 153518,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "CANNES Featurette",
+        "key": "bcOkwv8LJqA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "615738471c6329008419262d",
+        "published_at": "2016-05-11T05:41:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Featurette \"Birds vs Pigs\"",
+        "key": "2pw-K_5w9e4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "6157386381c7be0025dadf62",
+        "published_at": "2016-04-20T15:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Behind the Scenes Movie Broll",
+        "key": "cNnQNT2MR7Y",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Behind the Scenes",
+        "official": false,
+        "id": "6157387369eb90004200ee1e",
+        "published_at": "2016-04-17T16:33:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Theatrical Trailer #3",
+        "key": "Hksyh33N5dg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571ce3ca92514128eb0000a2",
+        "published_at": "2016-04-12T16:14:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official International Trailer",
+        "key": "Cmd2veJheYY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571ce3e592514128eb0000a6",
+        "published_at": "2016-03-02T00:43:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Theatrical Trailer",
+        "key": "QRmKa7vvct4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571ce39f92514151b10019fd",
+        "published_at": "2016-01-27T00:00:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer",
+        "key": "0qJzWrq7les",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571ce3369251414a87001a4c",
+        "published_at": "2015-09-23T15:00:11.000Z"
+      }
+    ]
+  }
+}

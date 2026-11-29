@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "316042",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 316042,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Hyena Road - OFFICIAL TRAILER 2",
+        "key": "168LvOIoUUw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5697760d92514154c9001d71",
+        "published_at": "2015-07-06T13:01:26.000Z"
+      }
+    ]
+  }
+}

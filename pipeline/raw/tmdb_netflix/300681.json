@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "300681",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 300681,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Replicas Teaser (4 of 4)",
+        "key": "8LmpqCZDJ2w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": false,
+        "id": "5c888f290e0a260cb1c071f6",
+        "published_at": "2018-12-21T22:26:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Replicas Teaser (3 of 4)",
+        "key": "QHyWfprFS-E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": false,
+        "id": "5c888f08c3a36864550a917f",
+        "published_at": "2018-12-21T22:25:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Replicas Teaser (2 of 4)",
+        "key": "JFde6BiryyQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": false,
+        "id": "5c888ee10e0a26042bc13ec4",
+        "published_at": "2018-12-21T22:25:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Replicas Teaser (1 of 4)",
+        "key": "WGFLKrVI2WU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": false,
+        "id": "5c888ebbc3a36824bf09c20d",
+        "published_at": "2018-12-21T22:24:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "REPLICAS OFFICIAL TRAILER Starring Keanu Reeves In Theaters January 11, 2019",
+        "key": "bKdpGHazAqs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c26bc2292514138dfbdac6a",
+        "published_at": "2018-11-19T18:21:31.000Z"
+      }
+    ]
+  }
+}

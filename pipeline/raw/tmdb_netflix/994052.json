@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "994052",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 994052,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "On location - Romance in Style - Hallmark Channel",
+        "key": "kBN12zsTs5g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "648b7ff3c2ff3d011cb7f943",
+        "published_at": "2022-08-12T17:38:51.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sneak Peek - Romance in Style - Hallmark Channel",
+        "key": "PkMi-yYwQjQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "648b7fc5076ce801258c7a1f",
+        "published_at": "2022-08-04T07:08:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Preview - Romance in Style - Hallmark Channel",
+        "key": "KIBFDMSr0Bw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "648b7fd5559d2200ff0f6b5c",
+        "published_at": "2022-07-29T19:32:41.000Z"
+      }
+    ]
+  }
+}

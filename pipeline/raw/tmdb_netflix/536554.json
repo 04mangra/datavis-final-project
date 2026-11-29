@@ -1,0 +1,180 @@
+{
+  "tmdb_id": "536554",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 536554,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Moment M3GAN Breaks Free",
+        "key": "OxP_ChlNUQ4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68a107101fda8e3b0e61bc46",
+        "published_at": "2025-08-16T19:00:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Feature",
+        "key": "NL5jsrTaUMA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6813906fc27a402ad7e81ee7",
+        "published_at": "2025-04-28T22:26:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Robot Duel: M3gan Vs. Bruce",
+        "key": "PCrVMIMPEMU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "671d4567b3d5cbb842f4485b",
+        "published_at": "2024-10-26T19:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"She'll Take Care of The Little Things\" - Extended Preview",
+        "key": "vS8en7g1QlE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65ff8a0160620a017c2bfc7b",
+        "published_at": "2024-03-08T17:00:59.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Will This Halloween Date Become A Trick Or A Treat? | Cinema Dates",
+        "key": "3XAFNYtkUWE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6597da3fd7a70a11c76ad5ee",
+        "published_at": "2023-10-26T17:02:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "My Universal Story: Katie Savill",
+        "key": "gHFC14dTqdo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "63fde2f09f1be700cd612aa7",
+        "published_at": "2023-02-28T03:05:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "My Universal Story: Whenua Key",
+        "key": "n7ToFz5hhJg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "63fde2e6c7176d00797fb168",
+        "published_at": "2023-02-28T03:04:40.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "She'll Never Run Out of Patience - Unrated Edition Extended Preview",
+        "key": "-Okr5Qp8rb4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63f975e857176f0081d574d5",
+        "published_at": "2023-02-24T16:59:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Unrated Edition Promo",
+        "key": "9zvgGSTZlOY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "63efeb57a24c5000d4e2c986",
+        "published_at": "2023-02-17T17:07:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "masters of horror",
+        "key": "Hj1vP05HGOg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "63b5c3d9af95900099ef5610",
+        "published_at": "2023-01-04T18:04:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "M3GAN is...",
+        "key": "7XxJJXOqkdY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "63b515a9a9117f0571a52f87",
+        "published_at": "2023-01-03T22:20:59.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "first look",
+        "key": "pv5zIIVla5g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "63ac8c8379a1c30082974757",
+        "published_at": "2022-12-27T17:00:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "official trailer 2",
+        "key": "OoDHM_A1axc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6390fb11a672540084c6a90e",
+        "published_at": "2022-12-07T15:59:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "official trailer",
+        "key": "BRb4U99OU80",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6345894e71ffdf007fb10ce5",
+        "published_at": "2022-10-11T14:59:33.000Z"
+      }
+    ]
+  }
+}

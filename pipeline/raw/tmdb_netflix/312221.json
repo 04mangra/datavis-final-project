@@ -1,0 +1,168 @@
+{
+  "tmdb_id": "312221",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 312221,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "CREED (2015) | Adonis And Bianca Dinner Date Scene | MGM",
+        "key": "rXUlxqoZLyw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63f914d425a536008362aa39",
+        "published_at": "2023-02-23T21:00:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "CREED (2015) | Adonis Meets Rocky | MGM",
+        "key": "h0XB4SC1hiA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63f64eb67dfda60085ac87e1",
+        "published_at": "2023-02-21T21:00:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "CREED (2015) | Juvenile Hall Fight Scene | MGM",
+        "key": "l5WZDg1YwWI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63f4bd3fa24c501370d4b7fe",
+        "published_at": "2023-02-20T21:00:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Creed | \"Your Turn\" Supercut | Warner Bros. Entertainment",
+        "key": "tQwkVBCODdg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "63f4bf44a24c501316f0c1bd",
+        "published_at": "2016-03-24T18:53:51.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Academy Conversations: Creed",
+        "key": "dT65ylnR82Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6804f5796e1a769e81ee1b74",
+        "published_at": "2016-01-13T18:36:54.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Now Playing TV Spot",
+        "key": "aaVvBYAUQlw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "63f4be94fbe36f00a1338300",
+        "published_at": "2015-11-27T17:58:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Last Breath",
+        "key": "iFT0dbUAVAQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "63f4bdb3524978008eff2f51",
+        "published_at": "2015-11-11T02:38:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot 3",
+        "key": "bqWrdfAtYvs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "63f4be38524978009e7976e0",
+        "published_at": "2015-11-02T23:10:57.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot 2",
+        "key": "cuGae0JXxZI",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "63f4be0fa24c501370d4b858",
+        "published_at": "2015-10-26T19:37:40.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Creed - \"Generations\" Featurette [HD]",
+        "key": "VPwkN7GTpKM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "63f4bd9dfbe36f00d4c6cac2",
+        "published_at": "2015-10-21T17:36:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot 1",
+        "key": "2QmgQ4xQcZ0",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "63f4bdde52497800dc4521ea",
+        "published_at": "2015-09-24T02:19:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "JQ9OhBYjTds",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5baac238c3a3683a9c00ea53",
+        "published_at": "2015-09-14T23:28:50.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "Uv554B7YHk4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58f20d09c3a3682e660089fb",
+        "published_at": "2015-06-30T23:30:19.000Z"
+      }
+    ]
+  }
+}

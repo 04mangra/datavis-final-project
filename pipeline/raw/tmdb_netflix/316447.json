@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "316447",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 316447,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bad Blood - Official Trailer - MarVista Entertainment",
+        "key": "s58ri5uoUVM",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b7a89a7c3a36860e603ccf6",
+        "published_at": "2016-01-19T18:47:19.000Z"
+      }
+    ]
+  }
+}

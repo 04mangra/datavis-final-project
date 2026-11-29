@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "399361",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 399361,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "Fo3yRLLrXQA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c0dc88ac3a36825150bd0d2",
+        "published_at": "2018-12-10T01:00:02.000Z"
+      }
+    ]
+  }
+}

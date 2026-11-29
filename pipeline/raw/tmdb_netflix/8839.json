@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "8839",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 8839,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Casper's Breakfast Gets Derailed! - Extended Preview",
+        "key": "2YMCaQmQsyI",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "68f0677ecd732d61c36c6816",
+        "published_at": "2025-10-08T16:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "30th Anniversary Trailer",
+        "key": "kRX7PPqbKaQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "688e1c033d2e6e8393de65d2",
+        "published_at": "2025-08-01T17:01:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Can I Keep You?\"",
+        "key": "33Ioa89EfNk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62be349fd64ac2007c52964f",
+        "published_at": "2020-10-17T13:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "1RM2TV4vDUY",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "633f7d191a3248007e8923ad",
+        "published_at": "2017-06-18T08:26:28.000Z"
+      }
+    ]
+  }
+}

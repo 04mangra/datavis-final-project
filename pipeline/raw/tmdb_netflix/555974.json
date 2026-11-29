@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "555974",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 555974,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Katie Holmes Has An Unexpected Visitor - Extended Preview",
+        "key": "-xjM1uPJVdw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "671d2f9f4be15469e70de95f",
+        "published_at": "2024-10-25T16:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "I'd Like to Go Now Extended Preview",
+        "key": "VDhcCPwzxHY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "634cd048a61de10090c7498a",
+        "published_at": "2022-10-16T14:00:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "ECPfXUW0zt8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5e5853fcc8113d001d838af6",
+        "published_at": "2020-02-11T17:59:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Canadian Spot",
+        "key": "eIS7ZI8IGRQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "685534332ac96369535d8ccf",
+        "published_at": "2020-02-06T15:21:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "uYV_4B4b7FI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "685534c683bc62991a1e23df",
+        "published_at": "2020-01-08T16:20:16.000Z"
+      }
+    ]
+  }
+}

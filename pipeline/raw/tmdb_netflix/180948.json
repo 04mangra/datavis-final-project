@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "180948",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 180948,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "KHpIunCno6Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f2dc45fdbf144003310f3eb",
+        "published_at": "2013-04-26T16:09:04.000Z"
+      }
+    ]
+  }
+}

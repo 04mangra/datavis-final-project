@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "974025",
+  "video_languages": [
+    "en",
+    "hi",
+    "null"
+  ],
+  "videos": {
+    "id": 974025,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Gumraah | Official Trailer | Aditya Roy Kapur, Mrunal Thakur | Netflix India",
+        "key": "lNzZqCb4ero",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "65cb39655be00e017cad01a7",
+        "published_at": "2023-06-04T05:30:00.000Z"
+      },
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Gumraah (Official Trailer) Aditya Roy Kapur, Mrunal Thakur | Vardhan Ketkar | Murad K, Bhushan Kumar",
+        "key": "E7APBBJG34E",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "647e56db0e29a22bdfecb235",
+        "published_at": "2023-03-23T07:17:59.000Z"
+      },
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "GUMRAAH (Teaser) Aditya Roy Kapur, Mrunal Thakur | Vardhan Ketkar | Murad Khetani | Bhushan Kumar",
+        "key": "bG9cMINXTTg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "647e56c20fb39800c1294ebc",
+        "published_at": "2023-03-08T09:30:10.000Z"
+      }
+    ]
+  }
+}

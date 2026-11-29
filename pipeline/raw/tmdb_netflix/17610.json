@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "17610",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 17610,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Zed Tries His Best to Impress Maya (Scene)",
+        "key": "63Vm5zn32e8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67f4236d0f20f9c45cada4eb",
+        "published_at": "2025-04-04T22:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "4H_Eepvg3aU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec67cc3a3685448002d2c",
+        "published_at": "2009-06-10T18:19:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Super Bowl Spot",
+        "key": "r_DtiaqMxi0",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "5eadd01d24f2ce001ce2f2a1",
+        "published_at": "2009-02-01T20:34:44.000Z"
+      }
+    ]
+  }
+}

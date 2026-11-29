@@ -1,0 +1,108 @@
+{
+  "tmdb_id": "523781",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 523781,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Words on Bathroom Walls | Official Digital Spot Secret  | August 21",
+        "key": "mnQtRG60fuM",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "5fb466f89b6e47003cab92a7",
+        "published_at": "2020-08-13T19:11:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Words on Bathroom Walls  | Official Digital Spot Stay | August 21",
+        "key": "OCFX12hLjNI",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "5fb467e4eb64f1003f787cbd",
+        "published_at": "2020-08-13T19:09:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Words on Bathroom Walls - Push My Luck Digital Spot - August 21",
+        "key": "5IBge_TMcFc",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "5fb467f70d5d85004041c929",
+        "published_at": "2020-08-13T18:02:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Words on Bathroom Walls | Official Digital Spot Love | August 21",
+        "key": "vbwq8sxxnEw",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "5fb46807a22d3e003e0a099d",
+        "published_at": "2020-08-11T00:57:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Words on Bathroom Walls  |  Official Digital Spot \"First\"  |  August 21",
+        "key": "eUsY7Zk4rUE",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "5fb466b6e24e3a0040ece5e0",
+        "published_at": "2020-08-04T19:09:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Words on Bathroom Walls  | Official Digital Spot Trust  |  This Summer",
+        "key": "eYkz7bhp3Kc",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "5fb466c0735205003f1a095d",
+        "published_at": "2020-07-28T19:16:57.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Words On Bathroom Walls  | Official Digital Spot This Is Adam  |  This Summer",
+        "key": "trXSQ8qQUes",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "5fb466ee9ca759004252e44c",
+        "published_at": "2020-07-22T17:18:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Words on Bathroom Walls | Official Trailer  | This Summer",
+        "key": "4E1-RnpOe8Q",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f0f1df15c071b003476dda5",
+        "published_at": "2020-07-15T14:06:21.000Z"
+      }
+    ]
+  }
+}

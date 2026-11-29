@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "598331",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 598331,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Axehammer",
+        "key": "W0wd2kvZLoI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "63140922564ec7007a8eb85e",
+        "published_at": "2022-09-02T15:59:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ramarilla",
+        "key": "7x3mAL2xzxw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6311357f3a340b007eef09d1",
+        "published_at": "2022-09-01T18:59:50.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Denise",
+        "key": "_mvCH-Q6eM4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6311357bd7a70a007b213665",
+        "published_at": "2022-09-01T15:59:54.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Tentacular",
+        "key": "qfoem8w1zs8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6311357660620a007e62fc00",
+        "published_at": "2022-08-31T15:59:51.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Steve the Stupendous",
+        "key": "mUsfFAXQM7o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6311356f1511aa0080d772e0",
+        "published_at": "2022-08-30T15:59:51.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "hrkGNaYOv5k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5e56e730a6d93100125bb5df",
+        "published_at": "2020-02-26T14:00:13.000Z"
+      }
+    ]
+  }
+}

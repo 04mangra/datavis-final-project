@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "983526",
+  "video_languages": [
+    "en",
+    "no",
+    "null"
+  ],
+  "videos": {
+    "id": 983526,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "cKQxHfug6BU",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "63f742b369c70f00dca74469",
+        "published_at": "2023-02-14T23:47:56.000Z"
+      },
+      {
+        "iso_639_1": "no",
+        "iso_3166_1": "NO",
+        "name": "Leave | P\u00e5 kino 28. oktober",
+        "key": "vcUwCreY8hg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "64569c22fe077a011c24ef99",
+        "published_at": "2022-10-10T08:08:29.000Z"
+      },
+      {
+        "iso_639_1": "no",
+        "iso_3166_1": "NO",
+        "name": "Leave | P\u00e5 kino 28. oktober",
+        "key": "jnzEdn4M0vE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64569c06fe077a00ff933490",
+        "published_at": "2022-10-10T06:21:43.000Z"
+      }
+    ]
+  }
+}

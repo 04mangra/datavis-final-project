@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "1046232",
+  "video_languages": [
+    "en",
+    "id",
+    "null"
+  ],
+  "videos": {
+    "id": 1046232,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Awwe Ngaku-ngaku Punya Kobra Albino! | Cek Toko Sebelah 2 | Clip",
+        "key": "jJqTA4zlkmE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a41cf5d13bae4c06e191d8b",
+        "published_at": "2023-05-01T06:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "CEK TOKO SEBELAH 2 - Official Trailer",
+        "key": "lq5HdGdvVm4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "637ffd01e8131d0096842085",
+        "published_at": "2022-11-22T09:37:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "CEK TOKO SEBELAH 2 - Official Teaser",
+        "key": "L3L4e1HM3xw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "63716fbb798e0600dc369984",
+        "published_at": "2022-11-09T11:26:52.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "tmdb_id": "975533",
+  "video_languages": [
+    "en",
+    "hi",
+    "null"
+  ],
+  "videos": {
+    "id": 975533,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The cast of The Archies Take The Archies Trivia Test [Subtitled]",
+        "key": "wwMExBu2I6c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "655004992866fa108b6e3ade",
+        "published_at": "2023-11-11T21:10:00.000Z"
+      },
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Official Trailer",
+        "key": "Xgm3d_whwH4",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "654d5b89d4653700ab9496c7",
+        "published_at": "2023-11-09T05:30:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Archies | Official Trailer | Netflix",
+        "key": "07zwmOypaV8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "656871bfa44d0900ecbf3ff9",
+        "published_at": "2023-11-09T05:30:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Welcome To The World Of Archies",
+        "key": "NN71kSL7uEM",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "648e4a3726346200ca1a226b",
+        "published_at": "2023-06-17T21:20:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Cast Announcement",
+        "key": "_x5BvWZavQ8",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "627f93a0cee4810050279339",
+        "published_at": "2022-05-14T04:30:06.000Z"
+      }
+    ]
+  }
+}

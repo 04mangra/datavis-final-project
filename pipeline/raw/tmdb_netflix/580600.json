@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "580600",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 580600,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "s9vLsTwOW-Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f3682ae33ad8f0037a8cfe4",
+        "published_at": "2020-08-07T01:28:09.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "TERRA WILLY - Teaser VF",
+        "key": "B8wbIsEYJrA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5c9e7f3a0e0a265980f6f530",
+        "published_at": "2019-03-29T16:47:09.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "TERRA WILLY, plan\u00e8te inconnue - Bande Annonce VF",
+        "key": "59ugL59L4NU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c5ebeefc3a3683cc68dcb77",
+        "published_at": "2019-02-08T14:00:00.000Z"
+      }
+    ]
+  }
+}

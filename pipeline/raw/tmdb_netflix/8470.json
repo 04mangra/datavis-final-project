@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "8470",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 8470,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Take My Heart",
+        "key": "IOB2fvQPpck",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6849ab952479c24073293a47",
+        "published_at": "2025-06-09T14:15:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Hospital is Under New Management",
+        "key": "xrt8a7OwSUY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67bf2a9cd49b2f5d573d6281",
+        "published_at": "2025-02-24T15:45:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "-29JK-UA4E0",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "67bf2b6b39cb7820d0efb2e9",
+        "published_at": "2014-08-06T20:19:53.000Z"
+      }
+    ]
+  }
+}

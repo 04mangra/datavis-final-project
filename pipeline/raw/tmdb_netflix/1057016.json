@@ -1,0 +1,97 @@
+{
+  "tmdb_id": "1057016",
+  "video_languages": [
+    "en",
+    "id",
+    "null"
+  ],
+  "videos": {
+    "id": 1057016,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TRAILER LOVE - JALAN YANG JAUH JANGAN LUPA PULANG | SEDANG TAYANG DI BISOKOP",
+        "key": "2PBkAYzhb0E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "67a584264dc052ba5585dac0",
+        "published_at": "2023-02-09T05:04:29.000Z"
+      },
+      {
+        "iso_639_1": "id",
+        "iso_3166_1": "ID",
+        "name": "Official Final Trailer",
+        "key": "e4bgx2LM1ik",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "6510b61be8d0b400adbcca48",
+        "published_at": "2023-01-24T05:00:07.000Z"
+      },
+      {
+        "iso_639_1": "id",
+        "iso_3166_1": "ID",
+        "name": "Official Trailer",
+        "key": "RX_F6AoQphc",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "6510b631e1faed013a0b3244",
+        "published_at": "2023-01-13T12:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "OFFICIAL TEASER JALAN YANG JAUH JANGAN LUPA PULANG | TAYANG DI BIOSKOP 2 FEBRUARI 2023",
+        "key": "cm3z9o_8yFk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": false,
+        "id": "67a5847cf1d04fe5ea300152",
+        "published_at": "2022-12-29T03:00:13.000Z"
+      },
+      {
+        "iso_639_1": "id",
+        "iso_3166_1": "ID",
+        "name": "Official Teaser",
+        "key": "WfkwQbDZE_I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6510b615e8d0b400adbcca46",
+        "published_at": "2022-12-28T11:00:11.000Z"
+      },
+      {
+        "iso_639_1": "id",
+        "iso_3166_1": "ID",
+        "name": "Official First Look",
+        "key": "_fO-IK6REm4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6510b5ffa3e4ba00abef812e",
+        "published_at": "2022-12-09T10:00:09.000Z"
+      },
+      {
+        "iso_639_1": "id",
+        "iso_3166_1": "ID",
+        "name": "And the Story Began",
+        "key": "h4wRk7Ht4NI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6510b6083a4a1200ff4f1d89",
+        "published_at": "2022-11-07T08:00:27.000Z"
+      }
+    ]
+  }
+}

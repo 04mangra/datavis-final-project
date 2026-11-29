@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "9602",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9602,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Paramount Movies Trailer",
+        "key": "ZDme5Y5E-bI",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "5fe1e93cf3b49a003f901697",
+        "published_at": "2020-12-01T16:59:47.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sanitation Duties Clip",
+        "key": "6-v-ie4M0yQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5ac24309925141271201eb66",
+        "published_at": "2016-02-22T01:28:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Basketball Clip",
+        "key": "dh2weY3zYN8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5ac2428a0e0a260c4a020e58",
+        "published_at": "2016-01-22T18:23:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Armed Robbery Clip",
+        "key": "9bATb97kSbE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5ac24368c3a3682d3501e791",
+        "published_at": "2016-01-22T18:23:09.000Z"
+      }
+    ]
+  }
+}

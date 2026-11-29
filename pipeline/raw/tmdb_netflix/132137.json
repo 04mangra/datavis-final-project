@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "132137",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 132137,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "MiH-ZT91XIw",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "65ff3c437f6c8d01306c4060",
+        "published_at": "2012-07-25T20:52:13.000Z"
+      }
+    ]
+  }
+}

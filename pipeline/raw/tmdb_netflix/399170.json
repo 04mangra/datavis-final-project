@@ -1,0 +1,228 @@
+{
+  "tmdb_id": "399170",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 399170,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LOGAN LUCKY - Joe Bang - TV Spot",
+        "key": "DY_shnjQtMs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6778b4d55ac1bd826166a8f1",
+        "published_at": "2019-07-08T16:12:54.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LOGAN LUCKY - Highlights - UK Premiere",
+        "key": "pWFE7-D24eA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6778b43a5ac1bd826166a8d7",
+        "published_at": "2017-08-22T16:27:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LOGAN LUCKY - Daniel Craig TV Spot - From dir. Steven Soderbergh",
+        "key": "sSDWQYR0o1s",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6778b4c4f6bc9716e8723f5a",
+        "published_at": "2017-08-21T09:28:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LOGAN LUCKY - 10\" Spot - Starring: Channing Tatum, Adam Driver and Daniel Craig",
+        "key": "e89wOSsAPRk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6778b48b8fd6f5109d726b87",
+        "published_at": "2017-08-21T09:25:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Logan Lucky 'Slick' - Now Playing!",
+        "key": "GuGVq0zrQVA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6778b54f82cce15a7674c2a6",
+        "published_at": "2017-08-18T14:32:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Logan Lucky 'Fun Review' - Now Playing!",
+        "key": "75Ls4ydY-UA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6778b560f6bc9716e8723f76",
+        "published_at": "2017-08-18T14:24:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LOGAN LUCKY | \"Team\" TV Spot",
+        "key": "oKIzCCR14eM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6778b3f455d4b38f9366afb5",
+        "published_at": "2017-08-14T18:12:40.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LOGAN LUCKY | \"Life Of Crime\" TV Spot",
+        "key": "oiRu_LMoAFc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6778b418f6bc9716e8723f32",
+        "published_at": "2017-08-14T18:12:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LOGAN LUCKY | 'Famous\" TV Spot",
+        "key": "g48CQqXo-bc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6778b40e321a3a166a74b6c3",
+        "published_at": "2017-08-14T18:11:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LOGAN LUCKY - Channing Tatum TV Spot - From director Steven Soderbergh",
+        "key": "dpV1dsPxcBE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6778b47d5ac1bd826166a8eb",
+        "published_at": "2017-08-14T11:32:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LOGAN LUCKY - TV Spot - Starring Daniel Craig as Joe Bang",
+        "key": "5692qathI3k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6778b471f6bc9716e8723f4a",
+        "published_at": "2017-08-14T11:31:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LOGAN LUCKY - 60\" Trailer - Starring: Channing Tatum, Seth MacFarlane, Daniel Craig",
+        "key": "ti46sNeNkBU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6778b460c11ee61dd874c898",
+        "published_at": "2017-07-25T09:24:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LOGAN LUCKY | \"America\" TV Spot",
+        "key": "UTV6BOFZw9g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6778b403c11ee61dd874c87f",
+        "published_at": "2017-07-25T03:08:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LOGAN LUCKY | Pro Con Scene",
+        "key": "Wtb2Ef1Yz-I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "596eba6fc3a3686b04002a05",
+        "published_at": "2017-07-07T12:38:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LOGAN LUCKY | \"Just Fired\" TV Spot",
+        "key": "baxJMkXeddY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "596ebaefc3a3686b5a00e841",
+        "published_at": "2017-06-30T19:00:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LOGAN LUCKY | \"Cast\" TV Spot",
+        "key": "zrCvPJ4g8fg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "596ebad7925141607b00e3af",
+        "published_at": "2017-06-30T19:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LOGAN LUCKY \u2013 UK Trailer \u2013 Starring: Channing Tatum, Adam Driver & Daniel Craig",
+        "key": "kJdWjUCTDAg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "66bcf08b6c209960b6e11646",
+        "published_at": "2017-06-29T09:03:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LOGAN LUCKY | Official HD Trailer",
+        "key": "aPzvKH8AVf0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b8f47c892514173af00586f",
+        "published_at": "2017-05-28T21:44:03.000Z"
+      }
+    ]
+  }
+}

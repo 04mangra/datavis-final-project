@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "38579",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 38579,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Marmaduke - In Theaters June 4! | Official Trailer (HD)  | 20th Century FOX",
+        "key": "AXXzwy7lDtI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec69ac3a368544800485e",
+        "published_at": "2010-03-26T19:40:54.000Z"
+      }
+    ]
+  }
+}

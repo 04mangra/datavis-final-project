@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "11152",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 11152,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Ruins - Trailer",
+        "key": "cyglpQU5sJ0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec66ec3a3685448001e18",
+        "published_at": "2012-05-14T19:57:46.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "619930",
+  "video_languages": [
+    "en",
+    "no",
+    "null"
+  ],
+  "videos": {
+    "id": 619930,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kampen om Narvik | Official trailer | NFkino",
+        "key": "mr46Twz-BII",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "63c845bdc5c1ef00825b25a1",
+        "published_at": "2022-12-19T14:23:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kampen om Narvik | TRAILER | P\u00e5 kino 25.desember",
+        "key": "aF2G_3jGkiM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "634f5e55596a91009191d1a3",
+        "published_at": "2022-10-18T08:51:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kampen om Narvik | Kommer p\u00e5 kino",
+        "key": "EXl7aVH4IOM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "634f5e8b880c920090099256",
+        "published_at": "2022-01-17T10:30:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "KAMPEN OM NARVIK | TEASER",
+        "key": "noOXF9_V2Rc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "62b9aa59356a710051c9738b",
+        "published_at": "2021-04-09T06:16:30.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "tmdb_id": "1082058",
+  "video_languages": [
+    "en",
+    "id",
+    "null"
+  ],
+  "videos": {
+    "id": 1082058,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Exclusive Pre Release Trailer - Suzzanna Malam Jumat Kliwon",
+        "key": "_vHlSlQ5QOY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "67522a9c802bad16091a9da8",
+        "published_at": "2023-07-27T14:55:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "EXCLUSIVE CLIP FILM SUZZANNA MALAM JUMAT KLIWON | DI BIOSKOP 3.8.23",
+        "key": "EIW0AFubSv8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67522abb802bad16091a9dc2",
+        "published_at": "2023-07-13T14:56:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Theatrical Trailer - Suzzanna Malam Jumat Kliwon | Luna Maya dan Megantara,di Bioskop 3.8.23",
+        "key": "7HpkNw-eYh0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "67522a8cfa107dc4ed404203",
+        "published_at": "2023-07-06T15:26:41.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer Extended and Uncut - Suzzanna Malam Jumat Kliwon | Nantikan di bioskop 3.8.23",
+        "key": "W3OiJi8UyUk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6496a6c5955c6501444d3b2c",
+        "published_at": "2023-06-22T14:58:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer - Suzzanna Malam Jumat Kliwon | Tayang Di Bioskop 2023",
+        "key": "arzxhCdn4PM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "64664121a5046e0189404720",
+        "published_at": "2023-05-18T15:00:05.000Z"
+      }
+    ]
+  }
+}

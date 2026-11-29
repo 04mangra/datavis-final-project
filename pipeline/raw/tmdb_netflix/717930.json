@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "717930",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 717930,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Gerard Butler is in Hostile Territory - Extended Preview",
+        "key": "6e0AyAuZOwA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "66db33680f4bcfdf56354bc9",
+        "published_at": "2024-09-06T16:00:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\u201cI Should\u2019ve Told You the Truth Earlier!\u201d Extended Preview",
+        "key": "VlJ-uGKbnuE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64b858891d5386011eac751a",
+        "published_at": "2023-07-19T16:00:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Yours to Own Promo",
+        "key": "WrAnd6AMfH0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "64ad8e4c66a0d3011d7cfd2b",
+        "published_at": "2023-07-11T13:00:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Watch at Home Now",
+        "key": "Xe57KV2OyM4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "648c4fffc3c89100cad96b23",
+        "published_at": "2023-06-15T13:00:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "WHs6z9RPGtA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "642c5dbdc044290236cccc67",
+        "published_at": "2023-04-04T14:36:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Canadian Trailer",
+        "key": "IBh9c2WFFz0",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "646581ec006b010126f45cd0",
+        "published_at": "2023-04-04T13:47:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser Trailer",
+        "key": "bRPxeMUqAKc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63ee3e391b7294008e171cc3",
+        "published_at": "2023-02-15T19:23:45.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "602147",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 602147,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Inheritance | Official Trailer (HD) | Vertical Entertainment",
+        "key": "3q7JOLZxjqY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ea8cf062d1e40001d841b51",
+        "published_at": "2020-03-19T21:58:02.000Z"
+      }
+    ]
+  }
+}

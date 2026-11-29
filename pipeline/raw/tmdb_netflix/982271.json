@@ -1,0 +1,180 @@
+{
+  "tmdb_id": "982271",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 982271,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Everything is Sexier in Italy",
+        "key": "ItdISaWorR8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "64a594b3158c8500e24abc7a",
+        "published_at": "2023-07-05T15:59:47.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "True Friendship",
+        "key": "wAidqemNDF8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "64a5086d8c44b9014e3b647c",
+        "published_at": "2023-07-03T15:59:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Trip of a Lifetime Extended Preview",
+        "key": "4m_ngtgxsM0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64a46c311bf26601431b4815",
+        "published_at": "2023-06-30T16:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Yours to Own Promo",
+        "key": "_BUUouJMAeU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "649a4a79d35dea012c16b525",
+        "published_at": "2023-06-22T13:00:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Fun and Fabulous Costumes of Book Club: The Next Chapter with Joe Zee | Dressed | Ep 7",
+        "key": "Tmzo7g_X9w0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "648d89bc2f8d09011d23b595",
+        "published_at": "2023-05-30T18:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Make Mini Pizzas \"Pizzettes\" Inspired By Book Club: The Next Chapter | Focus Foodie | Ep 8",
+        "key": "up4cc2rCUxE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "646f566e1130bd01ee72831f",
+        "published_at": "2023-05-22T19:00:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jane Fonda, Candice Bergen and Mary Steenburgen Tell Us Their First Celebrity Crushes | Five Firsts",
+        "key": "oczHblnstY4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "646f5709894ed600a67c8aa7",
+        "published_at": "2023-05-15T17:31:40.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"What Bring You To Venice\" Official Clip",
+        "key": "g1Vo0qTDz9s",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "646f571f17c443013608a2ef",
+        "published_at": "2023-05-13T00:00:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"This Needed To Happen\" Official Clip",
+        "key": "srmFMsSlD1k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "645cfbe2fe077a5cabd27bb4",
+        "published_at": "2023-05-10T00:00:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Find Out Why Rome Is the Perfect Backdrop for Book Club: The Next Chapter | Reel Destinations",
+        "key": "HFcu9nbaIQs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "645cfbf03fe1600172266dff",
+        "published_at": "2023-05-08T19:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Do You Hear That\" Official Clip",
+        "key": "48dWgZLFawU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6457843b1b70ae01260b7e17",
+        "published_at": "2023-05-03T00:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Statues\" Official Clip",
+        "key": "BDuIpcYQypE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64578449fe077a00e4400d0b",
+        "published_at": "2023-05-02T00:00:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "i9k213d5FU0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6457842d6aa8e000ff5a4420",
+        "published_at": "2023-04-12T15:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer",
+        "key": "U8aHKAeRJRQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63a10f3bcffeed007d81c45a",
+        "published_at": "2022-12-19T13:23:56.000Z"
+      }
+    ]
+  }
+}

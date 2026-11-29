@@ -1,0 +1,120 @@
+{
+  "tmdb_id": "29161",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 29161,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Phenomena (1985) US Theatrical Trailer | DISCAPE Film Database",
+        "key": "MyUOj6DNw5s",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6a852bffa271ee53270b86a9",
+        "published_at": "2026-08-18T10:56:40.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Phenomena (1985) US TV Spot | DISCAPE Film Database",
+        "key": "NP5KXuFTA1Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6a852c92d0967a27ee9a4448",
+        "published_at": "2026-08-18T10:56:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Creepers Aka Phenomena (1985) Original Trailer [HD]",
+        "key": "UhZKLZDS3sg",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "660df55ba885870162e6d2e8",
+        "published_at": "2023-09-21T11:02:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "US Original Theatrical Trailer",
+        "key": "Rl6qEjMoRGk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6490713542bf0100c7fcae73",
+        "published_at": "2020-08-13T17:48:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Phenomena (1985) - Dario Argento | opening scene",
+        "key": "nl6B28Ttwgs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "646282a30f365500fcdf62a1",
+        "published_at": "2020-02-16T10:25:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Trailer [Subtitled]",
+        "key": "FzvVKzrRT1k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6490703442bf0100e49fe4a5",
+        "published_at": "2017-06-08T13:54:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Arrow Video Story",
+        "key": "JJ7IKGq-bIA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6490706cc2ff3d00ffbcc915",
+        "published_at": "2017-05-12T09:27:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Trailer",
+        "key": "upUJetCHYFc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5d4e3e017c6de32abca53e08",
+        "published_at": "2017-05-11T10:29:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Phenomena - 1985 - \"Valley\" by Bill Wyman & Terry Taylor",
+        "key": "cHqr6ZwbWoI",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Clip",
+        "official": false,
+        "id": "646280b3ef8b3200e3ae3b0b",
+        "published_at": "2016-04-28T12:38:10.000Z"
+      }
+    ]
+  }
+}

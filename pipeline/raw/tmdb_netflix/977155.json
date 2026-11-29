@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "977155",
+  "video_languages": [
+    "en",
+    "ko",
+    "null"
+  ],
+  "videos": {
+    "id": 977155,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Marui Video  - English and Indonesian Subtitles",
+        "key": "Wc77WAQuNsY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "644d82a4d4d50902fbf920c8",
+        "published_at": "2023-03-31T09:13:40.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "[\ub9c8\ub8e8\uc774 \ube44\ub514\uc624] \ubb34\uc0ad\uc81c CCTV \uc601\uc0c1",
+        "key": "VMjFXzxqbTQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "644d82122811a10a605193e0",
+        "published_at": "2023-02-08T02:53:36.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "\u203b\uc8fc\uc758\u203b \uc808\ub300 \uacf5\uac1c\ub3fc\uc120 \uc548 \ub418\ub294 \uc601\uc0c1 \ub2e8\ub3c5 \uc785\uc218;;; [\ub9c8\ub8e8\uc774 \ube44\ub514\uc624] \ub7f0\uce6d \uc601\uc0c1 \ucd5c\ucd08 \uacf5\uac1c",
+        "key": "nrwnO4xW1fo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "644d81e9ca83540507e268b1",
+        "published_at": "2023-01-11T09:00:32.000Z"
+      }
+    ]
+  }
+}

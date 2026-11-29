@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "73723",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 73723,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ted Finds Out The Shocking Truth Extended Preview",
+        "key": "_P78cUUk7Is",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65d38c8fe04d8a017c995966",
+        "published_at": "2024-02-19T17:00:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Dr. Seuss' the Lorax (2012) - Unless Scene",
+        "key": "gV6Y3OwR2n0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "64593117fe077a017336b76f",
+        "published_at": "2018-07-18T19:49:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "10 Minute Preview",
+        "key": "G0U1pvbrHDU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a25b2e94e14514106fd3832",
+        "published_at": "2012-08-07T20:17:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Let It Grow\" Sing-Along",
+        "key": "Itm7EGO9GFY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6a25b5df95ba316cf2a57482",
+        "published_at": "2012-07-24T20:37:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Dr. Seuss' The Lorax - Official Trailer [HD]",
+        "key": "XbGnmKPSq9k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "627427c75a7884009de7bf72",
+        "published_at": "2012-04-24T13:59:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The New Gas Saving, 35MPG 2013 Mazda CX-5 SUV Stars in A Dr Suess -The Lorax Commercial",
+        "key": "DKKA3M-2sJc",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Featurette",
+        "official": false,
+        "id": "64593153fe077a01398ce8aa",
+        "published_at": "2012-02-20T21:44:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Theatrical Trailer",
+        "key": "dNMBVVdrMKo",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dcab807470ead00139a620a",
+        "published_at": "2011-12-08T17:47:36.000Z"
+      }
+    ]
+  }
+}

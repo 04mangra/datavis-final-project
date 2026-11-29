@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "146304",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 146304,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Best Man Holiday Official Trailer #1 (2013) - Taye Diggs Movie HD",
+        "key": "k6iNiJivOOQ",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "5f7bc1883429ff0036c373c7",
+        "published_at": "2013-07-10T17:07:26.000Z"
+      }
+    ]
+  }
+}

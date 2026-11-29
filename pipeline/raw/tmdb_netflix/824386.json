@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "824386",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 824386,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer 2",
+        "key": "1oY3zS8b1gw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6314c423d40d4c00822ea69a",
+        "published_at": "2022-01-25T12:31:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "Yt9IoZoHLYQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6314c40be63571007de06e52",
+        "published_at": "2020-05-29T12:07:05.000Z"
+      }
+    ]
+  }
+}

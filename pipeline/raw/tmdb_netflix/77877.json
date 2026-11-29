@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "77877",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 77877,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Lucky One - Trailer",
+        "key": "t2LI5OOifsQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58f93e299251414c9e000558",
+        "published_at": "2016-05-05T01:41:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Lucky One - TV Spot 13",
+        "key": "mStRh_S7unk",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "58f93f8f92514158920000c2",
+        "published_at": "2012-04-20T17:11:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Lucky One - TV Spot 8",
+        "key": "OpRTBgz-KgY",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "58f93f55925141588100008f",
+        "published_at": "2012-04-09T21:33:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Lucky One - Chemistry Featurette",
+        "key": "XApAGjL5lTk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "58f93f36c3a3687c7300004c",
+        "published_at": "2012-04-06T16:54:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Lucky One - TV Spot 1",
+        "key": "CnUQL-kvl2g",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "58f93ee2c3a3687c73000018",
+        "published_at": "2012-03-17T06:59:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Lucky One - TV Spot 2",
+        "key": "61iLn8T1ne8",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "58f93f039251415881000048",
+        "published_at": "2012-03-17T01:29:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Lucky One - Trailer 1 (HD)",
+        "key": "gJAMYJkA2Uc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58f93e94c3a3686d79000522",
+        "published_at": "2011-12-08T19:27:04.000Z"
+      }
+    ]
+  }
+}

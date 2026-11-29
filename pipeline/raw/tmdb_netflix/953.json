@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "953",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 953,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Lost In The Jungle - Extended Preview",
+        "key": "NI6visYQWpA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69bf0b6dac57d8589aa24c65",
+        "published_at": "2026-02-18T18:00:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Swimming Back to New York Extended Preview",
+        "key": "GQmFDiG__I4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64fff6956a222701372d20d9",
+        "published_at": "2023-09-11T14:00:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Madagascar (2005) - Caught in Grand Central Station Scene (1/10) | Movieclips",
+        "key": "kPE7ZCGjw4o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "64a8e10566a0d30100d861cd",
+        "published_at": "2018-11-12T19:00:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "dm-eiFVtRws",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6331f9cb2a210c007fd22e60",
+        "published_at": "2012-11-19T18:16:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "fq5zU9T_Hl4",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "64e33d4c371097011c551dab",
+        "published_at": "2010-12-07T17:52:12.000Z"
+      }
+    ]
+  }
+}

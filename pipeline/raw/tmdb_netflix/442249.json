@@ -1,0 +1,132 @@
+{
+  "tmdb_id": "442249",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 442249,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Death Party",
+        "key": "MGbzVGmeUuE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "664e3dfd6f62ede9aafd17ff",
+        "published_at": "2024-05-18T19:00:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Escalation",
+        "key": "KlOxOeO02Dc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65fc44bc7f6c8d017c6cd02a",
+        "published_at": "2018-10-11T00:23:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Cast",
+        "key": "gN_h1661clw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65fc44d804733f0164e74f1e",
+        "published_at": "2018-10-11T00:23:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bringing The Chaos",
+        "key": "O_VqVkxkgUY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65fc44f404733f0164e74f52",
+        "published_at": "2018-10-11T00:23:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Masks",
+        "key": "_-odaYYZWf4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65fc455760620a017c276134",
+        "published_at": "2018-10-11T00:23:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Now on Blu-ray, DVD & Digital",
+        "key": "YIobxmhw3TU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "65fc453460620a0163265f73",
+        "published_at": "2018-08-07T13:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Look Inside",
+        "key": "AM2g39mIRNM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "65fc446660620a0163265e36",
+        "published_at": "2018-07-02T16:00:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Public Service Announcement",
+        "key": "O_ymkEEKkXg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "65fc448b770700017c0885fb",
+        "published_at": "2018-06-28T15:06:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "UL29y0ah92w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "60f5d264f90b19002d1b4f28",
+        "published_at": "2018-04-06T14:00:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The First Purge Announcement",
+        "key": "X4mA_fB92GU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "65fc44460c1255017e0af1eb",
+        "published_at": "2018-01-31T10:46:48.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "tmdb_id": "615904",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 615904,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jennifer Lopez & Owen Wilson Get Married - Extended Preview",
+        "key": "PdYAI-khDp8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6ab5e699dca84e9c82a81f2b",
+        "published_at": "2026-09-24T17:00:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Owen Wilson Pops The Question - Extended Preview",
+        "key": "5mobDfz_Lnk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "681cf849126f7d14b86e38dd",
+        "published_at": "2025-05-07T16:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kat And Charlie Exchange Their Vows - Movie Clip",
+        "key": "ocxPBbz2FkI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6269abb51967570067aa1bd9",
+        "published_at": "2022-04-18T16:41:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kat And Charlie Try To Explain Their Relationship - Movie Clip",
+        "key": "uvRb0CiHpRA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6269abd1158c8535c1a31f2e",
+        "published_at": "2022-04-16T16:00:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Charlie Mansplains Bowling To Kat - Movie Clip",
+        "key": "C35qqDxbuHQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6269abac156cc700666668e8",
+        "published_at": "2022-04-13T16:00:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Charlie Asks Kat To The Semi-Formal - Movie Clip",
+        "key": "fpuPjLGfGqM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6269abdd614c6d009ab91c9c",
+        "published_at": "2022-04-11T16:00:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kat And Bastian Sing Marry Me - Movie Clip",
+        "key": "Kebypxc5cXs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6269abfec613ce005033e3f6",
+        "published_at": "2022-04-04T16:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Charlie And Kat On Their Marriage Philosophies - Film Clip",
+        "key": "hZO2fjomSJw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6269abeb12aabc0067ac5863",
+        "published_at": "2022-04-02T16:00:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kat Decides To Marry Charlie - Extended Preview",
+        "key": "osXxtyPUGpU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6269ac6ac613ce0066842d60",
+        "published_at": "2022-03-14T17:00:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "International Love Quiz",
+        "key": "oDgddMw0YgA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "622f19cb006eee001e715d22",
+        "published_at": "2022-02-08T15:00:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Madison Square Garden Featurette",
+        "key": "z4PpWignBic",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "622f198798f1f100459e9dd2",
+        "published_at": "2022-02-07T15:00:40.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Music Featurette",
+        "key": "965dVKYjedI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "622f1a122a210c00784e9c98",
+        "published_at": "2022-02-02T18:40:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "It's Personal, Crafting Kat Featurette",
+        "key": "9q8iY0BNzj4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "622f1a019d2b6300454bce93",
+        "published_at": "2022-01-31T21:24:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Look Inside Featurette",
+        "key": "JbH-GhTUuKI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "622f16932a210c0045dea8db",
+        "published_at": "2022-01-24T15:00:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "After Love",
+        "key": "ipKEExL48ik",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "622f19de9d2b63007895eba5",
+        "published_at": "2022-01-17T15:00:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Marry Me in 60 Seconds",
+        "key": "QnfxjNXwy28",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "622f16bde04aca0078b02c82",
+        "published_at": "2022-01-10T15:00:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "On My Way Featurette",
+        "key": "JmK-ttnxru8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "622f16d012970c001c77d140",
+        "published_at": "2021-12-21T01:25:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "Ebv9_rNb5Ig",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "619675581feac100661556eb",
+        "published_at": "2021-11-18T13:30:08.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "1904",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1904,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Theatrical Trailer",
+        "key": "NwJw70Yufug",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63d313ac5a07f500a2977252",
+        "published_at": "2020-04-12T03:27:56.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Memoirs of a Geisha Wins Art Direction: 2006 Oscars",
+        "key": "d2mGl9RqpNo",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": true,
+        "id": "63d313e7a410c8125be6f819",
+        "published_at": "2014-06-24T01:13:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Memoirs of a Geisha Wins Costume Design: 2006 Oscars",
+        "key": "VbBKI6eb1mE",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": true,
+        "id": "63d31347a410c811e9bf0559",
+        "published_at": "2013-09-09T23:24:30.000Z"
+      }
+    ]
+  }
+}

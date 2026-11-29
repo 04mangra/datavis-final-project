@@ -1,0 +1,120 @@
+{
+  "tmdb_id": "51828",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 51828,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Emma's Love Story",
+        "key": "_gl-tJedttg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a3d880ee48406eb6adf744b",
+        "published_at": "2026-05-29T19:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Emma and Dexter Take A Vacation",
+        "key": "l2foi4kwPAo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68db6a051da2a01b69b9a984",
+        "published_at": "2025-09-27T21:00:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "I Just Don't Like You Anymore",
+        "key": "DODELvCmIzI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65d65e13e6d3cc017bc0f42c",
+        "published_at": "2024-02-21T20:00:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Emma and Dexter Talk About Getting Married",
+        "key": "hgMRJEhaVB4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64b5b01737806200e2ac4ab9",
+        "published_at": "2023-07-15T20:00:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Dexter and Emma Meet in Paris",
+        "key": "bu5d9mQe_gw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "625c6ac4945d3600516ef4eb",
+        "published_at": "2022-04-02T15:00:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Whatever Happens Tomorrow, We've Had Today\"",
+        "key": "KaKgURUoYwc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "625c6af690ea4b00519d60ba",
+        "published_at": "2021-08-07T13:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "One Day - Anne Hathaway Featurette",
+        "key": "OTJ5uE7DBws",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Featurette",
+        "official": true,
+        "id": "625c6c28f9a3fb006684737e",
+        "published_at": "2011-08-15T14:38:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "One Day- Red Carpet",
+        "key": "PtkRVIP3Ps8",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "625c6b133dd1260052a78d80",
+        "published_at": "2011-08-10T23:34:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "International Trailer",
+        "key": "DVOei5MjGQY",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "625c6b7ecb3084185da4d3c4",
+        "published_at": "2011-05-27T12:38:54.000Z"
+      }
+    ]
+  }
+}

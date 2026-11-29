@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "11025",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 11025,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "New York Minute (2004) Official Trailer - Mary-Kate and Ashley Olsen Movie HD",
+        "key": "nB9VyKVHKKw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5f4be1329ecf18003890e812",
+        "published_at": "2016-06-06T20:08:21.000Z"
+      }
+    ]
+  }
+}

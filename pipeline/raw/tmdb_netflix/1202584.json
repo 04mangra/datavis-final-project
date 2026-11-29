@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "1202584",
+  "video_languages": [
+    "en",
+    "no",
+    "null"
+  ],
+  "videos": {
+    "id": 1202584,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Some of the funniest moments from Christmas as Usual [Subtitled]",
+        "key": "-gXEMgFWkoY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "657c76f9e93e9521910ab54b",
+        "published_at": "2023-12-14T14:30:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [Subtitled]",
+        "key": "rg2yZQGYTmE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6568bc2263536a00e1f99416",
+        "published_at": "2023-11-30T11:30:32.000Z"
+      }
+    ]
+  }
+}

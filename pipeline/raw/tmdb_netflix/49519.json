@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "49519",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 49519,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Mysterious Discovery Changes Everything - Extended Preview",
+        "key": "Y65uQA_Y5FI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67f414230f20f9c45cad9d29",
+        "published_at": "2025-04-07T17:00:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Prehistoric Family - Extended Preview",
+        "key": "AXxjjfqaw1U",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "662c1bb391f0ea0123bd057e",
+        "published_at": "2024-04-25T16:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Croods (2013) Trailer 2",
+        "key": "E80GplS1OG8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "59922a89c3a36823a5005d86",
+        "published_at": "2017-08-14T22:17:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Croods (2013) Trailer 1",
+        "key": "jN4mg2rESLU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "59922a9ec3a368411c000003",
+        "published_at": "2017-08-14T22:17:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "4fVCKy69zUY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec6a9c3a3685448005769",
+        "published_at": "2012-10-03T22:41:44.000Z"
+      }
+    ]
+  }
+}

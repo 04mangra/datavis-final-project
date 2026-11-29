@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1054693",
+  "video_languages": [
+    "en",
+    "it",
+    "null"
+  ],
+  "videos": {
+    "id": 1054693,
+    "results": [
+      {
+        "iso_639_1": "it",
+        "iso_3166_1": "IT",
+        "name": "I MIGLIORI GIORNI (2022) - Trailer ufficiale",
+        "key": "9yTre_fESo4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63a70869eea34d00983c0abd",
+        "published_at": "2022-12-14T10:49:16.000Z"
+      }
+    ]
+  }
+}

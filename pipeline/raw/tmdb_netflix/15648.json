@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "15648",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 15648,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Perfect Man (2005) Official Trailer - Hilary Duff, Heather Locklear Movie HD",
+        "key": "uXhk2QJm-14",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": false,
+        "id": "593091d992514105700003f7",
+        "published_at": "2012-01-10T07:25:34.000Z"
+      }
+    ]
+  }
+}

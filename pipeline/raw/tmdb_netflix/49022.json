@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "49022",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 49022,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Something Borrowed Official Trailer #1 - (2011) HD",
+        "key": "U2p1u13R-eE",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "556095509251417e5f005664",
+        "published_at": "2011-06-16T11:44:51.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Something Borrowed Official Trailer #2 - (2011) HD",
+        "key": "IoiZtWDO6CI",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "5560955bc3a36868f6005ab0",
+        "published_at": "2011-06-16T11:42:17.000Z"
+      }
+    ]
+  }
+}

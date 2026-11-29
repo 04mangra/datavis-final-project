@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "10025",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 10025,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Just My Luck (2006) Official Trailer # 1 - Lindsay Lohan HD",
+        "key": "rkJInkePtOY",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "5dd4732e356a710012ede510",
+        "published_at": "2013-01-21T23:26:40.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Just My Luck Trailer",
+        "key": "ZnR2KrXcovM",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec668c3a3685448001912",
+        "published_at": "2006-04-25T15:34:34.000Z"
+      }
+    ]
+  }
+}

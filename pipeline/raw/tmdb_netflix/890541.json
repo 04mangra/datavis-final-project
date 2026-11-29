@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "890541",
+  "video_languages": [
+    "en",
+    "it",
+    "null"
+  ],
+  "videos": {
+    "id": 890541,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "7 Donne e un mistero (2021): Trailer della commedia di Alessandro Genovesi - HD",
+        "key": "yEwbQ1Nxho4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "63ab3e941f748b00c8b66009",
+        "published_at": "2021-12-03T09:48:30.000Z"
+      },
+      {
+        "iso_639_1": "it",
+        "iso_3166_1": "IT",
+        "name": "7 Donne e un mistero - Teaser Trailer",
+        "key": "YxPTIT3lpkA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "61793eebe323f30065c62eb9",
+        "published_at": "2021-10-27T08:31:28.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "462979",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 462979,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "BRILLANTISSIME - Bande-annonce officielle - Mich\u00e8le Laroque (2018)",
+        "key": "W_cY9avnuyA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5a8552cf0e0a26540c01bca3",
+        "published_at": "2017-12-12T14:21:11.000Z"
+      }
+    ]
+  }
+}

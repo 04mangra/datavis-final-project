@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "7552",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 7552,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Fun with Dick and Jane (2005) Trailer",
+        "key": "5Iwd_Ye-qNs",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": false,
+        "id": "58b79362c3a368352e0007d2",
+        "published_at": "2015-11-10T03:50:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Fun With Dick And Jane - Trailer",
+        "key": "ldbkr2eN6qk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "579303e59251413ce10074cb",
+        "published_at": "2013-12-12T02:00:52.000Z"
+      }
+    ]
+  }
+}

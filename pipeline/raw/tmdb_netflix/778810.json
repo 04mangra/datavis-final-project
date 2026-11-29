@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "778810",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 778810,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Malayalam Trailer",
+        "key": "ZhwZR2nxwRY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62a1d4ccb87aec0051781aef",
+        "published_at": "2022-06-09T10:39:44.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Tamil Trailer",
+        "key": "X52gQO7Qvic",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62a1d50353866e4f8160a1c1",
+        "published_at": "2022-06-09T10:33:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Marathi Trailer",
+        "key": "f74dpN3eb04",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62a1d4d87e12f06e077deeca",
+        "published_at": "2022-06-09T10:30:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Kannada Trailer",
+        "key": "NCCqe_qTZsk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62a1d4ba35d1bc37302a8ec5",
+        "published_at": "2022-06-09T10:30:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Telugu Trailer",
+        "key": "CwEwmh73rFg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62a1d4f735d1bc372c74bd09",
+        "published_at": "2022-06-09T10:30:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Sky Trailer",
+        "key": "GDz3qdVQtSI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6284c48eec455230daf41cab",
+        "published_at": "2022-05-12T12:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "ZUy_ygJSIag",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6154b6f7fe6c1800428ee7c9",
+        "published_at": "2021-09-29T13:00:18.000Z"
+      }
+    ]
+  }
+}

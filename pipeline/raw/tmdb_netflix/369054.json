@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "369054",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 369054,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Christmas Land - Stars Nikki DeLoach, Luke MacFarlane and Maureen McCormick",
+        "key": "zeP0xKakDcE",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "6394d458a0f1a2007b3818ab",
+        "published_at": "2016-07-06T01:35:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Christmas Land | Trailer (2015) | Nikki DeLoach, Luke Macfarlane, Maureen McCormick, Chonda Pierce",
+        "key": "jE4UdAKAfU4",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "6183cf838ed03f002d086ad8",
+        "published_at": "2016-03-04T23:36:26.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "304372",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 304372,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "CikoxQ4ytI4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "55b26571c3a368726500a6b2",
+        "published_at": "2015-06-04T14:16:27.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "514593",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 514593,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Something Sinister Lurks - Extended Preview",
+        "key": "Qi0ZIdnS3G8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6afde85399ad5be5f57fce1c",
+        "published_at": "2026-11-18T18:00:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Nightmarish - Extended Preview",
+        "key": "RAe7McqRlys",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "633b220987f3f2007f2f1845",
+        "published_at": "2022-10-02T19:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "Bw0-cV_J9q4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ede71f49c24fc00236a532a",
+        "published_at": "2020-06-08T16:00:04.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "232672",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 232672,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Blended | Full Movie Preview | Warner Bros. Entertainment",
+        "key": "Ub48QUqH6fU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "615f992ae004a60044913840",
+        "published_at": "2021-01-27T18:59:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 1",
+        "key": "V6cKLTmDB-k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "669d8a90a04b1dc5c38b6e9e",
+        "published_at": "2013-12-18T00:30:19.000Z"
+      }
+    ]
+  }
+}

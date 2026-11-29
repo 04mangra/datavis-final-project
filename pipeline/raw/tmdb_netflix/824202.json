@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "824202",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 824202,
+    "results": [
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300e\u30de\u30b9\u30ab\u30ec\u30fc\u30c9\u30fb\u30ca\u30a4\u30c8\u300f\u4e88\u544a\u30109\u670817\u65e5\uff08\u91d1\uff09\u516c\u958b\u3011",
+        "key": "i24VaMuhULw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64fb16cfe0ca7f00ae3d1e0e",
+        "published_at": "2021-06-24T23:00:11.000Z"
+      }
+    ]
+  }
+}

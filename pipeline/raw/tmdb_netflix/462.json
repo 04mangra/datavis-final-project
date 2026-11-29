@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "462",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 462,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Life Changing Settlement",
+        "key": "RpuxO0EBa0o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64ed7fd21feac100e16c05b5",
+        "published_at": "2023-08-27T01:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Erin Brockovich talks about the the film based on her life",
+        "key": "4x7Nwr-kYco",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "684bef5a631b06539a1ebded",
+        "published_at": "2020-05-29T16:55:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Katie Holmes announces ERIN BROCKOVICH for AFI Movie Club",
+        "key": "BzXd_5yPn6U",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": true,
+        "id": "684bef6ef0993891e43fdbef",
+        "published_at": "2020-05-29T16:51:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Erin Brockovich (2000) Official Trailer - Steven Soderbergh, Julia Roberts",
+        "key": "jjqUUxIy_yk",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "636456bf336e01007d31b01e",
+        "published_at": "2013-03-25T03:57:41.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Julia Roberts Wins Best Actress | 73rd Oscars (2001)",
+        "key": "ZV0YbYECU7A",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": true,
+        "id": "679b7787365867535abd8835",
+        "published_at": "2008-04-25T06:29:12.000Z"
+      }
+    ]
+  }
+}

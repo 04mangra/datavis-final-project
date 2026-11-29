@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "238215",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 238215,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE COBBLER IN NOW THEATRES & ON DEMAND",
+        "key": "mLHAFGu7pAw",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "688d3379d713a653d511d23c",
+        "published_at": "2015-03-14T00:55:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "9p47ez-7OIk",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "688d333404c5bd1f52de631e",
+        "published_at": "2015-02-20T19:42:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "International Trailer 2",
+        "key": "-1YdaG2Uapc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "688d336b35be685e38b7e99d",
+        "published_at": "2015-02-06T20:37:47.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "International Trailer",
+        "key": "kMVGScC0vDA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "54ee35209251417965004811",
+        "published_at": "2014-11-12T19:39:52.000Z"
+      }
+    ]
+  }
+}

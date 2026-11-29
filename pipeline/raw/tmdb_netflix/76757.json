@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "76757",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 76757,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jupiter Ascending - Official Trailer 3 [HD]",
+        "key": "gQHKolIqBGs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "573c3887c3a3687d12000c0e",
+        "published_at": "2014-09-26T18:31:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jupiter Ascending - Official Trailer 2 [HD]",
+        "key": "TLyk00gFPdQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "573c38aec3a3686602000cc1",
+        "published_at": "2014-06-27T01:24:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jupiter Ascending - Official Teaser Trailer [HD]",
+        "key": "THVFkk-sEus",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "573c38d0c3a3687d12000c21",
+        "published_at": "2013-12-10T00:40:15.000Z"
+      }
+    ]
+  }
+}

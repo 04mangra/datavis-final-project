@@ -1,0 +1,85 @@
+{
+  "tmdb_id": "799379",
+  "video_languages": [
+    "en",
+    "ko",
+    "null"
+  ],
+  "videos": {
+    "id": 799379,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "UK Trailer",
+        "key": "GQFBQavlYG0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63bfef9d05a53300e99b14fc",
+        "published_at": "2023-01-10T15:24:44.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "bl4N4s2sWhg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63bfeee4e16e5a0092b381ae",
+        "published_at": "2022-12-20T17:04:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "woDdVZzRPWA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63310766006b01007e1a4a40",
+        "published_at": "2022-09-21T03:30:43.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "[\ub291\ub300\uc0ac\ub0e5] \uce90\ub9ad\ud130 \uc608\uace0\ud3b8",
+        "key": "1G0txfhMxd4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6311aff77fcab3007fbe416a",
+        "published_at": "2022-09-01T02:09:57.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "[\ub291\ub300\uc0ac\ub0e5] \ud2f0\uc800 \uc608\uace0\ud3b8",
+        "key": "yQ3iqlrzp9s",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6311aff00d29440081d8dc33",
+        "published_at": "2022-08-24T09:01:31.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "[\ub291\ub300\uc0ac\ub0e5] 1\ubd84 \uc608\uace0\ud3b8! \ud2b8\ub808\uc77c\ub7ec \uc601\uc0c1!",
+        "key": "Hkd_9kop8B0",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "6311afe4e78687007f5a9817",
+        "published_at": "2022-08-08T10:00:10.000Z"
+      }
+    ]
+  }
+}

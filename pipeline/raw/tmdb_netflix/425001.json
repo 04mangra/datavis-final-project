@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "425001",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 425001,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer - Own it now on Digital, Blu-ray & DVD",
+        "key": "U18vQk1n4tg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "69a351915418741dacc4afcd",
+        "published_at": "2020-12-01T16:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "n-0bUxBs8lE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "69a351e3e1b61648faa79901",
+        "published_at": "2020-11-16T04:18:13.000Z"
+      }
+    ]
+  }
+}

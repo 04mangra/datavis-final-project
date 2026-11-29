@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "937110",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 937110,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Preview",
+        "key": "OjyNE8Lle5Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6228cdc91130bd0067c69ebd",
+        "published_at": "2022-03-08T01:38:19.000Z"
+      }
+    ]
+  }
+}

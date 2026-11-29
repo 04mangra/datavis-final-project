@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "109417",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 109417,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Battle Of The Year Trailer",
+        "key": "msSQxCMPH0I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6a091aef6729bf10185e7da6",
+        "published_at": "2013-11-26T23:13:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "BATTLE OF THE YEAR (3D) - Official International Trailer",
+        "key": "uc9Rp5bRZSY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6a091ae33b36b8de65d950cf",
+        "published_at": "2013-05-09T23:08:47.000Z"
+      }
+    ]
+  }
+}

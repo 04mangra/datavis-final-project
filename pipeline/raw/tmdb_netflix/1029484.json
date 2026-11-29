@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1029484",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 1029484,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\u6620\u753b\u300e\u306a\u306e\u306b\u3001\u5343\u8f1d\u304f\u3093\u304c\u7518\u3059\u304e\u308b\u3002\u300f\u672c\u4e88\u544a\u30102023.3.3\uff08Fri\uff09ROADSHOW\u3011",
+        "key": "I-SI_2gIfso",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63b71732f44f2700e5371f1d",
+        "published_at": "2022-12-14T22:03:57.000Z"
+      }
+    ]
+  }
+}

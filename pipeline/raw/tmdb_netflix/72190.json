@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "72190",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 72190,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Brad Pitt Escapes a Zombie Outbreak in New York City",
+        "key": "SkuxwLgds_U",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6855acad7ba9f761a0cb45b6",
+        "published_at": "2025-06-20T16:40:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Brad Pitt Fights to Survive as Zombies Infect Philadelphia",
+        "key": "dfruFjZfIU4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67014a8f1592ef1ba9855531",
+        "published_at": "2024-10-04T12:59:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Movie Trailer 2",
+        "key": "TvRCQM2HrXs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c1c6d2892514127f84e0b5b",
+        "published_at": "2013-03-27T00:10:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Movie Trailer",
+        "key": "slfrrjPndV4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c1c6d0b0e0a261033e2eae7",
+        "published_at": "2012-11-09T20:04:32.000Z"
+      }
+    ]
+  }
+}

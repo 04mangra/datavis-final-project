@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "1072798",
+  "video_languages": [
+    "en",
+    "uk",
+    "null"
+  ],
+  "videos": {
+    "id": 1072798,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer [Subtitled]",
+        "key": "wDFSFTbWhQU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "652d6de6024ec800e4463137",
+        "published_at": "2023-10-16T13:57:17.000Z"
+      },
+      {
+        "iso_639_1": "uk",
+        "iso_3166_1": "UA",
+        "name": "\u041e\u0444\u0456\u0446\u0456\u0439\u043d\u0438\u0439 \u0442\u0440\u0435\u0439\u043b\u0435\u0440",
+        "key": "KT2F_z7GgcE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63de107a8741c400a760be8b",
+        "published_at": "2023-01-26T13:02:16.000Z"
+      },
+      {
+        "iso_639_1": "uk",
+        "iso_3166_1": "UA",
+        "name": "\u041e\u0444\u0456\u0446\u0456\u0439\u043d\u0438\u0439 \u0442\u0438\u0437\u0435\u0440-\u0442\u0440\u0435\u0439\u043b\u0435\u0440",
+        "key": "7_CbqLyRx_g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "681f64dddc5e939b3ac84abd",
+        "published_at": "2022-12-07T09:00:03.000Z"
+      }
+    ]
+  }
+}

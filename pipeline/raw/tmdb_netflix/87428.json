@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "87428",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 87428,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THAT'S MY BOY - Wicked Warped Content",
+        "key": "MAT1SmITnNE",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec6d3c3a3685448007bac",
+        "published_at": "2012-03-05T19:16:40.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THAT'S MY BOY - raunch-tastic Rated R trailer",
+        "key": "KoWkFkWiiTc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec6d3c3a3685448007bad",
+        "published_at": "2012-03-01T02:22:36.000Z"
+      }
+    ]
+  }
+}

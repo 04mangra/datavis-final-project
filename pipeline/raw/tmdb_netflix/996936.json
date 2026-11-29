@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "996936",
+  "video_languages": [
+    "en",
+    "nl",
+    "null"
+  ],
+  "videos": {
+    "id": 996936,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Strijder - Offici\u00eble Trailer | vanaf 21 juli in de bioscoop",
+        "key": "vsnttuisIJI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62c6b11812c60400679db7e4",
+        "published_at": "2022-05-27T07:00:30.000Z"
+      }
+    ]
+  }
+}

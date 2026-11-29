@@ -1,0 +1,120 @@
+{
+  "tmdb_id": "274870",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 274870,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Passengers - Watch the First 10 Minutes Now!",
+        "key": "LRqsCB-K784",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "58ba74eb925141609b01bd30",
+        "published_at": "2017-03-03T18:33:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "PASSENGERS - SOS (In Theaters Wednesday)",
+        "key": "8Up53jOaS-k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58ba75fa925141607301c432",
+        "published_at": "2016-11-30T18:19:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "PASSENGERS Movie Clip-  I Woke Up Too Soon (In Theaters Wednesday)",
+        "key": "PVhE3EO5krM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "58ba75db925141607301c40e",
+        "published_at": "2016-11-29T22:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "PASSENGERS - Official \"Event\" Trailer (In Theaters Wednesday)",
+        "key": "sipflRaq2vg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58f5324dc3a3680e9800339d",
+        "published_at": "2016-11-23T17:55:40.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "PASSENGERS Movie Clip - Lock Down (In Theaters December 21)",
+        "key": "3mSyz_uvuPw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "58ba7598c3a3686686019340",
+        "published_at": "2016-11-23T14:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "PASSENGERS - Time Out (In Theaters December 21)",
+        "key": "GvoKXyVATS8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58ba7572c3a36866af01a9a7",
+        "published_at": "2016-11-21T17:03:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "PASSENGERS - Gravity Loss Scene",
+        "key": "IOVrvZ3aKt4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "58ba7500c3a368666b019715",
+        "published_at": "2016-11-17T20:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "PASSENGERS - Just the Beginning (In Theaters December 21)",
+        "key": "hIdLVi5pXYM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58ba7620c3a368663001a208",
+        "published_at": "2016-11-09T00:04:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "PASSENGERS - Official Trailer (HD)",
+        "key": "7BWWWQzTpNU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58ba74b5c3a3686630019fd3",
+        "published_at": "2016-09-20T10:00:06.000Z"
+      }
+    ]
+  }
+}

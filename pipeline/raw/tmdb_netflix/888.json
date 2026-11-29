@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "888",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 888,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Fred Does The Aptitude Test",
+        "key": "NK-IWEuh-do",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "66567ceb22645034a7dfe451",
+        "published_at": "2024-05-28T19:00:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Fred Arrives Home",
+        "key": "RxmyGQVFPgs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "652b0ef2f2883802a1db96c3",
+        "published_at": "2023-09-09T20:00:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Fred and Barney Go Bowling",
+        "key": "UbswQFsRkgQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62c55b18c0348b041428308a",
+        "published_at": "2021-08-28T14:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Flintstones (1994) The BC-52s Music Video",
+        "key": "ZOULqadsJO8",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": true,
+        "id": "62c55ad73e6f2b033069de77",
+        "published_at": "2020-12-29T08:01:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Theatrical Trailer",
+        "key": "a-uN0rHF7Ig",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "62c55b78b6c2640059d2fb64",
+        "published_at": "2020-04-19T02:08:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser Trailer",
+        "key": "cCX8-tWCdL4",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Teaser",
+        "official": true,
+        "id": "62c55b973e6f2b0331ef5901",
+        "published_at": "2020-04-19T02:05:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clip",
+        "key": "1z8gtGYxnXs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62c55b31c0348b04156bb2c5",
+        "published_at": "2014-07-30T02:15:23.000Z"
+      }
+    ]
+  }
+}

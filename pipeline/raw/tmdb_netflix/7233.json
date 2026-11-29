@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "7233",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 7233,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Rebound",
+        "key": "uOAKDKAfieU",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": false,
+        "id": "5b445021c3a36840b102275d",
+        "published_at": "2014-07-15T20:57:50.000Z"
+      }
+    ]
+  }
+}

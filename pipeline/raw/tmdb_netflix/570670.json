@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "570670",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 570670,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Cecilia Fights The Invisible Man",
+        "key": "t11ls8FFo9A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6ad48cbdcf6b9fd3310d918c",
+        "published_at": "2026-10-13T19:00:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Elisabeth Moss's Terrifying Home Assault",
+        "key": "PzCPOKMkE40",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64a46ad2da10f001397bc07b",
+        "published_at": "2023-07-01T20:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Open the Door! - Extended Preview",
+        "key": "-CI6Q-BDnsQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6338ba684f33ad0082cded07",
+        "published_at": "2022-10-01T16:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Fighting Through the Treatment Center in 4K HDR",
+        "key": "aNLDY22_nlc",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "60f5db468258fc007396960d",
+        "published_at": "2021-03-27T13:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "WO_FJdiY9dA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "60f5db8cf1759c00466192e8",
+        "published_at": "2020-02-07T17:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "dSBsNeYqh-k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dc444246818880013bc0ca3",
+        "published_at": "2019-11-07T16:01:27.000Z"
+      }
+    ]
+  }
+}

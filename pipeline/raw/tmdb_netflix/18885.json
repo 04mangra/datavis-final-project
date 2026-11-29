@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "18885",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 18885,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "3 Ninjas Kick Back (1994) Teaser (VHS Capture)",
+        "key": "3jQMMcfJ0Xw",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Teaser",
+        "official": false,
+        "id": "550b0a8b92514146a0001a6b",
+        "published_at": "2015-03-19T14:21:58.000Z"
+      }
+    ]
+  }
+}

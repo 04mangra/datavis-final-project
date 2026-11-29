@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "1025067",
+  "video_languages": [
+    "en",
+    "hi",
+    "null"
+  ],
+  "videos": {
+    "id": 1025067,
+    "results": [
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "DREAM GIRL 2 -OFFICIAL TRAILER | Ayushmann K | Ananya P | Ektaa K | Raaj S | In Cinemas 25th August",
+        "key": "dlC1tNsr-n8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64e47ff5594c9400e25de1c9",
+        "published_at": "2023-08-01T13:31:36.000Z"
+      },
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Dream Girl Ki Prem Kahaani | Dream Girl 2 | Ayushmann K | Ananya P | Ektaa K | #25AugustHogaMast",
+        "key": "58Lo6q-OVSQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "64e4806de894a601011f44e6",
+        "published_at": "2023-07-20T14:14:54.000Z"
+      },
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Dream Girl is Back | Dream Girl 2 | Ayushmann Khurrana | Ananya Panday | Ektaa K #PoojaKiKissOnAug25",
+        "key": "YrKQgjhSpr0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "64e480935258ae00c94a5a1c",
+        "published_at": "2023-04-27T18:18:47.000Z"
+      },
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Aapki Dream Girl phir se aa rahi hai, miliye Pooja se 29th June 2023 ki Eid par \u2764\ufe0f #DreamGirl2",
+        "key": "_itpRL3HNrk",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "632467c484591c007fc61c72",
+        "published_at": "2022-09-16T09:51:52.000Z"
+      }
+    ]
+  }
+}

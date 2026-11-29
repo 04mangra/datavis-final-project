@@ -1,0 +1,156 @@
+{
+  "tmdb_id": "373571",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 373571,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Godzilla vs. King Ghidorah: Antarctica Battle - Movie Clip",
+        "key": "Tr3TFOs0gwU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6b066c349394efbd0034ed4d",
+        "published_at": "2026-11-24T17:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Rodan Pursuit",
+        "key": "6K1WhUepDOI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "661b1e552cde9801640a023f",
+        "published_at": "2024-04-06T14:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Majestic Mothra",
+        "key": "ZK8AvDwwegI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65ff68940929f6014b99bbb3",
+        "published_at": "2024-03-23T14:00:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Fire Demon",
+        "key": "CMa0BcF4xpQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65ecaa1b8cfcc7017d620fc6",
+        "published_at": "2024-03-09T17:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "King Ghidorah and Godzilla Face Off",
+        "key": "TtY648EsJNA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65ebcbe7028420017d3f00d1",
+        "published_at": "2024-02-24T15:00:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Godzilla Becomes King of the Monsters",
+        "key": "PWwnwoYtC8M",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a57ca46b54fef6092eb0af4",
+        "published_at": "2020-10-24T17:39:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "First 10 Minutes",
+        "key": "8fWf6f2vT-Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "615f92f267e0f7002ad058da",
+        "published_at": "2019-10-04T10:23:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Final Trailer",
+        "key": "QFxN2oDKk0E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5cfe46420e0a26040eca6813",
+        "published_at": "2019-04-23T13:00:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Beautiful",
+        "key": "yHzJSvVGn8k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5c9c946b0e0a2613ebeb3a00",
+        "published_at": "2019-03-28T05:49:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Time Has Come",
+        "key": "ihhSmk4sXE8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5c764bd70e0a260b491cf68a",
+        "published_at": "2019-02-20T01:23:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer #2",
+        "key": "KDnKuFtdc7A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c0f1fd90e0a2638b80d16b7",
+        "published_at": "2018-12-10T16:59:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer #1",
+        "key": "wVDtmouV9kM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b539a55c3a3680b5901ccb0",
+        "published_at": "2018-07-21T18:31:01.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "497814",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 497814,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Breaking In | Official Trailer 1 (Universal Pictures)",
+        "key": "SsL5AcXS4uA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5caf057e9251412fb321bb8e",
+        "published_at": "2018-04-13T11:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Breaking In - Official Trailer [HD]",
+        "key": "DsDVOt3M7OM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5a57d9e1c3a36825ab005ab2",
+        "published_at": "2018-01-11T19:00:19.000Z"
+      }
+    ]
+  }
+}

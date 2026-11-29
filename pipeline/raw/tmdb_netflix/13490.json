@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "13490",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 13490,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Martin Lawrence Defeats Cedric the Entertainer",
+        "key": "KdgpbLxvnJE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63c87f5f70b44400c8bec81a",
+        "published_at": "2023-01-18T23:00:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "pI09LqSkNbw",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": false,
+        "id": "5442f1a2c3a3683df2002ed8",
+        "published_at": "2008-01-18T00:14:57.000Z"
+      }
+    ]
+  }
+}

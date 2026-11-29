@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "280002",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 280002,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Remaining Official Trailer 1 (2014) - Alexa Vega Horror Movie HD",
+        "key": "bkxh8oFMD9Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "54d54495925141716000025d",
+        "published_at": "2014-08-04T16:52:22.000Z"
+      }
+    ]
+  }
+}

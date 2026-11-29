@@ -1,0 +1,120 @@
+{
+  "tmdb_id": "274857",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 274857,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Name That Sword\" with Charlie Hunnam",
+        "key": "McF4zAFQWa8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5acd5d769251415a45000bf3",
+        "published_at": "2017-05-31T13:50:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Both Hands",
+        "key": "UtFRn_aGXhc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5acd5d429251415a45000b80",
+        "published_at": "2017-05-09T12:58:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sword Review :30 TV Spot",
+        "key": "eM6TKC6MunM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "590f1560c3a36864ec01d3b0",
+        "published_at": "2017-05-06T17:57:47.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "I'm Ready",
+        "key": "U1ogk1F7HN8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "5acd5cec9251410c03016490",
+        "published_at": "2017-05-05T23:12:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "1000 Punches Featurette",
+        "key": "8g2Ju2cl-UI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "590f164c9251414e8501f853",
+        "published_at": "2017-04-26T22:00:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Fight :30 TV Spot",
+        "key": "IJxflj_7OWE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "590f1689c3a368650a01e456",
+        "published_at": "2017-04-21T22:28:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Final Trailer",
+        "key": "SX9y5JPuRHY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "590f158f9251414e8d01ea1e",
+        "published_at": "2017-04-01T16:00:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "jIM4-HLtUM0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58ba66a8c3a36866af018faf",
+        "published_at": "2017-02-20T18:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Comic-Con Trailer",
+        "key": "6rbPTQIdjmY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58ba66ce925141609b01a221",
+        "published_at": "2016-07-23T20:26:46.000Z"
+      }
+    ]
+  }
+}

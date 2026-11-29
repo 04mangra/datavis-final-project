@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "1044648",
+  "video_languages": [
+    "en",
+    "it",
+    "null"
+  ],
+  "videos": {
+    "id": 1044648,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [Subtitled]",
+        "key": "NatMTfOZsl8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "650affd2aede591aaf58b17e",
+        "published_at": "2023-09-19T12:00:00.000Z"
+      },
+      {
+        "iso_639_1": "it",
+        "iso_3166_1": "IT",
+        "name": "Nuovo Olimpo di Ferzan Ozpetek | Trailer Ufficiale | Netflix Italia",
+        "key": "D3g0LGjZjX4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "657ef473ea84c7167cb82415",
+        "published_at": "2023-09-19T12:00:00.000Z"
+      },
+      {
+        "iso_639_1": "it",
+        "iso_3166_1": "IT",
+        "name": "Nuovo Olimpo | Teaser Ufficiale | Netflix Italia",
+        "key": "bS_yl6I2mcc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "63e81ed06c849200851ab17f",
+        "published_at": "2023-02-11T21:30:23.000Z"
+      }
+    ]
+  }
+}

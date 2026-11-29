@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "477462",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 477462,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Twin - Official Trailer [HD] | A Shudder Original",
+        "key": "OIyU2i_xAMY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6218fe220e597b001b9ef53a",
+        "published_at": "2022-02-17T19:12:57.000Z"
+      }
+    ]
+  }
+}

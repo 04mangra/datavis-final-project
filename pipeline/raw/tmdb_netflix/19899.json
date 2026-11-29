@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "19899",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 19899,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Vince Vaughn and Malin Akerman in Couples Therapy - Extended Preview",
+        "key": "LmGgbpfDD4k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63ec0c9f699fb7009e3cf7a8",
+        "published_at": "2023-02-14T18:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer #1",
+        "key": "X4j_NTFos9c",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec67fc3a368544800309c",
+        "published_at": "2012-01-10T07:11:26.000Z"
+      }
+    ]
+  }
+}

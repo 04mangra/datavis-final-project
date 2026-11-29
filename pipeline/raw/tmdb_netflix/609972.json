@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "609972",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 609972,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Paranormal Activity: Next Of Kin | Official Trailer | Horror Brains",
+        "key": "O6KANVlfEMs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6a43c8f57ba90f02c9bc6131",
+        "published_at": "2021-10-06T20:08:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "cyrhAScX80k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "615de2e01d35630060bf9c51",
+        "published_at": "2021-10-06T17:08:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser",
+        "key": "tcRXU2rS2cA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6144f9d12b531d008d825633",
+        "published_at": "2021-09-17T19:00:03.000Z"
+      }
+    ]
+  }
+}

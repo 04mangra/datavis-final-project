@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "138103",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 138103,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Expendables 3 (2014) Icons Clip",
+        "key": "MO-vY3I7M74",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "57229e8e92514176da000486",
+        "published_at": "2014-08-05T07:22:57.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Expendables 3 (2014) Main Trailer [HD]",
+        "key": "KATn_m-AX9I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "57229de7c3a36875ed00046c",
+        "published_at": "2014-06-18T01:11:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Expendables 3 (2014) Official Trailer [HD]",
+        "key": "5bPJrbzjLls",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "57229e0c9251414d330007d4",
+        "published_at": "2014-04-04T03:20:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Expendables 3 (2014) Teaser Trailer [HD]",
+        "key": "JMaMGWWiYSg",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "57229e4cc3a3682d20000980",
+        "published_at": "2013-12-21T04:11:26.000Z"
+      }
+    ]
+  }
+}

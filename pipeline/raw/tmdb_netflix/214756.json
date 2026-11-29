@@ -1,0 +1,192 @@
+{
+  "tmdb_id": "214756",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 214756,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Everything Is Not Going To Be Okay - Extended Preview",
+        "key": "W4V84zUuqOU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a6c4f8d89d546039e4e000e",
+        "published_at": "2026-07-29T17:00:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Chaos at Comic Con",
+        "key": "lWoFybDIcD0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69d3ef1b8b3de88a633e3889",
+        "published_at": "2026-04-04T19:00:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ted's Law Office Surprise Extended Preview",
+        "key": "sQVm_Vkrta0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65a02b28f0647c0131a45c80",
+        "published_at": "2024-01-11T17:00:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Breaking Into Tom Bradys House",
+        "key": "Gm8U89Oc8qA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64d35f41db4ed6011c4a4cab",
+        "published_at": "2023-08-02T18:00:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Chaos at the Fertility Clinic",
+        "key": "yG83diFLJII",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62699f6b174973006892fdd0",
+        "published_at": "2022-04-23T16:00:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sam L. Jackson vs. the War on Drugs",
+        "key": "YNCPFEwCrhI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62699f8ef92532162337ffe0",
+        "published_at": "2021-01-20T14:00:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ted Can't Help Singing \"Sweet Caroline\"",
+        "key": "BEWTL5ULvSU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62699f859f37b0005088b18b",
+        "published_at": "2020-08-22T13:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"You're Not a Person\"",
+        "key": "POOj2B1us5Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a3d76971d45edd100042f4d",
+        "published_at": "2020-04-15T16:00:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clip: \"\u2018Sam Tries To Teach A Rude Customer A Lesson\"",
+        "key": "U_Q4Ve9EfOg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62699f9e5ab81a1330789b06",
+        "published_at": "2015-06-26T15:18:51.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clip: \"\u2018Ted and John Watch Law and Order\"",
+        "key": "dHPKmmhKokI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62699fc264f716160d105a7a",
+        "published_at": "2015-06-26T15:18:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Featurette: \"A Look Inside\"",
+        "key": "5aKck0HFWeI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "62699fac174973006892ff0a",
+        "published_at": "2015-06-23T20:05:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Restricted Trailer 2",
+        "key": "mSG3R_2Uisw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dbcbf430792e100184bd2a8",
+        "published_at": "2015-06-02T18:06:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Restricted Trailer",
+        "key": "dSHygqgjVAY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dbcbf390792e100154cf273",
+        "published_at": "2015-04-27T16:16:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Super Bowl Spot",
+        "key": "w9CNXIruNfE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "62699fefc9dbf900653c9e82",
+        "published_at": "2015-02-02T02:17:51.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "S3AVcCggRnU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "54cab2eb92514157cc00df74",
+        "published_at": "2015-01-29T16:47:27.000Z"
+      }
+    ]
+  }
+}

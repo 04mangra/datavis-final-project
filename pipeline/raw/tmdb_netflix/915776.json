@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "915776",
+  "video_languages": [
+    "en",
+    "hi",
+    "null"
+  ],
+  "videos": {
+    "id": 915776,
+    "results": [
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Double XL (Official Trailer) Sonakshi Sinha, Huma Qureshi | T-Series",
+        "key": "cQmQy-Wu72g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6346847f6a300b007a256461",
+        "published_at": "2022-10-12T08:30:11.000Z"
+      },
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Double XL (Official Teaser) Sonakshi Sinha, Huma Qureshi | T-Series",
+        "key": "z6uqpi_8TG4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "632c0d396ca9a0008297ebc7",
+        "published_at": "2022-09-22T04:30:26.000Z"
+      }
+    ]
+  }
+}

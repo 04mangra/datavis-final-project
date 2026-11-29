@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "779782",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 779782,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bloopers",
+        "key": "W__uSFQGrco",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Bloopers",
+        "official": true,
+        "id": "63734887848eb9009c81a41f",
+        "published_at": "2022-11-13T18:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "aOWFNAmMplU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63472f9bb3e6270082824cba",
+        "published_at": "2022-10-12T13:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Clip",
+        "key": "qsezNiMA1nE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "632f4e51c525c4007fed841f",
+        "published_at": "2022-09-24T18:34:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "aftysDQ4hpI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63209e7667dcc9008282f884",
+        "published_at": "2022-09-13T13:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official First Teaser",
+        "key": "nchh-qezCOI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "629f938412197e39cc86b415",
+        "published_at": "2022-06-07T17:32:02.000Z"
+      }
+    ]
+  }
+}

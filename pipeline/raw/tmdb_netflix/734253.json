@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "734253",
+  "video_languages": [
+    "en",
+    "hi",
+    "null"
+  ],
+  "videos": {
+    "id": 734253,
+    "results": [
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Adipurush (Final Trailer) Hindi | Prabhas | Saif Ali Khan | Kriti Sanon | Om Raut | Bhushan Kumar",
+        "key": "X7lRGozX8KQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6480f8b764765400c7b6dc0a",
+        "published_at": "2023-06-06T15:29:07.000Z"
+      },
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Adipurush (Official Trailer) Hindi | Prabhas | Saif Ali Khan | Kriti Sanon | Om Raut | Bhushan Kumar",
+        "key": "scNmYjoR-qM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6459e7a0ae3843011b5198d6",
+        "published_at": "2023-05-09T08:36:06.000Z"
+      },
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Adipurush (Official Teaser) Hindi | Prabhas | Saif Ali Khan | Kriti Sanon | Om Raut | Bhushan Kumar",
+        "key": "jF5rJAXUY4A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "633a3ccd38469a007ac506c0",
+        "published_at": "2022-10-02T13:40:12.000Z"
+      }
+    ]
+  }
+}

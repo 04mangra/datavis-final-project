@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "810587",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 810587,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\u9ed2\u6728\u83ef\uff06\u67c4\u672c\u4f51\uff37\u4e3b\u6f14\u300e\u5148\u751f\u3001\u79c1\u306e\u96a3\u306b\u5ea7\u3063\u3066\u3044\u305f\u3060\u3051\u307e\u305b\u3093\u304b\uff1f\u300f\u4e88\u544a\u7de8\u25029\u670810\u65e5\uff08\u91d1\uff09\u3088\u308a\u65b0\u5bbf\u30d4\u30ab\u30c7\u30ea\u30fc\u307b\u304b\u5168\u56fd\u516c\u958b\uff01",
+        "key": "wVKe3N_ZC8E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "60a70681c2bcc6006c1ace93",
+        "published_at": "2021-05-19T23:04:25.000Z"
+      }
+    ]
+  }
+}

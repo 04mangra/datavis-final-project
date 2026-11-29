@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "55301",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 55301,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Alvin and the Chipmunks: Chipwrecked | Official Trailer | 20th Century FOX",
+        "key": "-dOc_fqmcZo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec6b1c3a3685448005dd1",
+        "published_at": "2011-07-29T00:18:31.000Z"
+      }
+    ]
+  }
+}

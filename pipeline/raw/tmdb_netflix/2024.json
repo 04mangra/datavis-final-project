@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "2024",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 2024,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Patriot (2000) Original Trailer [FHD]",
+        "key": "OpKR4qTOVgI",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "6756327aa18cb8695afd7b18",
+        "published_at": "2023-10-04T14:15:02.000Z"
+      }
+    ]
+  }
+}

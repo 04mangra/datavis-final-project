@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "602269",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 602269,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "10 Minute Preview",
+        "key": "aPDh6vip6yw",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": true,
+        "id": "615f94b43e2ec8002d712176",
+        "published_at": "2021-03-11T17:52:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Denzel Washington, Rami Malek & Jared Leto Give An Exclusive Look Into The Little Things",
+        "key": "aZ5dSyfbSRY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "6010a390ccde040041260fa4",
+        "published_at": "2021-01-26T22:12:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "1HZAnkxdYuA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5fe201f169eb9000419a72db",
+        "published_at": "2020-12-22T14:00:00.000Z"
+      }
+    ]
+  }
+}

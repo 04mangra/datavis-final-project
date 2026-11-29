@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "388",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 388,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Inside Man (2006) Original Trailer [FHD]",
+        "key": "4G7n7O5pel0",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "68e325ceb00e00eefaf81b5d",
+        "published_at": "2024-11-02T16:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Detectives Get Outsmarted",
+        "key": "Q8UxafYp9f0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64152ae15690b500d4007743",
+        "published_at": "2023-03-18T03:00:12.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "599960",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 599960,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Extended Preview",
+        "key": "qv1ukmm26Cc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65c6df7bce6c4c017cb878a3",
+        "published_at": "2021-05-14T16:00:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Scene at The Academy",
+        "key": "52RJg2lNjJA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65c6df91a3144001658ccf29",
+        "published_at": "2021-03-05T21:53:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"It's All Gone\" Official Clip",
+        "key": "1sV6hUwsdww",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65c6df86680be80162a3442d",
+        "published_at": "2021-02-05T20:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "bqMJeE15YiA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5fd26db7f92532003ea96e77",
+        "published_at": "2020-12-09T19:00:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Making French Exit with Azazel Jacobs, Patrick deWitt, Michelle Pfeiffer & Lucas Hedges",
+        "key": "NWa6HuKK1lU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65c6dfa8a3144001868d2158",
+        "published_at": "2020-10-10T19:34:09.000Z"
+      }
+    ]
+  }
+}

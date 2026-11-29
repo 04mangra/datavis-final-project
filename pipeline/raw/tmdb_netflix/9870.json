@@ -1,0 +1,120 @@
+{
+  "tmdb_id": "9870",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9870,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Peter Asks Rachel Out On a Date",
+        "key": "saMxTGhW80s",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a93673564bb25e408df929c",
+        "published_at": "2026-08-15T19:00:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Forgetting Sarah Marshall Official Trailer #1 - Jason Segel, Mila Kunis Movie (2008) HD",
+        "key": "K4xD8ZMdJms",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "5605a2e6c3a3682931000429",
+        "published_at": "2012-01-10T07:00:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "GSwA6QQW8P4",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "6a936912a6dbdb24bb8e70ae",
+        "published_at": "2011-02-18T13:21:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'Forgetting Sarah Marshall' | Critics' Picks | The New York Times",
+        "key": "vWZ7bBfx-1s",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": false,
+        "id": "533ec668c3a368544800185a",
+        "published_at": "2008-04-18T20:00:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sarah Marshall on \"Crime Scene: Scene of the Crime\"",
+        "key": "V2KKq4LxTP0",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": true,
+        "id": "6a936881e84b38d83a9b8b3b",
+        "published_at": "2008-03-28T01:10:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Breaking News\"",
+        "key": "Qwu6UoVDoxU",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": true,
+        "id": "6a93685a3544eb2962a8a2f4",
+        "published_at": "2008-03-25T01:24:57.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Red Band Trailer",
+        "key": "FObBKrIDNyI",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "6a93682e349c06957ae05cd4",
+        "published_at": "2008-03-22T02:21:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Tips for Getting Over a Break Up",
+        "key": "3MkJQRMnKX8",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": true,
+        "id": "6a936816b04f0a3bdd4f6d04",
+        "published_at": "2008-03-21T22:23:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Theatrical Trailer",
+        "key": "jIYDlOVyqX4",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "6a9367dcd1509ca9365adf52",
+        "published_at": "2008-03-21T19:46:50.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "67660",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 67660,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THINK LIKE A MAN - Official Trailer - In Theaters 3/9/12",
+        "key": "vxTN4eX4Vss",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c3f15129251417ba0aac8db",
+        "published_at": "2011-12-15T03:21:16.000Z"
+      }
+    ]
+  }
+}

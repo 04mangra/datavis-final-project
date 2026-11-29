@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "788752",
+  "video_languages": [
+    "en",
+    "no",
+    "null"
+  ],
+  "videos": {
+    "id": 788752,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Thale and Jenny's strong sister bond moments [Subtitled]",
+        "key": "V563M2QxWrw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63f52214fbe36f0089835526",
+        "published_at": "2023-02-21T14:00:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Transforming into a werewolf [Subtitled]",
+        "key": "xg-M12bNSF4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "63e988c312777800ab9544ac",
+        "published_at": "2023-02-12T14:00:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [Subtitled]",
+        "key": "6sxnOLRGkhw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63d43e38fb3f610084e24726",
+        "published_at": "2023-01-27T14:00:03.000Z"
+      },
+      {
+        "iso_639_1": "no",
+        "iso_3166_1": "NO",
+        "name": "Trailer",
+        "key": "4a6zYyL-81s",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63d4a3a920e6a5007b0056f5",
+        "published_at": "2022-10-12T08:43:01.000Z"
+      }
+    ]
+  }
+}

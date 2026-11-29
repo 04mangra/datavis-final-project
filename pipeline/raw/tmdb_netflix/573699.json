@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "573699",
+  "video_languages": [
+    "en",
+    "zh",
+    "null"
+  ],
+  "videos": {
+    "id": 573699,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "White Snake - [Official Clip #2, English Dub, GKIDS]",
+        "key": "oW_7L32CMQw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5dd2f217fd6fa1001281d10d",
+        "published_at": "2019-11-18T19:05:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "White Snake [Official Clip #1, English Dub, GKIDS]",
+        "key": "RI4Qtt3ibi0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5dc0e1757d2bc100113954ef",
+        "published_at": "2019-11-04T23:06:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "White Snake [Official Dub Trailer] - Opens Nov. 15",
+        "key": "FCY7E0oHW6Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dbc693e0792e100154c64a2",
+        "published_at": "2019-11-01T16:22:25.000Z"
+      },
+      {
+        "iso_639_1": "zh",
+        "iso_3166_1": "CN",
+        "name": "First trailer of White Snake",
+        "key": "0Af2DikbO6k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "677f849589fc5d94424e90e8",
+        "published_at": "2018-10-08T05:40:05.000Z"
+      }
+    ]
+  }
+}

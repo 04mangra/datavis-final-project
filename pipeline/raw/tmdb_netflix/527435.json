@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "527435",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 527435,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Featurette: True Believers",
+        "key": "v1n0nJrycyw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5bf422b60e0a26265c0a16ce",
+        "published_at": "2018-11-20T14:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "YaeDa_Uempk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5bf4230a0e0a26267409bd6f",
+        "published_at": "2018-11-01T13:30:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser",
+        "key": "V0xv99h17QE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5bbe0cdcc3a36858f50372d7",
+        "published_at": "2018-10-10T13:00:05.000Z"
+      }
+    ]
+  }
+}

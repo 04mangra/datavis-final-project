@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "323020",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 323020,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bis (2015) - Trailer English Subs",
+        "key": "0I3aWywgKpc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "550698a6c3a368262e004190",
+        "published_at": "2015-02-18T11:29:34.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "BIS - Bande Annonce VF",
+        "key": "B1H9ZwsZFqw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "54cf6cb4925141474900819c",
+        "published_at": "2015-01-15T12:54:52.000Z"
+      }
+    ]
+  }
+}

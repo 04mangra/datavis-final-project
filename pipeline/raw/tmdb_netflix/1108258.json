@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "1108258",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1108258,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kings Of Mulberry Street: Let Love Reign",
+        "key": "I9ADe4oRUCY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "642aad7b8de0ae00d5f41a23",
+        "published_at": "2023-03-22T09:35:38.000Z"
+      }
+    ]
+  }
+}

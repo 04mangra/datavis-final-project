@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "1001261",
+  "video_languages": [
+    "en",
+    "te",
+    "null"
+  ],
+  "videos": {
+    "id": 1001261,
+    "results": [
+      {
+        "iso_639_1": "te",
+        "iso_3166_1": "IN",
+        "name": "Meter Telugu Movie Trailer | Kiran Abbavaram | Ramesh Kaduri | Athulyaa Ravi | Sai Kartheek",
+        "key": "oSFjaxnTn90",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "642437ae960cde00e0bb38f1",
+        "published_at": "2023-03-29T05:37:06.000Z"
+      },
+      {
+        "iso_639_1": "te",
+        "iso_3166_1": "IN",
+        "name": "Meter Teaser | Kiran Abbavaram | Ramesh Kaduri | Athulyaa Ravi | Sai Kartheek | Mythri Movie Makers",
+        "key": "Z19fZF6o57I",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "64072780afe224007f5b81df",
+        "published_at": "2023-03-07T10:36:32.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "12616",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 12616,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "One Night Stand - Trailer",
+        "key": "EjCSBgN2vRY",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec673c3a368544800230d",
+        "published_at": "2013-10-10T03:22:16.000Z"
+      }
+    ]
+  }
+}

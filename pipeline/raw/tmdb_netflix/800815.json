@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "800815",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 800815,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "SCENE AT THE ACADEMY: The Pale Blue Eye",
+        "key": "J99jKu_Ov7g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "63d116eee72fe800e9e5ed75",
+        "published_at": "2023-01-18T22:30:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A crime so grisly, you need Edgar Allan Poe",
+        "key": "K7jw0lmOElg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63bf44bf8efe730087a7b60a",
+        "published_at": "2023-01-06T19:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Murder at West Point: Creating The Pale Blue Eye",
+        "key": "qNHW6ufwY38",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "63b7febcf04d0100cfc9bc04",
+        "published_at": "2023-01-02T16:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "ddbL9jvg77w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6390f3cccede6900cc2611a1",
+        "published_at": "2022-12-07T15:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser",
+        "key": "J7tpfLV4-TQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "635aa05d2495ab007a21169f",
+        "published_at": "2022-10-27T14:00:00.000Z"
+      }
+    ]
+  }
+}

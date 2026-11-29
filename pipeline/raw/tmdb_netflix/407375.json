@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "407375",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 407375,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sniper: Ghost Shooter - OFFICIAL TRAILER",
+        "key": "Y1IdgK-YtGQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "57d887a2c3a3685493001cdd",
+        "published_at": "2016-05-25T01:04:25.000Z"
+      }
+    ]
+  }
+}

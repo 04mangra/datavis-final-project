@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "399402",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 399402,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\u201cIt's a Hit\u201d",
+        "key": "dCCbyl6j6Sg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "5be05aa2c3a3682b3204343e",
+        "published_at": "2018-11-05T06:58:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Final Trailer",
+        "key": "XEm1M1UEjCA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5b9b534f925141425f00de91",
+        "published_at": "2018-09-13T18:00:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "mnP_z3qXDCQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b5a74ebc3a3686710003798",
+        "published_at": "2018-07-26T16:00:50.000Z"
+      }
+    ]
+  }
+}

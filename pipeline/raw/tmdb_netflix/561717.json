@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "561717",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 561717,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "n4tjqqGgky8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6467f2fb006b0101684b382c",
+        "published_at": "2023-05-18T17:00:00.000Z"
+      }
+    ]
+  }
+}

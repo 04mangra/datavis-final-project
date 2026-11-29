@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1075885",
+  "video_languages": [
+    "en",
+    "nl",
+    "null"
+  ],
+  "videos": {
+    "id": 1075885,
+    "results": [
+      {
+        "iso_639_1": "nl",
+        "iso_3166_1": "NL",
+        "name": "Trailer Fien & Teun - Gaan Kamperen",
+        "key": "yJcNXZfcfVw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "685d66668a9cb0348734f105",
+        "published_at": "2022-12-15T08:27:02.000Z"
+      }
+    ]
+  }
+}

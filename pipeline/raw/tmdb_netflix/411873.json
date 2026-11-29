@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "411873",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 411873,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Clip #1",
+        "key": "r0XKurCS1Mo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "677b8299a6def0111a74bccd",
+        "published_at": "2017-06-25T18:06:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer #2",
+        "key": "G73d-9BZ3bg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b08ab6692514133dc001222",
+        "published_at": "2017-05-30T13:18:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Red Band Trailer",
+        "key": "FYycHr4RsJw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b08ab6fc3a36803e4001b99",
+        "published_at": "2017-04-18T15:30:00.000Z"
+      }
+    ]
+  }
+}

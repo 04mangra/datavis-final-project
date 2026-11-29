@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "638974",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 638974,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "24 Hours in Paris with Adam Sandler & Jennifer Aniston",
+        "key": "jeVNn7-FQ64",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "64349106a6ddcb00b6d413bd",
+        "published_at": "2023-04-06T17:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jodie Turner-Smith Rates Her Red Carpet Looks",
+        "key": "mETt5FB7TTI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "643480e51f98d101cba776f0",
+        "published_at": "2023-04-05T15:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Behind the Stunts of Murder Mystery 2",
+        "key": "dbRqAnimogg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "64349208e6357100f279890c",
+        "published_at": "2023-04-02T15:00:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Don't get spoiled!!! Murder Mystery 2 is out now!",
+        "key": "EnfNOcmTSKA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6439d6ed955c650511027ae0",
+        "published_at": "2023-03-31T16:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Adam Sandler & Jennifer Aniston Recap Murder Mystery",
+        "key": "kIVvzqE7QMo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6439d6b041465c052076c496",
+        "published_at": "2023-03-29T17:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "LM2F56uK0fs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63d7d58622df2e008cc95fc8",
+        "published_at": "2023-01-30T14:00:03.000Z"
+      }
+    ]
+  }
+}

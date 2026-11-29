@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "9339",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9339,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "APUqyhgtCfk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5767175b925141652d000237",
+        "published_at": "2014-07-11T04:41:14.000Z"
+      }
+    ]
+  }
+}

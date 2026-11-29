@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "10760",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 10760,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sydney White Official Trailer #1 - Amanda Bynes Movie (2007) HD",
+        "key": "N-Hua-wJzVc",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "5e2f90cdfd140b00176c753b",
+        "published_at": "2012-01-10T07:32:50.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "115290",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 115290,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Blue Lagoon: The Awakening (2012) trailer",
+        "key": "0pMqAbdvrfo",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec6e5c3a3685448008a5e",
+        "published_at": "2013-01-28T14:07:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Blue Lagoon: The Awakening: A Behind the Scenes Look | Lifetime",
+        "key": "aG-sWJT746s",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "5fecb68e21c4ca003f55ba84",
+        "published_at": "2012-05-30T21:14:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Blue Lagoon: The Awakening: Preview | Lifetime",
+        "key": "F9IR_oy59cY",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "5fecb64ac4ad590040e831e6",
+        "published_at": "2012-05-30T21:13:01.000Z"
+      }
+    ]
+  }
+}

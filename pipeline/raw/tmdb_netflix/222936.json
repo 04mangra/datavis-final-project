@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "222936",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 222936,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Aloha [International Theatrical Trailer (Cut-down) in HD (1080p)]",
+        "key": "hZGP4AR46Eg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5cbd09030e0a2641edf26a17",
+        "published_at": "2015-05-26T03:59:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Aloha | Official Trailer [HD]",
+        "key": "yBZnLY-0itg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5cbd0937c3a368136985c039",
+        "published_at": "2015-02-26T11:31:27.000Z"
+      }
+    ]
+  }
+}

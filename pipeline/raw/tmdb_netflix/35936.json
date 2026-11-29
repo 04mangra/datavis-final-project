@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "35936",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 35936,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sarafina Trailer",
+        "key": "3wVYjkFfpXM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5d14642a0a517c18dd5ebab3",
+        "published_at": "2016-06-06T14:58:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sarafina",
+        "key": "tpYaGfnnnYI",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "5d14641fb6c2640027cfdf44",
+        "published_at": "2012-09-12T15:42:42.000Z"
+      }
+    ]
+  }
+}

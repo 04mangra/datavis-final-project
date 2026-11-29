@@ -1,0 +1,144 @@
+{
+  "tmdb_id": "240832",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 240832,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "She's No Longer Human",
+        "key": "Gk2gZ3oUDRA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68776a08e78b7716d7cce191",
+        "published_at": "2025-07-15T19:00:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "90% Brain Capacity",
+        "key": "hfOqREtLmpU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "66a2a44bd9ec811948cf87fb",
+        "published_at": "2024-07-25T19:00:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "What's in the Case? - Extended Preview",
+        "key": "cM7ryCCD-3c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65fa53bc770700016305e431",
+        "published_at": "2024-03-15T17:00:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Telekinesis Car Chase",
+        "key": "Z6UwH4lEcaI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "66252db17a97ab017d8defee",
+        "published_at": "2020-04-25T15:00:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Lucy Tells Del Rio",
+        "key": "9yOvrJZkZ4M",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "66252ded2e2b2c0187678c0d",
+        "published_at": "2014-12-04T00:46:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "10 Minute Preview",
+        "key": "HdAmnYfNUjo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a2c4cdd6758b4df9fc3a649",
+        "published_at": "2014-11-10T18:16:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Lucy - International Trailer (Universal Pictures) HD",
+        "key": "l7zAV_MDC68",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5721337bc3a36879f2000554",
+        "published_at": "2014-08-13T12:53:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Lucy - Featurette: \"The Mind's Ability\"",
+        "key": "dUr8n4phuBo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "66252dd0221ba60149129253",
+        "published_at": "2014-07-15T19:01:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Lucy - Locations Featurette (Universal Pictures) HD",
+        "key": "Tk9SoxyMAkE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "66252dc063e6fb017efc10f5",
+        "published_at": "2014-07-15T10:23:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LUCY Official :60 TV Spot CDN",
+        "key": "izGcSSuivvM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "66252d9db9a0bd017ad621ac",
+        "published_at": "2014-06-17T14:56:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Lucy - Trailer (Official - HD)",
+        "key": "bN7ksFEVO9U",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "57213348c3a3681187000d31",
+        "published_at": "2014-04-03T14:57:01.000Z"
+      }
+    ]
+  }
+}

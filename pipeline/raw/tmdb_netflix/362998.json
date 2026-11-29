@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "362998",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 362998,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Golden Shoes Official Trailer (2014) - John Rhys-Davies, Soccer Movie HD",
+        "key": "HzNlrpabXw0",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "5ddb329f0cd44600192b2361",
+        "published_at": "2014-06-20T08:50:58.000Z"
+      }
+    ]
+  }
+}

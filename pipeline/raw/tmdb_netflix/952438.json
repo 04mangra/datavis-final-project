@@ -1,0 +1,73 @@
+{
+  "tmdb_id": "952438",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 952438,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"The Fish Tale\" Official trailer (Eng sub)",
+        "key": "bJ82ypodrgQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6491f53d2f8d09013afbd417",
+        "published_at": "2022-07-15T01:41:19.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u3055\u304b\u306a\u30af\u30f3\u306e\u534a\u751f\u3092\u306e\u3093\u4e3b\u6f14\u3067\u6620\u753b\u5316\u300e\u3055\u304b\u306a\u306e\u3053\u300f\u4e88\u544a\u7de8",
+        "key": "a6Kedbz7X1w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62c5bca04bfa540050f44bc3",
+        "published_at": "2022-06-27T21:00:00.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300e\u3055\u304b\u306a\u306e\u3053\u300f\u4e88\u544a\u30109\u67081\u65e5\uff08\u6728\uff09\u30ed\u30fc\u30c9\u30b7\u30e7\u30fc\u3011",
+        "key": "l2pAqfm4ZHc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62c5bcc93a9937004ca6e7e6",
+        "published_at": "2022-06-27T20:59:46.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u3055\u304b\u306a\u30af\u30f3\u767b\u5834\uff01\u300e\u3055\u304b\u306a\u306e\u3053\u300f\u672c\u7de8\u6620\u50cf",
+        "key": "CZjg4IzQu4U",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "62bd6fe9eb64f1058c6941a3",
+        "published_at": "2022-06-08T21:00:10.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300e\u3055\u304b\u306a\u306e\u3053\u300f\u7279\u5831\uff08\u306e\u3093\u30b3\u30e1\u30f3\u30c8\u4ed8\u304d\uff09\u30109\u67081\u65e5\uff08\u6728\uff09\u30ed\u30fc\u30c9\u30b7\u30e7\u30fc\u3011",
+        "key": "TjDxCeF9j5I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "62805f34387651006adcda3a",
+        "published_at": "2022-05-09T21:03:14.000Z"
+      }
+    ]
+  }
+}

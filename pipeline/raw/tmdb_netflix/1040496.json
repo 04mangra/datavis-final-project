@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "1040496",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 1040496,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "MONDAYS:See you \u201cthis\u201d week! (Eng sub)",
+        "key": "fZKL9aA623w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "65dcb289c2b9df01838e2986",
+        "published_at": "2023-09-04T06:06:25.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300eMONDAYS\uff0f\u3053\u306e\u30bf\u30a4\u30e0\u30eb\u30fc\u30d7\u3001\u4e0a\u53f8\u306b\u6c17\u3065\u304b\u305b\u306a\u3044\u3068\u7d42\u308f\u3089\u306a\u3044\u300f\u4e88\u544a\u301010.14\u516c\u958b\u3011\uff08\u5192\u982d\u7d39\u4ecbver\uff09",
+        "key": "Xd0t_0W18js",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "64de19d25ab81a011c2ded9c",
+        "published_at": "2022-10-06T04:35:03.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300eMONDAYS\uff0f\u3053\u306e\u30bf\u30a4\u30e0\u30eb\u30fc\u30d7\u3001\u4e0a\u53f8\u306b\u6c17\u3065\u304b\u305b\u306a\u3044\u3068\u7d42\u308f\u3089\u306a\u3044\u300f\u4e88\u544a\u7de8",
+        "key": "Jh5hl2tRSE4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "64de19e0aaec7103f996e2ab",
+        "published_at": "2022-07-21T01:00:04.000Z"
+      }
+    ]
+  }
+}

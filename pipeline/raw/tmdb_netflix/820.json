@@ -1,0 +1,180 @@
+{
+  "tmdb_id": "820",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 820,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Closing Argument: The Truth",
+        "key": "MiemV5Gn5S4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6b0264f4553d2c8fae1fae58",
+        "published_at": "2026-11-10T15:00:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sniper From Window",
+        "key": "HTp9zMO9zfw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a061faa9ed7bd2ad1f4fd42",
+        "published_at": "2026-05-09T14:00:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "X Outlines a Massive Plot in Dallas",
+        "key": "erLalxTWJm4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67e7177bb8e792503308bb13",
+        "published_at": "2025-03-27T14:15:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Movie Preview",
+        "key": "daAd1EMyqtk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6389e6fe1b722c00ab7e1560",
+        "published_at": "2020-07-07T17:59:47.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Gary Oldman introduces JFK",
+        "key": "sP50JfsJ9zU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "623327502dc44e007948b173",
+        "published_at": "2018-01-16T09:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "JFK Wins Film Editing: 1992 Oscars",
+        "key": "dtJ7gXA8v2M",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": true,
+        "id": "65b0e9b2b76cbb01732b81ee",
+        "published_at": "2016-02-04T20:22:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "JFK Wins Cinematography: 1992 Oscars",
+        "key": "g-oSgFzi0Ow",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": true,
+        "id": "65b0e9703c43440151660929",
+        "published_at": "2015-09-30T18:23:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Theatrical Trailer",
+        "key": "s8az13Y1rUM",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "6233907b109cd0001bc1ffb9",
+        "published_at": "2014-07-09T00:02:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Files Scene",
+        "key": "sLdi-NlxQQ8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6389e79669eb90007bdbbb3b",
+        "published_at": "2013-10-29T22:43:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Willie O'Keefe Scene",
+        "key": "d0olcF9En2E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6389e80670b444008c528f80",
+        "published_at": "2013-10-29T22:43:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "David Ferrie Scene",
+        "key": "AhOUue7acc0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6389e81b5690b5007cffb54c",
+        "published_at": "2013-10-29T22:43:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Oswald News Interview",
+        "key": "bvfFGn_vlAA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6389e86bf3b49a007fe23793",
+        "published_at": "2013-10-29T22:43:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "JFK's Been Shot",
+        "key": "maWvb1e5OJ4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6389e8975690b5009fd0b143",
+        "published_at": "2013-10-29T22:43:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer 2",
+        "key": "kunQ6rEOTcQ",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "6389e6d35690b5007cffb4cf",
+        "published_at": "2009-10-05T18:27:48.000Z"
+      }
+    ]
+  }
+}

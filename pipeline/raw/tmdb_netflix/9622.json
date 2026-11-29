@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "9622",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9622,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "XSwpv54VgK8",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "62b5b67825b955009216b7d8",
+        "published_at": "2022-01-17T17:00:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Beverly Hills Ninja (1997) Trailer",
+        "key": "RjsJfRFJFfU",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": false,
+        "id": "5a6e5a52925141075a020624",
+        "published_at": "2018-01-28T23:17:24.000Z"
+      }
+    ]
+  }
+}

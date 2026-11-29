@@ -1,0 +1,120 @@
+{
+  "tmdb_id": "335988",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 335988,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "New International Trailer",
+        "key": "e_uBTsgRJlk",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dc45e5d6818880019bc33f0",
+        "published_at": "2017-06-08T07:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "International Trailer",
+        "key": "Ue7cNNfjCyc",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dc45e4f8e2ba6001290d4e9",
+        "published_at": "2017-05-17T12:01:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "6Vtf0MszgP8",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "58f626e0c3a3680e8a00d09f",
+        "published_at": "2017-04-12T13:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer Announcement",
+        "key": "2q4cDWJ35Es",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "67317bff418eaf7877faa08c",
+        "published_at": "2017-04-07T17:09:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kids' Choice Awards Clip",
+        "key": "qOR-Av4qG1A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "596c61fdc3a3684c7300f737",
+        "published_at": "2017-03-12T02:27:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Mini-Dinobot Pre-Bowl",
+        "key": "H275mEF1N1I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "58f62773c3a3680e4200bfb9",
+        "published_at": "2017-02-06T02:18:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Extended Big Game Spot",
+        "key": "B4LC8GOdfSE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58f627bdc3a3680e5000d5be",
+        "published_at": "2017-02-06T00:18:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Big Game Spot",
+        "key": "npaVgxxtKxQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58ba5c98c3a36866b7018ef8",
+        "published_at": "2017-02-03T14:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser Trailer",
+        "key": "v-4rYf0x-F4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58f62719c3a3680e9800d986",
+        "published_at": "2016-12-06T03:04:07.000Z"
+      }
+    ]
+  }
+}

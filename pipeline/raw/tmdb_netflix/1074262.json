@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "1074262",
+  "video_languages": [
+    "en",
+    "tr",
+    "null"
+  ],
+  "videos": {
+    "id": 1074262,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [Subtitled]",
+        "key": "C8353oYe5ik",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64d5e0f3f495ee028f6351f3",
+        "published_at": "2023-08-11T07:00:00.000Z"
+      },
+      {
+        "iso_639_1": "tr",
+        "iso_3166_1": "TR",
+        "name": "Resmi Fragman",
+        "key": "gLw3CecoYiM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "68966a9968a8afa744e24253",
+        "published_at": "2023-08-11T07:00:00.000Z"
+      }
+    ]
+  }
+}

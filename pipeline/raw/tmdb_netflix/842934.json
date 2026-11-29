@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "842934",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 842934,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Poker Face - \"Rules of the Game\" Official Clip",
+        "key": "pZUYMaGmOd8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63adf7325ad76b00ae8fa209",
+        "published_at": "2022-11-17T22:07:54.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Russell Crowe & Liam Hemsworth go HEAD TO HEAD! | Poker Face | Exclusive Clip",
+        "key": "pXlS27zN3eY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63723799798e0600aaa07f2b",
+        "published_at": "2022-11-09T18:00:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official UK Trailer",
+        "key": "Mt5HWRLoEu8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "635a68a2ca7ec60085749fcb",
+        "published_at": "2022-10-26T17:00:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "JAZV5DxV3Gw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "634a183cc175b20082dcd093",
+        "published_at": "2022-10-13T16:01:34.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "268531",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 268531,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "ALL CLIPS Official",
+        "key": "ApJPkUMMYbo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5adbc0a70e0a26143c0146a4",
+        "published_at": "2017-05-24T17:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Captain Underpants Theme\" Official Lyric Video",
+        "key": "BJgL9pbDLBE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5adbc0bd9251410acb012f0a",
+        "published_at": "2017-05-12T13:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer #1",
+        "key": "zs2SrqLum1M",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5adbc0960e0a2614320154c1",
+        "published_at": "2017-03-22T12:00:04.000Z"
+      }
+    ]
+  }
+}

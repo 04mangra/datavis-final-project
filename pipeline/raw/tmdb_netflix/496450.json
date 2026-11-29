@@ -1,0 +1,145 @@
+{
+  "tmdb_id": "496450",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 496450,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Behind the Animation with Jeremy Zag",
+        "key": "W0rQUt4odnQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "64e39e81b77d4b1141fb0e0b",
+        "published_at": "2023-08-10T13:00:00.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Ladybug sur M6",
+        "key": "m_ZU65zntWY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "697310fe2c629aea78dca488",
+        "published_at": "2023-07-11T08:00:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "3fzFvZToh8o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64b1f1020e4fc800c682f5a3",
+        "published_at": "2023-07-06T13:00:00.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Miraculous x Volkswagen",
+        "key": "FNNh4tDBXbE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "697313282676b395dce3d645",
+        "published_at": "2023-06-19T07:14:13.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Miraculous x Flik Flak",
+        "key": "KGV7K6ufXgM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6486f15ae375c0011c80d81d",
+        "published_at": "2023-06-12T08:00:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer",
+        "key": "dNiCqNUH85U",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6464e87f76eecf011ec4ea10",
+        "published_at": "2023-05-17T14:00:00.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Les coulisses du film avec J\u00e9r\u00e9my Zag",
+        "key": "mU2n4Hengpk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "6486f2e2c0348b00c82f25d4",
+        "published_at": "2023-05-15T06:00:18.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Bande-annonce officiele",
+        "key": "RwMI0qas__k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6441baf6fcec2e0491d917cf",
+        "published_at": "2023-04-04T08:05:10.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Teaser",
+        "key": "_aVhsVQUcew",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6441bad5d35dea04d9fa89b6",
+        "published_at": "2022-12-05T13:00:18.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Teaser Trailer",
+        "key": "EDgDl82Avn8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6441bab8651fcf02fb9c29d3",
+        "published_at": "2022-12-05T13:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Early Teaser",
+        "key": "v4clDgshLwg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "63370c2c42f19f007de456e3",
+        "published_at": "2022-09-29T11:37:46.000Z"
+      }
+    ]
+  }
+}

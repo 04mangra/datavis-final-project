@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "31179",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 31179,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Tim - PROMO - thanks to Umbrella Entertainment",
+        "key": "zhJzzKB1Hvc",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Teaser",
+        "official": false,
+        "id": "5eadb0261a934f001ee909bc",
+        "published_at": "2014-07-09T02:47:23.000Z"
+      }
+    ]
+  }
+}

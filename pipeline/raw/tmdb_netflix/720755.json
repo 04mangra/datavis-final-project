@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "720755",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 720755,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Interview with Adam Brody and Evan Morgan",
+        "key": "i5fyyfBRY64",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "683ed236ce37888c4fad85a0",
+        "published_at": "2025-02-13T15:51:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clip - He's Lying",
+        "key": "7eE4YSvkzx4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6068c5afebb99d007028af24",
+        "published_at": "2021-01-29T17:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clip - In Quotes",
+        "key": "FNqolIJSMn8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "66435d0d140b7fc7fab8a283",
+        "published_at": "2021-01-20T18:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Extended Preview",
+        "key": "cdGhmPMvV9g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "66435cf7e1f7abc214961499",
+        "published_at": "2021-01-19T22:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clip - I Used To Be A Kid Detective",
+        "key": "uUV2tAk7pLc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "66435d03c942e3a0e135cbdc",
+        "published_at": "2021-01-07T17:00:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "KEyiKNXsVGo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f84c73e23bcf400351b870a",
+        "published_at": "2020-10-12T21:00:03.000Z"
+      }
+    ]
+  }
+}

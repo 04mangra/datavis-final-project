@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "982768",
+  "video_languages": [
+    "en",
+    "tr",
+    "null"
+  ],
+  "videos": {
+    "id": 982768,
+    "results": [
+      {
+        "iso_639_1": "tr",
+        "iso_3166_1": "TR",
+        "name": "Bar\u0131\u015f Akarsu \"Merhaba\" | Fragman",
+        "key": "UywgASzTMS4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "646eadd81130bd01ed8e9205",
+        "published_at": "2022-10-18T12:30:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser",
+        "key": "eIUgdcV24dA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": false,
+        "id": "62bc4ec0097c49008b8a3552",
+        "published_at": "2022-06-28T20:51:37.000Z"
+      }
+    ]
+  }
+}

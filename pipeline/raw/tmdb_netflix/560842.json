@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "560842",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 560842,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "ACHOURA Bande Annonce VF (2022) Horreur",
+        "key": "JZsreAQ_A7Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "634aa3b1501cf2007f6f0ee4",
+        "published_at": "2022-10-13T17:12:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Achoura | Official Teaser Trailer",
+        "key": "iAxomRwtqqw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5e78ac61a055ef00162fe82c",
+        "published_at": "2020-02-26T10:28:51.000Z"
+      }
+    ]
+  }
+}

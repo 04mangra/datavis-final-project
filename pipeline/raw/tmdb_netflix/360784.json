@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "360784",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 360784,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Breathers Attack Family",
+        "key": "T-D47jmaLXw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a187a20ab67eb5c74506451",
+        "published_at": "2026-05-25T13:00:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Look out behind you..",
+        "key": "H_xTcwK5N7A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a29b548a6fdf790be9daebf",
+        "published_at": "2025-03-24T16:00:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "0qlxTw--4qw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62e0fc41a44d0907dba88937",
+        "published_at": "2015-09-11T23:09:09.000Z"
+      }
+    ]
+  }
+}

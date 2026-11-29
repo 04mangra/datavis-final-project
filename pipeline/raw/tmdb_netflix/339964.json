@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "339964",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 339964,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Valerian and the City of a Thousand Planets (2017) Teaser",
+        "key": "BASgoRz72R0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": false,
+        "id": "5a2d86000e0a264cca14f047",
+        "published_at": "2017-12-10T19:08:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Valerian and the City of a Thousand Planets Trailer #1 (2017) | Movieclips Trailers",
+        "key": "_shrCoqWh9k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5a05a0519251417e12017c0e",
+        "published_at": "2017-05-24T13:30:01.000Z"
+      }
+    ]
+  }
+}

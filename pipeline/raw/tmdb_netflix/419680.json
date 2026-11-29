@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "419680",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 419680,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "John Cena Gets a Piece of Mark Wahlberg's Mind",
+        "key": "79Plwm-QR6I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6784972cb9094c7dfebb280d",
+        "published_at": "2025-01-12T12:59:59.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer #2",
+        "key": "hTKMUn87SxA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "59f70e20925141422102f948",
+        "published_at": "2017-09-06T13:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "huaGQdrkrK0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "594330a2c3a3686c59016144",
+        "published_at": "2017-06-15T16:00:07.000Z"
+      }
+    ]
+  }
+}

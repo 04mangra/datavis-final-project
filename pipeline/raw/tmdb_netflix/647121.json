@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "647121",
+  "video_languages": [
+    "en",
+    "tr",
+    "null"
+  ],
+  "videos": {
+    "id": 647121,
+    "results": [
+      {
+        "iso_639_1": "tr",
+        "iso_3166_1": "TR",
+        "name": "KARANLIK GECE | fragman | 28 Nisan'dan itibaren #Ba\u015fkaSinema'da!",
+        "key": "411-nWphER8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6447e7b721118f050df37927",
+        "published_at": "2023-04-24T14:29:40.000Z"
+      }
+    ]
+  }
+}

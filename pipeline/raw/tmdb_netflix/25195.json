@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "25195",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 25195,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "She Wasn't Expecting This - Extended Preview",
+        "key": "wA3ImZguCEw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65e24ef3daf57c01629c7918",
+        "published_at": "2024-02-29T17:00:54.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Car Ride Turned Bad",
+        "key": "NZ6s8W_xft4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65d7c281c390c5017cfb405d",
+        "published_at": "2024-02-18T20:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Film Trailer",
+        "key": "wUwju8fo9tQ",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "683c351ca81008c2747ba565",
+        "published_at": "2010-02-08T12:58:35.000Z"
+      }
+    ]
+  }
+}

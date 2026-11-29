@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "168055",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 168055,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Love Is in the air / Amour et Turbulences (2013) - Trailer English Subs",
+        "key": "5CpZHYl9kro",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec701c3a368544800a051",
+        "published_at": "2013-05-07T10:07:45.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Amour & Turbulences - Bande annonce officielle HD - Au cin\u00e9ma le 3 Avril",
+        "key": "cnLqFJwNQiA",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ab49e6b9251417af9016edd",
+        "published_at": "2013-02-22T14:19:02.000Z"
+      }
+    ]
+  }
+}

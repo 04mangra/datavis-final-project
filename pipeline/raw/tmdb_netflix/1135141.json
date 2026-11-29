@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "1135141",
+  "video_languages": [
+    "en",
+    "tl",
+    "null"
+  ],
+  "videos": {
+    "id": 1135141,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ang Pangarap Kong Oskars Official Trailer",
+        "key": "qaATuQrFZ1w",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "6479c3b30e29a20116ac0bae",
+        "published_at": "2023-06-02T10:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ang Pangarap Kong Oskars Teaser",
+        "key": "3dxQtv_Oouc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6479c3de1749730118702dfd",
+        "published_at": "2023-05-16T04:47:32.000Z"
+      }
+    ]
+  }
+}

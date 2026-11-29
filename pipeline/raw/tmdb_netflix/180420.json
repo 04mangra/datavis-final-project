@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "180420",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 180420,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "La Cit\u00e9 Rose - Bande annonce",
+        "key": "HxUfc2851jc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ab40dc4c3a368619701097a",
+        "published_at": "2013-01-31T14:40:23.000Z"
+      }
+    ]
+  }
+}

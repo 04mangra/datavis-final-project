@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "433501",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 433501,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer",
+        "key": "6tGCaioscqQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "604834514284ea005ae31e54",
+        "published_at": "2021-03-09T18:19:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official UK Trailer",
+        "key": "wkj6_HnbAW0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f3686a7111da100366c3fc4",
+        "published_at": "2018-07-18T11:13:17.000Z"
+      }
+    ]
+  }
+}

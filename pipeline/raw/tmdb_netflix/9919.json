@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "9919",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9919,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Andie Anderson was always the moment.",
+        "key": "b2boccgqM2w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a584766a4c2fd192ed016b6",
+        "published_at": "2026-06-29T17:00:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Poker Night",
+        "key": "ioQWjPWp7us",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69f13c6256d4f6a5e262908a",
+        "published_at": "2026-04-23T13:01:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Couples Therapy",
+        "key": "HW9o2zP_CAU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69d3d1429b18d1ffe53e3872",
+        "published_at": "2026-03-27T19:00:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Shower\" Clip",
+        "key": "uhr-0FReuHY",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": true,
+        "id": "63e587fef48b34008cb6bbae",
+        "published_at": "2023-02-09T16:59:59.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kate Hudson on Her Chemistry With Matthew McConaughey And Acting in Rom Coms | A Life in Pictures",
+        "key": "xcBrLhlSgGw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "655ce96053866e0139e56932",
+        "published_at": "2022-12-22T17:00:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "All's Fair in Love and War Clip",
+        "key": "g-Wh_sUp2Gw",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": true,
+        "id": "62731b28676ce20067bd1b6b",
+        "published_at": "2022-02-04T16:59:47.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Classic Trailer",
+        "key": "2ZMGk_Ml1fc",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "62731b58676ce20067bd1bfe",
+        "published_at": "2013-02-08T08:44:47.000Z"
+      }
+    ]
+  }
+}

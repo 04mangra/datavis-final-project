@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "77931",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 77931,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Voice Cast Featurette",
+        "key": "5s8M4iySWwg",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "6157125881c7be008e0dbdca",
+        "published_at": "2013-07-31T19:38:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Britney Spears - Ooh La La (From The Smurfs 2)",
+        "key": "NVcSNnqRD0c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": false,
+        "id": "5681914fc3a3684be9010d3d",
+        "published_at": "2013-07-11T16:00:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "W-yEIIMtwCA",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "58ff09eac3a3685331005d09",
+        "published_at": "2013-06-20T06:52:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "t0TJDEY3u9Y",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "58ff0a8092514107ba0067cd",
+        "published_at": "2012-12-19T00:33:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Smurfs 2 Official Teaser #1 (2013) - Animation Movie HD",
+        "key": "xuhhWQp04bM",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "6157120d4d67910043b65e0b",
+        "published_at": "2012-11-20T16:44:55.000Z"
+      }
+    ]
+  }
+}

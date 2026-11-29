@@ -1,0 +1,168 @@
+{
+  "tmdb_id": "324552",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 324552,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Movie Clip - 'Car Chase\u2019",
+        "key": "Wp3EE71PINI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "58bded9b9251413407006629",
+        "published_at": "2017-02-17T23:30:47.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Clip - 'You Working'",
+        "key": "Ib21sMpp8yo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "58bdedcec3a36866a504f4cd",
+        "published_at": "2017-02-08T20:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official TV Spot \u2013 \u2018Blown Away\u2019",
+        "key": "SePzcWrzexE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6a2720b0edf58fb77619351a",
+        "published_at": "2017-02-07T20:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Pre-Game TV Spot \u2013 \u2018Shade\u2019",
+        "key": "bQN5U7DbJdk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58bdedb69251416084054f6a",
+        "published_at": "2017-02-05T21:08:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Training Featurette",
+        "key": "ZABJ1bzrZvI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "58cfcef19251415a61037976",
+        "published_at": "2017-02-01T10:57:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official TV Spot \u2013 \u2018Tactical'",
+        "key": "NSoqIF_Ykns",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6a2721e5f0b70787e0193587",
+        "published_at": "2017-01-30T18:00:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Clip - 'Suited Up'",
+        "key": "y7pLCd7BgZA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "58cfce9ec3a36811ce004deb",
+        "published_at": "2017-01-26T21:41:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official TV Spot \u2013 \u2018I\u2019m Back\u2019",
+        "key": "CB8LUZjg-RI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6a27209dd0c7f650469545ff",
+        "published_at": "2017-01-23T19:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official TV Spot \u2013 \u2018Enjoy Your Party\u2019",
+        "key": "lgxWQADcWXI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6a2724520a24b1ec9f954648",
+        "published_at": "2017-01-23T19:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer 2",
+        "key": "LZrX9mffH8Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58cfcec29251415a61037950",
+        "published_at": "2016-12-19T17:00:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer -\u2018Wick Goes Off\u2019",
+        "key": "ChpLV9AMqm4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6a272067d0c7f650469545f0",
+        "published_at": "2016-12-19T17:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer - 'Good To See You Again'",
+        "key": "nMqETeQrgqU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58bded81925141126a03660d",
+        "published_at": "2016-10-08T19:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser Trailer",
+        "key": "Sx1Qm3gavRg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58cfcf2bc3a36851040330d8",
+        "published_at": "2016-10-08T18:58:39.000Z"
+      }
+    ]
+  }
+}

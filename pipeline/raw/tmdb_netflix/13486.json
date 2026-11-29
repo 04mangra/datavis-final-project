@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "13486",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 13486,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Scorpion King 2: Rise of a Warrior",
+        "key": "QfXkQaNbOqQ",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec674c3a36854480024fc",
+        "published_at": "2008-08-01T18:58:30.000Z"
+      }
+    ]
+  }
+}

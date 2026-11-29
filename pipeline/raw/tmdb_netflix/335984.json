@@ -1,0 +1,120 @@
+{
+  "tmdb_id": "335984",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 335984,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official 4K Trailer",
+        "key": "geFtxCSz8xI",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "6209ebbadd83fa00dd511975",
+        "published_at": "2021-11-08T18:59:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Movie Preview",
+        "key": "xJstpxWEsSQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "615f9c1a22f5d70065354078",
+        "published_at": "2020-05-30T17:59:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"2036: Nexus Dawn\" Short",
+        "key": "UgsS3nhRRzQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5a6512f89251410b2702c3cd",
+        "published_at": "2017-08-30T16:07:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer 2",
+        "key": "dZOaI_Fn5o4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5add3b17c3a36803fa02a5f8",
+        "published_at": "2017-07-17T12:11:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ridley Scott Featurette",
+        "key": "BFPb308r6u4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5a6513520e0a2619fe02f0ff",
+        "published_at": "2017-06-22T14:03:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Time to Live\" Featurette",
+        "key": "BBsjZgu7T2U",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5a6513210e0a2619f202da8e",
+        "published_at": "2017-06-22T14:02:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "gCcx85zbxz4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "596db7aac3a3687fae008aaf",
+        "published_at": "2017-05-08T16:35:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer Tease",
+        "key": "JUgbntoMyW8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "590e20fe9251414eca011dfa",
+        "published_at": "2017-05-05T16:00:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Announcement",
+        "key": "haXvp8M9Cog",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58ba7bd3c3a36866af01b300",
+        "published_at": "2016-12-19T15:51:17.000Z"
+      }
+    ]
+  }
+}

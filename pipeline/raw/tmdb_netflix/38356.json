@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "38356",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 38356,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Theatrical Trailer",
+        "key": "XeUtb5L9iNE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "638ca70c15376c3dc705e785",
+        "published_at": "2019-04-20T04:34:38.000Z"
+      }
+    ]
+  }
+}

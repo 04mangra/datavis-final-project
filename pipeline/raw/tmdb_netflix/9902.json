@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "9902",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9902,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "_WqHuwZcENM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "69c46922c322ccdfe3ade471",
+        "published_at": "2026-03-25T00:00:43.000Z"
+      }
+    ]
+  }
+}

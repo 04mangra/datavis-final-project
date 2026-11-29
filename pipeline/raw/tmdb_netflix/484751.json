@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "484751",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 484751,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "L'intervention d'une vie - Sauver ou p\u00e9rir | Prime Video",
+        "key": "SUL0tznVpTY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6911984c13e44dda0cdd2338",
+        "published_at": "2023-04-24T16:30:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Through The Fire - UK Trailer - Starring Pierre Niney",
+        "key": "lk5mvHlJMzc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "691195c42b99e7c7694c814b",
+        "published_at": "2019-07-11T10:19:39.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Sauver ou P\u00e9rir - Bande Annonce VF",
+        "key": "guSf6fw_UnM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b48bfb992514168e2015d46",
+        "published_at": "2018-07-13T09:00:03.000Z"
+      }
+    ]
+  }
+}

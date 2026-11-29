@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "40975",
+  "video_languages": [
+    "en",
+    "de",
+    "null"
+  ],
+  "videos": {
+    "id": 40975,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bibi Blocksberg und das Geheimnis der blauen Eulen",
+        "key": "iLwGFzd4kFs",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": false,
+        "id": "5f327d719a358d00379689ea",
+        "published_at": "2014-05-27T22:05:58.000Z"
+      }
+    ]
+  }
+}

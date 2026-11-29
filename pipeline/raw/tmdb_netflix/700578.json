@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "700578",
+  "video_languages": [
+    "en",
+    "de",
+    "null"
+  ],
+  "videos": {
+    "id": 700578,
+    "results": [
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "Offizieller Trailer",
+        "key": "4b2Dmkqq1Ok",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5fb8dd591bf266003e936ae0",
+        "published_at": "2020-10-08T10:50:55.000Z"
+      }
+    ]
+  }
+}

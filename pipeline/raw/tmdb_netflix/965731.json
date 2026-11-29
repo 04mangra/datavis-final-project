@@ -1,0 +1,73 @@
+{
+  "tmdb_id": "965731",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 965731,
+    "results": [
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300eHiGH\uff06LOW THE WORST X\u300fMusic Trailer\u3014\u30a2\u30af\u30b7\u30e7\u30f3\u7bc7\u3015\uff0fPSYCHIC FEVER\u300cWARRIORS\u300d\u30109.9\uff08Fri.\uff09ROADSHOW\u3011",
+        "key": "R5ZBNWTh3JQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": false,
+        "id": "633a15f723bcf4009181812d",
+        "published_at": "2022-08-31T03:00:16.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300eHiGH\uff06LOW THE WORST X\u300fTVCM\u3014\u30a2\u30af\u30b7\u30e7\u30f3\u7bc7\u3015\u30109.9\uff08Fri.\uff09ROADSHOW\u3011",
+        "key": "2AnHV7KSleg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": false,
+        "id": "633a1609cf48a1007a7daf7a",
+        "published_at": "2022-08-25T12:40:08.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300eHiGH\uff06LOW THE WORST X\u300f\u672c\u4e88\u544a\u30109.9\uff08Fri.\uff09ROADSHOW\u3011",
+        "key": "IhJUtMe-SkY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "633a1611c2ff3d00823ec490",
+        "published_at": "2022-07-21T13:30:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\u3010\u672c\u7de8\u6620\u50cf\u521d\u89e3\u7981\u3011\u6620\u753b\u300eHiGH\uff06LOW THE WORST X\u300f\u7279\u5831\u30109.9\uff08Fri.\uff09ROADSHOW\u3011",
+        "key": "K1zSoZIlP04",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "6261760ffbe36f00a1d19062",
+        "published_at": "2022-04-20T22:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\u201dHiGH&LOW THE WORST\" Trailer\uff08ENGLISH\uff09",
+        "key": "fQHStGrqXv0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "642298f92dc9dc00a02de08b",
+        "published_at": "2020-09-17T23:00:06.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "tmdb_id": "1581",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1581,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "20th Anniversary Trailer",
+        "key": "NLVLsyE4uUA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6ad9548f05a3e850067289a9",
+        "published_at": "2026-10-21T16:00:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Amanda Meets Graham's Girls",
+        "key": "Wwbm1A_ta20",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6968c7468a7b3cbd1401a6d1",
+        "published_at": "2025-12-30T20:00:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Amanda Realizes She's In Love With Graham",
+        "key": "JCmmRxkiSe4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6436736d1f748b0077151909",
+        "published_at": "2021-12-23T16:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"I'm Looking For Corny In My Life\"",
+        "key": "mt4UjbYHV_8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64367343946318009a2e25eb",
+        "published_at": "2021-12-21T15:59:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Iris Breaks Things Off With Jasper",
+        "key": "kqQZx2toz4k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "643673a9aede5900f408b9e3",
+        "published_at": "2021-12-20T15:59:59.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"I Finally Know What I Want And What I Want Is You\"",
+        "key": "B0Hxbsn_Eww",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "643674aafd4f800077d3828e",
+        "published_at": "2021-12-18T15:59:47.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Three Musketeers",
+        "key": "Y4FfBYdzVOg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6436738c9ac53500e3660cd4",
+        "published_at": "2021-12-17T15:59:54.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Amanda & Graham Have A Cute Date!",
+        "key": "UTxRMV4rw04",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "643674efaede5900d5af15c5",
+        "published_at": "2021-12-16T15:59:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"You're The Leading Lady\"",
+        "key": "GCs181gByx4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64367427aede5900f408ba11",
+        "published_at": "2021-12-14T15:59:50.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Iris Meets Arthur",
+        "key": "6pICN0bS8q8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6436745f946318012638c422",
+        "published_at": "2021-12-13T15:59:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "wk9caHO3pW0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "61a60e5cb458b80046e815bc",
+        "published_at": "2021-11-29T17:00:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "New Years Eve Celebrations",
+        "key": "lovMNna0QKI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64367401945d3600dfc8579a",
+        "published_at": "2020-12-30T16:00:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Amanda Meets Graham's Daughters",
+        "key": "QMjmMIAjIK0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "643674c41f748b00f448707e",
+        "published_at": "2020-12-26T16:00:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Someone's Having A Party Tonight\"",
+        "key": "_zD8QTxbaiY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64367410fd4f8000d398686a",
+        "published_at": "2020-12-23T16:00:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Iris Finds Out About Amanda And Graham",
+        "key": "kvk9WgUJiDs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6436735c1f748b00d5ef4326",
+        "published_at": "2020-12-22T16:00:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "First 10 Minutes",
+        "key": "JDQIE9_AXOU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62b5b8609ae6130584684d79",
+        "published_at": "2020-12-21T18:00:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Graham Drunkenly Kisses Amanda",
+        "key": "sDn5dTxCYd4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6436737c1f748b0097164020",
+        "published_at": "2020-12-01T17:00:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Vacation For One",
+        "key": "xP97C_-fYjk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64367441945d3600dfc857c0",
+        "published_at": "2020-12-01T17:00:17.000Z"
+      }
+    ]
+  }
+}

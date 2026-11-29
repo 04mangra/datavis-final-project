@@ -1,0 +1,85 @@
+{
+  "tmdb_id": "639564",
+  "video_languages": [
+    "en",
+    "de",
+    "null"
+  ],
+  "videos": {
+    "id": 639564,
+    "results": [
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "Die K\u00e4nguru-Chroniken | Making-of #3 | Deutsch HD",
+        "key": "PdNyfSNSUn4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "622b25c812c6040046181f5b",
+        "published_at": "2020-04-22T15:02:42.000Z"
+      },
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "Die K\u00e4nguru-Chroniken | Making-of #2 | Deutsch HD",
+        "key": "EBHUXOHU1Zs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "622b25c1eda4b70044c3fbb9",
+        "published_at": "2020-04-22T12:00:32.000Z"
+      },
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "Die K\u00e4nguru-Chroniken | Making-of #1 | Deutsch HD",
+        "key": "pQFtJOa5NdQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "622b25b8eda4b700182b31d3",
+        "published_at": "2020-04-22T08:10:34.000Z"
+      },
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "Die K\u00e4nguru-Chroniken | Sneak Peek | Deutsch HD",
+        "key": "d_TVhxbYWL8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "622b25899a3c490071f25bf5",
+        "published_at": "2020-04-02T09:38:04.000Z"
+      },
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "Die K\u00e4nguru-Chroniken | Offizieller Trailer | Deutsch HD",
+        "key": "qjYJFsZOe7w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5df26178839d930016499058",
+        "published_at": "2019-12-12T08:45:55.000Z"
+      },
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "Die K\u00e4nguru-Chroniken | Epic Teaser | Deutsch HD",
+        "key": "gR1hrErxKeo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "622b2638069f0e001da505cf",
+        "published_at": "2019-11-15T08:15:11.000Z"
+      }
+    ]
+  }
+}

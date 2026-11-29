@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "416194",
+  "video_languages": [
+    "en",
+    "no",
+    "null"
+  ],
+  "videos": {
+    "id": 416194,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "094n7ami6N0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c14ebb90e0a2603823c79b9",
+        "published_at": "2018-10-29T17:00:57.000Z"
+      },
+      {
+        "iso_639_1": "no",
+        "iso_3166_1": "NO",
+        "name": "TRAILER 2 | P\u00e5 kino 31. august",
+        "key": "euRXObrg0M8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "647968fee323f300e523a23f",
+        "published_at": "2018-06-13T08:00:09.000Z"
+      },
+      {
+        "iso_639_1": "no",
+        "iso_3166_1": "NO",
+        "name": "TRAILER | P\u00e5 kino 31. august",
+        "key": "Xx4H-JtdAR0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f2fb9bd559d220038725164",
+        "published_at": "2018-05-02T12:04:25.000Z"
+      }
+    ]
+  }
+}

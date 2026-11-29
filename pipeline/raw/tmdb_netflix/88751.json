@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "88751",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 88751,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Volcano Eruption",
+        "key": "QlNaCHlT4vw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a170528885bb4f583634ba7",
+        "published_at": "2026-04-25T14:00:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "Dk0v8pe7tzw",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "6a170591276f78d47f27b426",
+        "published_at": "2014-07-09T00:16:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Theatrical Trailer",
+        "key": "t8KSA-fhGBU",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "6a1705a8c23cea97dac024d8",
+        "published_at": "2014-07-08T23:28:28.000Z"
+      }
+    ]
+  }
+}

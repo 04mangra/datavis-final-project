@@ -1,0 +1,192 @@
+{
+  "tmdb_id": "156022",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 156022,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Will The Equalizer Light Up This First Date? \ud83d\ude32 \u2764\ufe0f | Cinema Dates",
+        "key": "6efuGOv8rWI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "658f27449ac535276204ec02",
+        "published_at": "2023-11-30T20:02:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Mashup",
+        "key": "82jMI0-kQ1c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "65b16adb2fe2fa01723d051c",
+        "published_at": "2014-12-04T19:16:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "EXCLUSIVE INTERVIEW #TheEqualizer - Denzel & Antoine team up",
+        "key": "IdWz_uw86IY",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "5f45f3a32da846003339587b",
+        "published_at": "2014-09-29T14:22:57.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Exclusive Interview #TheEqualizer - Chlo\u00eb Grace Moretz & Denzel Washington",
+        "key": "Plu2rdE14tc",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "5f45f36a71f095003482c6bb",
+        "published_at": "2014-09-26T16:50:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "EXCLUSIVE INTERVIEW #TheEqualizer - McCall's nature",
+        "key": "6E6BYZBFebI",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "5f45f37a99d5c30035bffd45",
+        "published_at": "2014-09-26T16:37:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Exception\" - In Theaters Now!",
+        "key": "rWgkoZdRZ5g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "65b16ac3dd926a01394cf69a",
+        "published_at": "2014-09-26T15:24:41.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "EXCLUSIVE INTERVIEW #TheEqualizer - Hammer",
+        "key": "C9iBYriubw8",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "5f45f3340d11f20034b5ed27",
+        "published_at": "2014-09-26T08:08:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Exclusive Interview with Denzel Washington & Antoine Fuqua - Street Justice Vigilantism",
+        "key": "0xn5atjB40U",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "5f45f30d99d5c30034bde2b1",
+        "published_at": "2014-09-25T09:28:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Change Your World\"",
+        "key": "KcTu7hC5PR0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65b16b772790bf0151562f06",
+        "published_at": "2014-09-16T01:53:59.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Extended International Clip",
+        "key": "KrXCDPxCmwE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "54215e5dc3a36818d5001445",
+        "published_at": "2014-09-15T16:01:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Sound Skills\" TV Spot",
+        "key": "dQv2_uecoyU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "65b1699c15c6360172aabf6e",
+        "published_at": "2014-09-05T19:11:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Online Trailer",
+        "key": "BP_FwE0Z7no",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "65b16b2a3c43440151662ca0",
+        "published_at": "2014-09-04T22:00:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Modern Hero Featurette",
+        "key": "gqMssiBeNac",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "65b16aaadd926a01944d6091",
+        "published_at": "2014-08-21T20:45:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Safe",
+        "key": "gwYnck_clHY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "65b16965ea37e00172e48191",
+        "published_at": "2014-08-16T18:50:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "VjctHUEmutw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dd436c5e267de00169bb2ad",
+        "published_at": "2014-06-16T16:07:14.000Z"
+      }
+    ]
+  }
+}

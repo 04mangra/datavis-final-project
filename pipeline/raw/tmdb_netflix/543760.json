@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "543760",
+  "video_languages": [
+    "en",
+    "es",
+    "null"
+  ],
+  "videos": {
+    "id": 543760,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"The Chambermaid\"  Trailer",
+        "key": "FR2jrrwoor0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5c34332a9251414822dc6a86",
+        "published_at": "2018-08-22T12:51:00.000Z"
+      }
+    ]
+  }
+}

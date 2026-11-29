@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "96599",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 96599,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Eden Trailer",
+        "key": "TH0Y05gRNo0",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "66e8a0b37b74014a8ea1aa42",
+        "published_at": "2013-07-11T05:49:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "EDEN - Theatrical trailer (Official)",
+        "key": "QOlofH73ndQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "66e89f634bbab4de9b617d76",
+        "published_at": "2013-02-28T23:48:15.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "7484",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 7484,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "YHQAL6s3Mk8",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "68e1ca46b683c4ec089ca66d",
+        "published_at": "2024-08-23T12:37:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Voices Behind The Stars",
+        "key": "gszGiWYKqs0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "614b2d31cf9ba300487cd2c6",
+        "published_at": "2021-07-29T15:00:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer 2",
+        "key": "y4x6xADsOX8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "58b791ef9251412732000706",
+        "published_at": "2015-11-20T02:34:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser",
+        "key": "_MTwrhZVx_c",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Teaser",
+        "official": false,
+        "id": "58b7921a9251412744000734",
+        "published_at": "2015-11-20T02:11:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Technology Reel",
+        "key": "YcolI0cDAJk",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "614b2d4ccf9ba3002b70284d",
+        "published_at": "2014-06-03T18:12:54.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Behind the Scenes",
+        "key": "dvUH2YLpBUg",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Behind the Scenes",
+        "official": false,
+        "id": "614b2d1b609750004394d2e0",
+        "published_at": "2007-07-17T20:47:49.000Z"
+      }
+    ]
+  }
+}

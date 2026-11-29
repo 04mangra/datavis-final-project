@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "10030",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 10030,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Good Luck Chuck (2007) Trailer",
+        "key": "8VoPV8_s9Ec",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5a2d799ec3a3680b93153849",
+        "published_at": "2017-12-10T18:14:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Good Luck Chuck (3/11) Movie CLIP - I Know About the Charm (2007) HD",
+        "key": "W2OKX-PIpco",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": false,
+        "id": "5a7796f3925141775c006abb",
+        "published_at": "2013-03-07T02:01:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Good Luck Chuck (5/11) Movie CLIP - Mate Selection (2007) HD",
+        "key": "tu0NflL0_9c",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": false,
+        "id": "5a7796d692514177660068f1",
+        "published_at": "2013-03-07T02:01:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Good Luck Chuck (10/11) Movie CLIP - Got Me Looking So Crazy (2007) HD",
+        "key": "LzJEXl2ie4E",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": false,
+        "id": "5a77971cc3a368227b007c7e",
+        "published_at": "2013-03-07T00:24:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Good Luck Chuck - Official Trailer - on DVD Now!",
+        "key": "AG6kMQuTyX0",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c956ebc0e0a2645f4512e7e",
+        "published_at": "2007-10-09T09:59:41.000Z"
+      }
+    ]
+  }
+}

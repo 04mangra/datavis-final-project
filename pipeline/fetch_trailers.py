@@ -164,10 +164,10 @@ def trailer_candidates(record):
 
 # --- Stage 2: YouTube (one cache file per batch) ----------------------------
 
-def load_youtube_cache():
+def load_youtube_cache(cache_dir=YT_CACHE):
     """Return (video items by ID, set of every ID ever requested)."""
     items, requested = {}, set()
-    for path in sorted(YT_CACHE.glob("batch_*.json")):
+    for path in sorted(cache_dir.glob("batch_*.json")):
         batch = json.loads(path.read_text(encoding="utf-8"))
         requested.update(batch["requested_ids"])
         for item in batch["response"].get("items", []):
@@ -175,9 +175,9 @@ def load_youtube_cache():
     return items, requested
 
 
-def fetch_youtube(video_ids, api_key):
+def fetch_youtube(video_ids, api_key, cache_dir=YT_CACHE):
     """Fetch stats for any video IDs not already cached; return all items by ID."""
-    items, requested = load_youtube_cache()
+    items, requested = load_youtube_cache(cache_dir)
     # Each batch file stores the IDs it *asked* for, not just the ones YouTube
     # returned. So deleted/private videos count as done and aren't re-bought on
     # every run, and the batch boundaries don't need to be reproducible.
@@ -186,7 +186,7 @@ def fetch_youtube(video_ids, api_key):
     log.info("YouTube: %d videos cached, %d to fetch in %d batch(es)",
              len(requested & set(video_ids)), len(todo), len(batches))
 
-    existing = [int(p.stem.split("_")[1]) for p in YT_CACHE.glob("batch_*.json")]
+    existing = [int(p.stem.split("_")[1]) for p in cache_dir.glob("batch_*.json")]
     next_num = max(existing, default=0) + 1
     for i, ids in enumerate(batches):
         try:
@@ -198,7 +198,7 @@ def fetch_youtube(video_ids, api_key):
             log.error("YouTube quota exceeded after %d of %d batches. Progress is cached; "
                       "rerun after the quota resets (midnight Pacific).", i, len(batches))
             raise
-        write_atomic(YT_CACHE / f"batch_{next_num:04d}.json",
+        write_atomic(cache_dir / f"batch_{next_num:04d}.json",
                      json.dumps({"requested_ids": ids, "response": resp}, indent=2))
         next_num += 1
         for item in resp.get("items", []):

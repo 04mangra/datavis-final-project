@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "7345",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 7345,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "First Five Minutes ft. Daniel Day-Lewis",
+        "key": "d1VGlpshNqY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68b31b80fd136946b73efa8d",
+        "published_at": "2025-08-30T12:59:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "There Will Be Blood (2007) Original Trailer [FHD]",
+        "key": "-bEwlq_7f4s",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "68e12b3ed1a74a590bf81022",
+        "published_at": "2024-04-19T15:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "0FIm5ATyAY0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5bb9cac0c3a3682418025d6d",
+        "published_at": "2016-07-22T14:00:01.000Z"
+      }
+    ]
+  }
+}

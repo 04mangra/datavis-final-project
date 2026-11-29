@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "413644",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 413644,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Son of Bigfoot - Official Trailer (2018)",
+        "key": "hNqBAdBR8_k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "680fc052dde6e180f680f288",
+        "published_at": "2018-03-28T22:47:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "SON OF BIGFOOT - Official Trailer - An Original Animation",
+        "key": "_7-Fpqa0TLg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "680fc253930c895e280f9ad5",
+        "published_at": "2017-06-02T14:16:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "SON OF BIGFOOT - Teaser Trailer",
+        "key": "03H6wTxX7zs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "680fc35110d1e453d2eb516e",
+        "published_at": "2017-04-04T08:07:04.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "736769",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 736769,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Juel Taylor and Franco-Giacomo Carbone on THEY CLONED TYRONE",
+        "key": "mNfCDIK-19g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "66263f76af95900164689884",
+        "published_at": "2024-04-05T03:20:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "First Film: How Juel Taylor Made They Cloned Tyrone",
+        "key": "CLsgH7Ej0QA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "64e39dbcb77d4b11401c0527",
+        "published_at": "2023-08-10T17:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Blooper Reel",
+        "key": "pzjdrbBgHT8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Bloopers",
+        "official": true,
+        "id": "64d35f80db4ed600e2b4e77b",
+        "published_at": "2023-07-27T15:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "2S3M1xFVdVg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6488758dbf31f250570811e2",
+        "published_at": "2023-06-13T13:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser",
+        "key": "8AWIF8maEP4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "632f4b3d2a210c007fd140bc",
+        "published_at": "2022-09-24T18:12:00.000Z"
+      }
+    ]
+  }
+}

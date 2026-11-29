@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "885184",
+  "video_languages": [
+    "en",
+    "te",
+    "null"
+  ],
+  "videos": {
+    "id": 885184,
+    "results": [
+      {
+        "iso_639_1": "te",
+        "iso_3166_1": "IN",
+        "name": "Official Trailer",
+        "key": "BSPbF25_s8M",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "6410b7e4e18e3f07d055537a",
+        "published_at": "2023-03-14T11:29:02.000Z"
+      },
+      {
+        "iso_639_1": "te",
+        "iso_3166_1": "IN",
+        "name": "Official Teaser",
+        "key": "qrtcNKCc-fo",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "63edef091b7294007c4ab1b4",
+        "published_at": "2023-01-30T10:37:43.000Z"
+      },
+      {
+        "iso_639_1": "te",
+        "iso_3166_1": "IN",
+        "name": "Spark of Dasara",
+        "key": "GT7th52DKj0",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "6236e79f209f180045aa67be",
+        "published_at": "2022-03-20T06:04:40.000Z"
+      },
+      {
+        "iso_639_1": "te",
+        "iso_3166_1": "IN",
+        "name": "Siren Of Dasara",
+        "key": "retamiUoLEI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "61695ebf6bdec300662d1096",
+        "published_at": "2021-10-15T08:24:44.000Z"
+      }
+    ]
+  }
+}

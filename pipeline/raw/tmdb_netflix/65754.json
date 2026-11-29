@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "65754",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 65754,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE GIRL WITH THE DRAGON TATTOO - Becoming The Character Feature",
+        "key": "LSGOGZ7qh10",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Featurette",
+        "official": true,
+        "id": "66959889d88353f47196735e",
+        "published_at": "2012-05-22T14:05:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "DAVID FINCHER'S THE GIRL WITH THE DRAGON TATTOO FIRST 10 MINUTES",
+        "key": "dvzhlcNesfA",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Clip",
+        "official": true,
+        "id": "67df123ab8e0fea93407b490",
+        "published_at": "2012-05-08T09:36:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Girl with the Dragon Tattoo - The Big Picture - World Premiere Coverage - in cinemas 26.12.11",
+        "key": "DRnfm3uuoSI",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Featurette",
+        "official": true,
+        "id": "66959895ddf23dc6025da6ac",
+        "published_at": "2011-12-13T17:35:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE GIRL WITH THE DRAGON TATTOO - 8 Minute Trailer",
+        "key": "svucpVzRBD4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "66959875b196899478967389",
+        "published_at": "2011-11-17T21:08:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE GIRL WITH THE DRAGON TATTOO - Official Trailer - In Theaters 12/21",
+        "key": "DqQe3OrsMKI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5910dbc3c3a36864a70365b8",
+        "published_at": "2011-09-20T17:37:47.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Girl With The Dragon Tattoo - Official Teaser - In Theaters 12/21",
+        "key": "YKWXEfXGWtA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5910db1fc3a368650a035b5b",
+        "published_at": "2011-06-02T16:35:14.000Z"
+      }
+    ]
+  }
+}

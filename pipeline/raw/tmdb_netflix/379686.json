@@ -1,0 +1,228 @@
+{
+  "tmdb_id": "379686",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 379686,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LeBron James in Looney Town!",
+        "key": "4lfOCLi6W_0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "691f7111ff07ae3bce058641",
+        "published_at": "2025-11-20T19:21:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Film School: Third Period",
+        "key": "Dk8ykOsO21s",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "615c791ddb952d0062c15255",
+        "published_at": "2021-10-04T19:59:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Film School: Second Period",
+        "key": "KrotdvFq4FE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "61574c1f8e2ba600618dce62",
+        "published_at": "2021-09-27T19:59:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Film School: First Period",
+        "key": "LvUu7_R5sAE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6149d14c1689350029ff3764",
+        "published_at": "2021-09-20T19:59:50.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "7 Minute Preview",
+        "key": "goqtZqFEWcU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "615f93ba1d3563002bbe1e8e",
+        "published_at": "2021-08-19T12:00:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Family Featurette - Enter Their World",
+        "key": "3K8L0_BpFKY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": false,
+        "id": "61467adaca835400260bebc6",
+        "published_at": "2021-07-19T20:13:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Working with the Tunes Featurette",
+        "key": "sNdINq8cKjg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "61467b0722df2e0046d8899e",
+        "published_at": "2021-07-16T17:54:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Continuing the Legacy Featurette",
+        "key": "T4b5F8W4PCE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "61467ac6609750002a4196d1",
+        "published_at": "2021-07-15T15:59:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Clip",
+        "key": "40jEPV-3-Lg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "60ef72a387e63e0046ff06dc",
+        "published_at": "2021-07-06T17:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Royal Introduction Featurette",
+        "key": "Hzr8OBRDbkQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "61467a8d1b70ae0042756587",
+        "published_at": "2021-07-06T16:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Visual Journey Featurette",
+        "key": "3e3xlmHl72U",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "61467aa7ed28b9006268cb4c",
+        "published_at": "2021-07-06T14:00:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "LeBron James & Bugs Bunny Talk Space Jam: A New Legacy | The Shop: Uninterrupted",
+        "key": "ZN0x8CZu3ZU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "60f34b4262fcd3005ce65179",
+        "published_at": "2021-07-02T16:31:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Neo Ain't Got Nothing On Me",
+        "key": "_XuhVxpnIWg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "60dd812ba12856005eaef08a",
+        "published_at": "2021-07-01T00:57:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "RCsEKvz2mxs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "60c0ea30839018006edbf52d",
+        "published_at": "2021-06-09T16:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Bunny & The GOAT | ESPN 30 for 30",
+        "key": "u618jb8Pofs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "60c09983839018006edb9e6c",
+        "published_at": "2021-06-06T16:16:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot #5",
+        "key": "grW_DmTQXvg",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": false,
+        "id": "62bb60ff229ae21213ada961",
+        "published_at": "2021-05-17T20:52:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 1",
+        "key": "olXYZOsXw_o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "606868331cc4ff0058198cb6",
+        "published_at": "2021-04-03T13:00:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer Drop",
+        "key": "ADo0ULPJbuo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "607d943e713ed40058d9e0ca",
+        "published_at": "2021-04-01T16:00:06.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "tmdb_id": "296099",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 296099,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Griswold's Tartan Prancer",
+        "key": "w48XPuHsPvc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67890f3a947b19f78b978c31",
+        "published_at": "2025-01-14T15:01:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Horror Trailer",
+        "key": "_FKPbgZ6un4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "678910df1403701c991d5181",
+        "published_at": "2015-10-23T16:25:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Cast on Chris Hemsworth",
+        "key": "O5beHYPc_yQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "678911ba45f296f6011d4384",
+        "published_at": "2015-08-24T11:30:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Griswold effect featurette",
+        "key": "REKs6y-x53c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "6789127794d95839f3ad2a6f",
+        "published_at": "2015-08-24T11:29:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Debbie featurette",
+        "key": "PRz0mZET00g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "67891219e98081f5829782cd",
+        "published_at": "2015-07-31T16:40:59.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Rusty featurette",
+        "key": "1lwpqlGIbiI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "67891250e98081f582978319",
+        "published_at": "2015-07-31T16:40:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Stone featurette",
+        "key": "8zJjLIlxkNE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "678912971d4c91f6ac977a9b",
+        "published_at": "2015-07-31T09:43:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Now Playing",
+        "key": "3A_NmDYtypA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "678910975e0fbbe3e9ad1eaa",
+        "published_at": "2015-07-30T01:39:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Kevin and James\" Featurette",
+        "key": "UDmf9JB9jY4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "67890fa1b9d1d10ef1978977",
+        "published_at": "2015-07-29T23:30:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Now Playing",
+        "key": "XemojIeGFzU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "678910511403701c991d5135",
+        "published_at": "2015-07-29T02:05:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clark & Ellen featurette",
+        "key": "47LQcIKvXhk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "678911d938920393ad1d47b0",
+        "published_at": "2015-07-28T07:40:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ed Helms Interview",
+        "key": "wCTd_vR4PKg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6789103645f296f6011d4302",
+        "published_at": "2015-07-28T00:02:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Introducing the 2015 Tartan Prancer",
+        "key": "uFHehn0UOLU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "67891073e98081f582978193",
+        "published_at": "2015-07-24T16:00:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Meet the Griswolds Trailer",
+        "key": "kcWdITrMobI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "67891000e98081f58297816c",
+        "published_at": "2015-07-22T22:48:56.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Behind the Scenes with the Griswolds",
+        "key": "QTfo209VoEE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "67890fb4b9d1d10ef1978990",
+        "published_at": "2015-07-21T18:28:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot 2",
+        "key": "J6XctylDKmM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67890fdde98081f582978159",
+        "published_at": "2015-07-17T16:56:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot 1",
+        "key": "8DyHV4Z56Fc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67890fcab9d1d10ef19789a1",
+        "published_at": "2015-07-07T23:36:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Theatrical Trailer",
+        "key": "kleG7XCqOb4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5921a4899251414a7b05a5c2",
+        "published_at": "2015-06-04T03:00:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Red Band Trailer",
+        "key": "YU-42pvbBdI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5921a4bc9251414ab1057218",
+        "published_at": "2015-05-07T16:42:59.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "tmdb_id": "401469",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 401469,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Widows | Full Scene | 20th Century FOX",
+        "key": "4XfSaHv1dn4",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": true,
+        "id": "62331c82904f6d00751f458d",
+        "published_at": "2019-01-25T15:59:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Widows | The Roundtable Series: Coming Together | 20th Century FOX",
+        "key": "UsrVpVFA4HM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "62331ddc34e152001cbeab46",
+        "published_at": "2018-11-30T17:00:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Widows | The Roundtable Series: Michelle Rodriguez | 20th Century FOX",
+        "key": "3oh9uDMkTVU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "62331dd332489b00710c88f7",
+        "published_at": "2018-11-28T17:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Widows | The Roundtable Series: Gillian Flynn | 20th Century FOX",
+        "key": "yPT6XewE9aw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "62331dfdba131b001f863a81",
+        "published_at": "2018-11-23T17:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Widows | The Roundtable Series: Viola Davis | 20th Century FOX",
+        "key": "h_C4lOYYU2w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "62331cac8e8d300047abe97b",
+        "published_at": "2018-11-21T17:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Viola Davis, Daniel Kaluuya, Michelle Rodriguez & Steve McQueen on Widows | Film4 Interview Special",
+        "key": "Y-UVClnElWQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "62331761904f6d00751f3bf5",
+        "published_at": "2018-11-05T10:43:59.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Widows | The Story | 20th Century FOX",
+        "key": "0niA8aemIM4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "62331c9553866e0048511079",
+        "published_at": "2018-10-25T18:59:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Widows | Everybody Ready? | 20th Century FOX",
+        "key": "DRWPMbcjYxE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5cbc4d479251410671f79ae7",
+        "published_at": "2018-10-25T16:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Widows | Chicago | 20th Century FOX",
+        "key": "bZLHwKuSvng",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "62331ccdba131b001f863861",
+        "published_at": "2018-10-12T15:59:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Widows | The Director | 20th Century FOX",
+        "key": "DxpbFTqPx8A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "62331c6732489b00443013b2",
+        "published_at": "2018-10-10T14:59:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Widows | \"Problem Solved\" Clip | 20th Century FOX",
+        "key": "eiP9x34_pz0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62331de834e152004615800c",
+        "published_at": "2018-10-09T15:59:57.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Widows | \"I Know Why\" Clip | 20th Century FOX",
+        "key": "DAPf67LrQ10",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62331cb9db4ed6001bf35bad",
+        "published_at": "2018-09-07T13:00:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Widows | \"Pull This Off\" Clip | 20th Century FOX",
+        "key": "CPbZ4sCNNV0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62331cda904f6d0044a88844",
+        "published_at": "2018-09-05T01:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "nN2yBBSRC78",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b74ca3ec3a3687555007720",
+        "published_at": "2018-08-15T13:00:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser Trailer",
+        "key": "6S3phVSi0tI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5b74ca4d9251411da3006eec",
+        "published_at": "2018-06-04T13:00:03.000Z"
+      }
+    ]
+  }
+}

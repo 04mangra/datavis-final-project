@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "432294",
+  "video_languages": [
+    "en",
+    "hr",
+    "null"
+  ],
+  "videos": {
+    "id": 432294,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "vuP8eo8s7uI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "61e984a93a99370073c1b617",
+        "published_at": "2017-04-27T14:11:56.000Z"
+      }
+    ]
+  }
+}

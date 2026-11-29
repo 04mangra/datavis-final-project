@@ -1,0 +1,144 @@
+{
+  "tmdb_id": "400155",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 400155,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "HOTEL TRANSYLVANIA 3: SUMMER VACATION | A New Animation Style Featurette",
+        "key": "wf7M2xKp48w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "61573b3081c7be008e0e2365",
+        "published_at": "2018-09-13T15:00:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Hotel Transylvania 3: Summer Vacation Featurette - Creating Dracula (2018) | Movieclips Coming Soon",
+        "key": "dr5bKv1fsAo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "61573b45f1759c0088ebc0d0",
+        "published_at": "2018-08-24T20:39:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Hotel Transylvania 3 Summer Vacation Featurette - Creating the Music (2018) | Movieclips Coming Soon",
+        "key": "J_-O9D5MT3o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "61573b751c6329004281584c",
+        "published_at": "2018-08-17T15:39:41.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Hotel Transylvania 3: Summer Vacation Featurette with Andy Samberg and Selena Gomez | ScreenSlam",
+        "key": "R68Me9zGrIs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "61573b686f8d950044663978",
+        "published_at": "2018-07-02T23:08:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "World Premiere",
+        "key": "ylnXcGS9fmU",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "61573b9081c7be0064a05850",
+        "published_at": "2018-07-02T01:48:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Rapid Fire",
+        "key": "rtEtVaTrQqI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "61573b55dcb6a3008bc72b98",
+        "published_at": "2018-06-29T18:00:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"I See Love\" Lyric Video (Jonas Blue Feat. Joe Jonas)",
+        "key": "Iy3kdlgw2Sg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5b44c201c3a36840a402cb0c",
+        "published_at": "2018-06-29T14:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "HOTEL TRANSYLVANIA 3: SUMMER VACATION | Cruising with Monsters and The Cast Featurette",
+        "key": "UWzPNGLexfQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "61573b261c635b00447ae59f",
+        "published_at": "2018-06-27T16:30:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sneak Peek",
+        "key": "AaClwCvsmxM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5b44c20c0e0a26711002c713",
+        "published_at": "2018-05-07T13:17:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "Ku52zNnft8k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b44c1e5c3a36840a20305eb",
+        "published_at": "2018-03-21T16:00:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser",
+        "key": "d5exSS74Lh0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5b44c1edc3a3684093023176",
+        "published_at": "2017-11-16T17:00:03.000Z"
+      }
+    ]
+  }
+}

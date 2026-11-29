@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "168676",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 168676,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Company of Heroes Debut Trailer",
+        "key": "DQYeYAPFsM8",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "53dd07980e0a26481900280c",
+        "published_at": "2012-12-03T21:57:36.000Z"
+      }
+    ]
+  }
+}

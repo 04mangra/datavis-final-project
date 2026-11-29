@@ -1,0 +1,121 @@
+{
+  "tmdb_id": "568012",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 568012,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Theatrical Trailer [English Dub]",
+        "key": "4M6e4YsAKPA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dc4d7e57d2bc100133f3114",
+        "published_at": "2019-11-08T02:09:37.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u4e88\u544a",
+        "key": "_VI_72j_ErI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63fef06ac7176d0081885855",
+        "published_at": "2019-06-26T20:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [ENG SUB]",
+        "key": "S8_YwFLCh4U",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64619e1ba67254018588518c",
+        "published_at": "2019-06-26T20:00:02.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u4e88\u544a\u7de8",
+        "key": "Nl8IoIA8dsQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62be2bea2ac499004c17752a",
+        "published_at": "2019-06-26T20:00:01.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u7279\u5831\u7b2c3\u5f3e",
+        "key": "5NQxsLR8bwc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "643e45f4c6006d0315808931",
+        "published_at": "2019-04-10T21:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer 3 [ENG SUB]",
+        "key": "93EA8XQGBYM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5cf7343592514140e0ba3adb",
+        "published_at": "2019-04-10T21:00:00.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\"ONE PIECE STAMPEDE\" | Official Teaser Trailer 2",
+        "key": "-f3_oA0uwY0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6461918bef8b32011b14317a",
+        "published_at": "2019-02-20T22:00:01.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\"ONE PIECE STAMPEDE\" | Official Teaser Trailer",
+        "key": "yS9qIlJrLIE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "646191838c44b900e165c931",
+        "published_at": "2018-12-13T15:00:12.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u5287\u5834\u7248\u300eONE PIECE STAMPEDE\u300f\u7279\u5831",
+        "key": "v4cYWzTa_gQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "64619175e3fa2f0166214484",
+        "published_at": "2018-12-11T21:00:05.000Z"
+      }
+    ]
+  }
+}

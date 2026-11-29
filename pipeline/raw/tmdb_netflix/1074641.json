@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "1074641",
+  "video_languages": [
+    "en",
+    "te",
+    "null"
+  ],
+  "videos": {
+    "id": 1074641,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ramabanam Official (Hindi) Trailer | Gopichand, Jagapathi Babu, Kushboo Sundar | #Ramabanam",
+        "key": "6ldvtOItvew",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "65490a372866fa00e1f01628",
+        "published_at": "2023-05-09T12:23:59.000Z"
+      },
+      {
+        "iso_639_1": "te",
+        "iso_3166_1": "IN",
+        "name": "Ramabanam Trailer | Gopichand | Dimple Hayathi | Jagapathi Babu | Sriwass | Mickey J Meyer",
+        "key": "_U6_FD7CluI",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "6442211ecee2f604f335d0ee",
+        "published_at": "2023-04-20T15:15:03.000Z"
+      },
+      {
+        "iso_639_1": "te",
+        "iso_3166_1": "IN",
+        "name": "Vicky\u2019s First Arrow | RamaBanam | Gopichand | Sriwass | Mickey J Meyer | People Media Factory",
+        "key": "brpwqrzgt-s",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "63f4c8e615376c007819e836",
+        "published_at": "2023-02-18T11:49:48.000Z"
+      }
+    ]
+  }
+}

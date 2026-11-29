@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "560144",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 560144,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Skylines (2021) - Official Trailer (HD)",
+        "key": "rVgr8zz8OaI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "60bbad9ab0460500295bc835",
+        "published_at": "2020-10-28T22:38:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Skylines | Official Trailer (HD) | Vertical Entertainment",
+        "key": "MuuqzLwgMhY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5fdccb84d4653700404bba2f",
+        "published_at": "2020-10-23T07:59:08.000Z"
+      }
+    ]
+  }
+}

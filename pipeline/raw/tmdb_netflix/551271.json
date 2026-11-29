@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "551271",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 551271,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "MEDIEVAL | Official Clip | \"Lion's Clutches\" | Now Playing Exclusively in Theaters",
+        "key": "zLU-FHARqQE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "635ba4b695c0af007f815f12",
+        "published_at": "2022-09-10T00:47:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "MEDIEVAL | Official Clip | \"The Kidnapping Of Lady Katherine\" | Now Playing Exclusively In Theaters",
+        "key": "nTye5Ex1bFA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "635ba4aee263bb0090f3f9da",
+        "published_at": "2022-09-09T23:15:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "MEDIEVAL | Official Clip | \"Winter Is Coming\" | Now Playing Exclusively In Theaters",
+        "key": "y8wIsLHdZV0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "635ba4c235c30a00810f8fb8",
+        "published_at": "2022-09-09T19:14:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Red Band Trailer",
+        "key": "HNFk6FY5MRw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "630ff0900231f2007afdffe0",
+        "published_at": "2022-08-31T17:17:57.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "pvueouCojgM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62df739be18e3f006d00b2c2",
+        "published_at": "2022-07-25T16:30:04.000Z"
+      }
+    ]
+  }
+}

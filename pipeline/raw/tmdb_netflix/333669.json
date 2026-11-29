@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "333669",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 333669,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Take Official US Release Trailer 1 (2016) - Idris Elba Movie",
+        "key": "23I6KFna8Fk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "57f90433c3a3682e7c005e16",
+        "published_at": "2016-10-06T17:31:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "BASTILLE DAY - Official Trailer - In NZ Cinemas May 12",
+        "key": "siPk3zkTCT8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "573c3f2fc3a3683b06001cc6",
+        "published_at": "2016-02-16T09:12:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "BASTILLE DAY OFFICIAL TRAILER [Australia] May 12",
+        "key": "qaivqRaBrfs",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "573c38f7c3a3683b130020b6",
+        "published_at": "2016-02-16T09:02:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE TAKE - Official Trailer - In Cinemas Now",
+        "key": "U5R0bI8EJCQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "56c63c63c3a3680d4400415e",
+        "published_at": "2016-02-16T08:59:30.000Z"
+      }
+    ]
+  }
+}

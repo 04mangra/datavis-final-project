@@ -1,0 +1,133 @@
+{
+  "tmdb_id": "796185",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 796185,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Les Trois Mousquetaires -  D'Artagnan - Les Cascades",
+        "key": "wbe8rxkjG88",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "64cc496fe04d8a00e35f3c79",
+        "published_at": "2023-04-22T08:00:32.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Les Trois Mousquetaires -  D'Artagnan - L'ampleur du projet",
+        "key": "U0Q3S1rD0p0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "64cc493fe04d8a013a75234c",
+        "published_at": "2023-04-15T10:00:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "UK TV Spot",
+        "key": "OEuwAGK0n2g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64726f1d5cd16e0133e17e1f",
+        "published_at": "2023-04-13T15:31:53.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Les Trois Mousquetaires -  D'Artagnan - Les Com\u00e9diens",
+        "key": "KoBsMAcUVjQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "64cc4957e1faed00c7b925f5",
+        "published_at": "2023-04-08T10:00:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "UK Trailer [Subtitled]",
+        "key": "yGqfDPbKuW4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6431ffd48289a0007811d19e",
+        "published_at": "2023-03-31T13:20:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Three Musketeers - D'Artagnan / Les Trois Mousquetaires - D'Artagnan (2023) - Trailer (En [...]",
+        "key": "IAizCzFkHI0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64dd455ab77d4b113fc569d5",
+        "published_at": "2023-03-20T08:11:45.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "LES TROIS MOUSQUETAIRES : D'ARTAGNAN Bande Annonce 2 (2023) Eva Green, Fran\u00e7ois Civil",
+        "key": "ofLFZvTVMOI",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "64cc498be1faed01011ecd38",
+        "published_at": "2023-02-15T10:17:45.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Les Trois Mousquetaires -  D'Artagnan - Bande-annonce officielle 4K",
+        "key": "a_OUHJziaoE",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "63ecb1f41b7294007c4a22a5",
+        "published_at": "2023-02-15T09:00:05.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Les Trois Mousquetaires - Teaser Officiel 4K",
+        "key": "KqCiVRbwMvQ",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "639b65e004733f00a9ea622b",
+        "published_at": "2022-12-05T08:58:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser",
+        "key": "if4AL4fXrT8",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "638e7d80ba131b007a05aa45",
+        "published_at": "2022-12-05T08:58:01.000Z"
+      }
+    ]
+  }
+}

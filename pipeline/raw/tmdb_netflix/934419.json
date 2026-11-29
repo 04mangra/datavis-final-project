@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "934419",
+  "video_languages": [
+    "en",
+    "hi",
+    "null"
+  ],
+  "videos": {
+    "id": 934419,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [Subtitled]",
+        "key": "2g2sXGixh3w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6373d9e8028420007a1db3b1",
+        "published_at": "2022-11-15T12:25:34.000Z"
+      },
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Qala | Official Teaser | Tripti Dimri, Babil Khan, Swastika Mukherjee | Netflix India",
+        "key": "PLzui4qIcxo",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "632ebe347ecd280083051b1d",
+        "published_at": "2022-09-24T05:51:00.000Z"
+      },
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Phero Na Najariya Sneak Peek | Qala | Babil Khan, Swastika Mukherjee, Triptii Dimri | Netflix India",
+        "key": "JNpS1wwDCrM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "632ebe99c525c4007a2132c1",
+        "published_at": "2022-08-29T10:53:27.000Z"
+      }
+    ]
+  }
+}

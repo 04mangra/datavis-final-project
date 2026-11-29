@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "209406",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 209406,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Right Kind of Wrong official trailer HD",
+        "key": "4AkYCUDoShA",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec715c3a368544800addd",
+        "published_at": "2013-08-20T20:25:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Right Kind of Wrong Official Movie Trailer [HD]",
+        "key": "4E1tvJQRFUE",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec715c3a368544800adde",
+        "published_at": "2013-08-19T13:21:23.000Z"
+      }
+    ]
+  }
+}

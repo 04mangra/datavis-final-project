@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "6341",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 6341,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Arrow UHD Unboxing",
+        "key": "SED7Dq6Z4OE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "69f65b73df07012b0c7d0d8e",
+        "published_at": "2026-04-27T17:00:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Trailer",
+        "key": "aI_GoXZqoYs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "69aefab9878a5c966fc1cbcc",
+        "published_at": "2026-03-09T15:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "John Badham on Blue Thunder",
+        "key": "2kpaDNTfwd0",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": false,
+        "id": "533ec661c3a3685448001108",
+        "published_at": "2012-06-15T08:49:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot",
+        "key": "-sXVcdpEPJQ",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Teaser",
+        "official": false,
+        "id": "57893e3792514134bc0034ed",
+        "published_at": "2011-08-10T04:58:30.000Z"
+      }
+    ]
+  }
+}

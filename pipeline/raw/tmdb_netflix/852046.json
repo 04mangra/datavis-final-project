@@ -1,0 +1,85 @@
+{
+  "tmdb_id": "852046",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 852046,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "ATHENA | LE MAKING OF",
+        "key": "4VH79jvnJTE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "633ad12642f19f00845a20b1",
+        "published_at": "2022-09-30T11:49:26.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "ATHENA : Intro par Gavras",
+        "key": "O_XPFzrNMOc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "633cad0b87f3f2007f2fa4fb",
+        "published_at": "2022-09-28T15:00:14.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Athena (2022) Bande annonce VF",
+        "key": "I4Fr6xokozw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63063f7518864b007b184e30",
+        "published_at": "2022-08-24T15:10:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "ATHENA directed by Romain Gavras | Official Trailer | Netflix",
+        "key": "vRunUkdkK8s",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6306a8bdb04228007a5816a8",
+        "published_at": "2022-08-24T15:10:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser",
+        "key": "ahBOK08eosA",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "62bc9cc417b5ef04e41773f8",
+        "published_at": "2022-06-29T15:00:00.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "ATHENA | Teaser officiel | Netflix France",
+        "key": "qvZfgErsiJU",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Teaser",
+        "official": true,
+        "id": "6306085aaaf897007cebd35b",
+        "published_at": "2022-06-29T15:00:00.000Z"
+      }
+    ]
+  }
+}

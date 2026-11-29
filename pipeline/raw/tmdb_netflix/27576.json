@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "27576",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 27576,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Watch the new SALT trailer, starring Angelina Jolie",
+        "key": "LbkQTB-OJsk",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "58fb792b925141640b00ed63",
+        "published_at": "2010-04-05T20:41:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official SALT Trailer - In Theaters 7/23/2010",
+        "key": "QZ40WlshNwU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58fb7901c3a3687a2500e5e7",
+        "published_at": "2009-11-06T00:13:45.000Z"
+      }
+    ]
+  }
+}

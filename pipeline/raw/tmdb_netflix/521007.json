@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "521007",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 521007,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Superintelligence \u2013 Official Trailer",
+        "key": "XN6JawOGvpM",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "600cd10fe8d0b4003efb242d",
+        "published_at": "2020-11-10T15:30:13.000Z"
+      }
+    ]
+  }
+}

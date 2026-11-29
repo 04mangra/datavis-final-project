@@ -1,0 +1,73 @@
+{
+  "tmdb_id": "470211",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 470211,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Teaser AMI AMI : \"Vincent\"",
+        "key": "MnB3KpOu1GI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5ae87ed39251410d3401762b",
+        "published_at": "2018-01-16T12:12:58.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Teaser AMI-AMI : \"Tinder\"",
+        "key": "xB1oqc8mQG4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5ae87ec99251410d34017628",
+        "published_at": "2018-01-15T10:28:47.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Teaser AMI-AMI : \"La Voisine\"",
+        "key": "Ha3ywgZdZTY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5ae87eb80e0a261079019423",
+        "published_at": "2018-01-12T10:24:23.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Teaser AMI-AMI : \"LA LISTE\"",
+        "key": "RDM4DnhW1VQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5ae87ea9c3a368134e02389e",
+        "published_at": "2018-01-11T11:05:38.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "AMI-AMI - Bande Annonce VF",
+        "key": "o4wWDmZFn4c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5a8555e6c3a368637c01ce71",
+        "published_at": "2017-11-20T11:00:07.000Z"
+      }
+    ]
+  }
+}

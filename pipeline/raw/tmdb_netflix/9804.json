@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "9804",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9804,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Underwater World",
+        "key": "MSIvWEdRxkU",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "6557a1d8ca0e1700e3c890fb",
+        "published_at": "2023-11-11T20:00:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Waterworld (1995) Original Trailer [FHD]",
+        "key": "-GQZMdNtHNU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62d4bdb7c92c5d004f0c825a",
+        "published_at": "2021-05-28T14:30:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Rescuing Enola and Destroying the Smokers' Tanker in 4K HDR",
+        "key": "qaGg0UQTOVs",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "60f5da9412c604005dce1465",
+        "published_at": "2021-01-09T14:00:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Battle for the Atoll in 4K HDR",
+        "key": "AwBgI8SAHOQ",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "60f5db06f90b19005dd29d0e",
+        "published_at": "2020-07-18T13:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser Trailer",
+        "key": "vwASAMAfmAg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5c4f6de30e0a26494dd76819",
+        "published_at": "2019-01-24T13:37:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Arrow Trailer",
+        "key": "r4LLyBCz9tw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c4f25ab92514116fc4d9b78",
+        "published_at": "2019-01-21T09:18:50.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Arrow Video Story",
+        "key": "PRWlQTrd2OM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5c4f6f1d0e0a263ccdd8437c",
+        "published_at": "2019-01-18T16:08:04.000Z"
+      }
+    ]
+  }
+}

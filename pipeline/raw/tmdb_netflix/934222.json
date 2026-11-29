@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "934222",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 934222,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Arch Nemesis\"",
+        "key": "cEeNONBwlxQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "639a3ad1fb3f6100a2ea69a6",
+        "published_at": "2022-10-24T09:12:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Border Crossing\"",
+        "key": "xf3ItCeAiaw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "639a3b62a4af8f007d0578e2",
+        "published_at": "2022-10-18T15:51:44.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "DvawI3djAoI",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "639a3b860f0da500c0f0262a",
+        "published_at": "2022-09-22T15:40:56.000Z"
+      }
+    ]
+  }
+}

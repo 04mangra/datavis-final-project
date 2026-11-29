@@ -1,0 +1,109 @@
+{
+  "tmdb_id": "1010928",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 1010928,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Extrait exclusif VOLEUSES : Et si j'\u00e9tais un homme (Ad\u00e8le Exarchopoulos et M\u00e9lanie Laurent)",
+        "key": "AS-g5n_Qq74",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "654519731ac29200ffeb2371",
+        "published_at": "2023-11-03T16:00:12.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Extrait exclusif VOLEUSES : la danse ICONIQUE de M\u00e9lanie Laurent",
+        "key": "QwjYXEOwtPw",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "65438547e1ad79014bd20dd0",
+        "published_at": "2023-10-29T17:00:18.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "VOLEUSES (M\u00e9lanie Laurent, Ad\u00e8le Exarchopoulos) | Extrait Exclusif | Netflix France",
+        "key": "JAKs_mBMwS4",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "6536531191f0ea00c4237464",
+        "published_at": "2023-10-23T08:35:12.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "VOLEUSES - Bande-annonce [Le 1er novembre sur Netflix]",
+        "key": "N7ey_DhYhZA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6904fb37769fb3352ee1227a",
+        "published_at": "2023-10-04T10:44:56.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Voleuses | Bande-annonce officielle VF | Netflix France",
+        "key": "el3bY610Btw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "651d437d07216600c568d90a",
+        "published_at": "2023-10-04T10:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "WINGWOMEN Trailer Oficial | Netflix",
+        "key": "0SyleFz7Nno",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6984787ebd656d05093634f5",
+        "published_at": "2023-07-10T16:00:49.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Voleuses | Teaser officiel VF | Netflix France",
+        "key": "R3ht25yDOTQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "64abc94d6a344800ad76a361",
+        "published_at": "2023-07-10T09:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser [Subtitled]",
+        "key": "sKYasH95dak",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "64abedbce24b93013aba2b2d",
+        "published_at": "2023-07-10T09:00:00.000Z"
+      }
+    ]
+  }
+}

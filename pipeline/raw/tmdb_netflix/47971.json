@@ -1,0 +1,168 @@
+{
+  "tmdb_id": "47971",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 47971,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Kris Wu\" Featurette",
+        "key": "qq1SbW08WE8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "58f74128c3a368416d00a790",
+        "published_at": "2017-01-19T06:44:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Ruby Rose\" Featurette",
+        "key": "HPlgYeR-f1E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "58f73f579251415e0200ab1e",
+        "published_at": "2017-01-18T05:17:51.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Tony Jaa\" Featurette",
+        "key": "tCdva4euVF0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "58f73faf9251415dec00aea2",
+        "published_at": "2017-01-18T05:14:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Deepika Padukone\" Featurette",
+        "key": "UO4p2c8lUWM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "58f73f799251415dec00ae81",
+        "published_at": "2017-01-17T07:11:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Nina Dobrev\" Featurette",
+        "key": "iygwVL4TxXE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "58f74017c3a368413b00a8dd",
+        "published_at": "2017-01-17T07:01:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Donnie Yen\" Featurette",
+        "key": "GyQmD1OUZOQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "58f73f949251415e0200ab3a",
+        "published_at": "2017-01-17T06:41:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Jungle Jibbing\" Featurette",
+        "key": "WA3tXhKsa6w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "58f744b8c3a36841b000a261",
+        "published_at": "2017-01-17T06:37:56.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Back\" Spot",
+        "key": "pzjxm80GSLM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58f73fdc9251415de800ace3",
+        "published_at": "2017-01-12T18:28:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "xXx: Return of Xander Cage (2017) -\"Jungle Jibbing\" clip- Paramount Pictures",
+        "key": "ZHbx90e6WzI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "58f74061c3a368419000a13c",
+        "published_at": "2017-01-06T17:01:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Vinsanity\" featurette",
+        "key": "5osHMtXbghQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "58f74154c3a36841d300aca2",
+        "published_at": "2017-01-03T22:55:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "xXx: Return of Xander Cage (2017) - \"Motorcycle Chase\" Clip - Paramount Pictures",
+        "key": "SnAWEDD021E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "58f73f02c3a368415e009e60",
+        "published_at": "2016-12-21T20:47:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "-ziu6JzJTZ0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "581b74d692514115c700087b",
+        "published_at": "2016-11-01T22:42:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser Trailer",
+        "key": "mspnr56tnLA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "57d94e40c3a36854e0005f05",
+        "published_at": "2016-07-19T23:00:30.000Z"
+      }
+    ]
+  }
+}

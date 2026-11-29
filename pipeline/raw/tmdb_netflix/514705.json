@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "514705",
+  "video_languages": [
+    "en",
+    "it",
+    "null"
+  ],
+  "videos": {
+    "id": 514705,
+    "results": [
+      {
+        "iso_639_1": "it",
+        "iso_3166_1": "IT",
+        "name": "Trailer ITA_01",
+        "key": "AIorlAtnr0Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5abb77850e0a2609e1011a29",
+        "published_at": "2017-10-24T10:05:30.000Z"
+      }
+    ]
+  }
+}

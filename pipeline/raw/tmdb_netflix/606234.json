@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "606234",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 606234,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Archive | Official Trailer (HD) | Vertical Entertainment",
+        "key": "m0J0BwIzURI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ef4c45f54508d0034c40df3",
+        "published_at": "2020-06-12T08:13:40.000Z"
+      }
+    ]
+  }
+}

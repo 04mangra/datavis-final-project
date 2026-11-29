@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "9529",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9529,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Helen's Haunting Revenge - Full Ending",
+        "key": "KN68BE7p7rE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6719de054542e371fe0a47d6",
+        "published_at": "2024-10-23T19:00:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "CeLZMhkFTuU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "653aafa56f9746011b13d207",
+        "published_at": "2018-11-05T17:00:03.000Z"
+      }
+    ]
+  }
+}

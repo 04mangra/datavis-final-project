@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "345009",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 345009,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "MINE (2017) Clip | Next Step | Armie Hammer",
+        "key": "w9WMpVodbnE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "58f2177c9251412fa900938f",
+        "published_at": "2017-04-10T14:27:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "MINE (2017) Clip | Sandstorm | Armie Hammer",
+        "key": "yTae0m7wwos",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "58f217a2c3a3682eb600989d",
+        "published_at": "2017-04-05T16:31:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "MINE (2017) Official Trailer | Armie Hammer",
+        "key": "hzUj42eaHEc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58f217389251412fc7009863",
+        "published_at": "2017-02-17T15:34:44.000Z"
+      }
+    ]
+  }
+}

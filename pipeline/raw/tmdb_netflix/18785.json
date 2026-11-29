@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "18785",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 18785,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bradley Cooper On How The Hangover Changed The Trajectory Of His Career | BAFTA",
+        "key": "U3WLIpnrq4Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "69600e91a4494f3aa63d5d97",
+        "published_at": "2026-01-08T13:01:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Alan's Sentimental Pregame Speech",
+        "key": "JJAaggL_WLk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "626b48a2439be1009eb2eab6",
+        "published_at": "2022-04-08T02:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Movie Preview",
+        "key": "ZdIS6a1WQQs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "615f9cc5aa659e0086c20037",
+        "published_at": "2020-06-15T17:59:51.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "tlize92ffnY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f736fcad55e4d00347931c1",
+        "published_at": "2015-02-12T00:07:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer #2",
+        "key": "jj6wcUes1no",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec67ec3a3685448002f12",
+        "published_at": "2009-06-11T23:57:03.000Z"
+      }
+    ]
+  }
+}

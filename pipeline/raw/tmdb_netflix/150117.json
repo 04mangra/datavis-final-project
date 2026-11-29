@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "150117",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 150117,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "I Give It A Year - Red Band Trailer",
+        "key": "0HOpijEHeII",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "58f34504c3a368086700ff8a",
+        "published_at": "2013-07-04T15:31:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "I Give It A Year - Featurette",
+        "key": "FPEL0UDSjoQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "58f34572c3a36807df00e6ef",
+        "published_at": "2013-07-03T21:38:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "I Give It A Year - Official Trailer",
+        "key": "m-bYVgasw4A",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "58f345209251413dbe00f8ac",
+        "published_at": "2013-06-19T17:15:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "I Give It A Year - Official Trailer 12A",
+        "key": "AcoVAiSozzE",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "58f344dd9251413d8000ef79",
+        "published_at": "2012-12-17T10:05:56.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "tmdb_id": "955555",
+  "video_languages": [
+    "en",
+    "ko",
+    "null"
+  ],
+  "videos": {
+    "id": 955555,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer [Dubbed]",
+        "key": "3OAJckfWgiY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "675dd1a6f988836160b00ad1",
+        "published_at": "2024-03-13T17:15:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [Subtitled]",
+        "key": "PmqABHW0qfc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "65f1b9496dea3a017c7a29c5",
+        "published_at": "2024-03-13T03:28:10.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "[\ubc94\uc8c4\ub3c4\uc2dc3] \ub354 \ucee4\uc9c4 \ud310\uc5d0\uc11c \ud718\ubab0\uc544\uce58\ub294 \uc561\uc158 \uce74\ud0c0\ub974 \uc2dc\uc2a4! \uba54\uc778 \uc608\uace0\ud3b8 \uacf5\uac1c!",
+        "key": "4p7WZmM3Bk8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "645b3a9077d23b00e2f6a080",
+        "published_at": "2023-05-09T23:00:02.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "5\uc6d4 31\uc77c \uac1c\ubd09 \ud655\uc815! [\ubc94\uc8c4\ub3c4\uc2dc3] \ud2f0\uc800 \uc608\uace0\ud3b8",
+        "key": "ysW2FxaFOkI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": false,
+        "id": "644f312835039802e7d4b279",
+        "published_at": "2023-04-26T06:01:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "[Official] THE ROUNDUP : NO WAY OUT | Launch Trailer",
+        "key": "RPP0S4jUmFY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "644e4d804d23dd0a949326b5",
+        "published_at": "2023-04-18T02:20:06.000Z"
+      },
+      {
+        "iso_639_1": "ko",
+        "iso_3166_1": "KR",
+        "name": "[\ubc94\uc8c4\ub3c4\uc2dc3] 2023\ub144 \uc0c1\ubc18\uae30 \ucd9c\uaca9! \ub7f0\uce6d \uc608\uace0\ud3b8 \uacf5\uac1c",
+        "key": "ZebPUYhYKNU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "643d45bc46aed404f2504df5",
+        "published_at": "2023-04-17T06:32:02.000Z"
+      }
+    ]
+  }
+}

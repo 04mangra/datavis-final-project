@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "884434",
+  "video_languages": [
+    "en",
+    "hi",
+    "null"
+  ],
+  "videos": {
+    "id": 884434,
+    "results": [
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Shehzada Official Trailer | Kartik Aaryan, Kriti Sanon | Rohit Dhawan",
+        "key": "vbSGPIS2_ao",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "63c5f48566ae4d007cb1097e",
+        "published_at": "2023-01-12T08:40:09.000Z"
+      }
+    ]
+  }
+}

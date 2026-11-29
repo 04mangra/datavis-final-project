@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "7303",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 7303,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "7r_1rDfQfrg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6536a24babdafc00acf8b316",
+        "published_at": "2021-05-24T18:28:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Senator",
+        "key": "hp_mhHiIJQE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6536a2388cfcc700aa039601",
+        "published_at": "2020-02-07T18:39:23.000Z"
+      }
+    ]
+  }
+}

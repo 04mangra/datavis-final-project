@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "347882",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 347882,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot",
+        "key": "lVAwc1Ll7t4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58f13a419251415515004253",
+        "published_at": "2017-04-10T22:25:40.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "No String",
+        "key": "eXncAoGeDNk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "5ae62abcc3a3681358002816",
+        "published_at": "2017-04-06T21:32:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "RFiaZ5VHY7w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dd41279fe077a0013c15601",
+        "published_at": "2017-03-27T23:25:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Window",
+        "key": "xDcxNSxWDxg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "5ae62a639251410cfa002395",
+        "published_at": "2017-02-15T00:33:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "mafJGrKvMIg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dd412df57d37806f5d73728",
+        "published_at": "2017-01-12T17:31:51.000Z"
+      }
+    ]
+  }
+}

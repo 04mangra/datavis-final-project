@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "366566",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 366566,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "LE GRAND PARTAGE - Bande Annonce VF",
+        "key": "90Xt2FwVbfA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5abf59550e0a264a4e0269ad",
+        "published_at": "2015-12-07T19:27:15.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "LE GRAND PARTAGE - Teaser#3 - au cin\u00e9ma le 23 d\u00e9cembre",
+        "key": "pstz1nOKooE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5adcc1f0c3a36862bd0225fb",
+        "published_at": "2015-11-03T09:33:22.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "LE GRAND PARTAGE - Teaser#2 - au cin\u00e9ma le 23 d\u00e9cembre",
+        "key": "UJ5RruZ6BNo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5adcc1e19251410acd021919",
+        "published_at": "2015-10-26T09:03:00.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "LE GRAND PARTAGE - Teaser#1 - au cin\u00e9ma le 23 d\u00e9cembre",
+        "key": "Aqs6ZDUSf-Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5adcc1d30e0a2614360252d4",
+        "published_at": "2015-10-20T09:12:36.000Z"
+      }
+    ]
+  }
+}

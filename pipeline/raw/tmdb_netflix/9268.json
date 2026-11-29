@@ -1,0 +1,108 @@
+{
+  "tmdb_id": "9268",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9268,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Arnold Schwarzenegger Saves The Day - Full Movie Preview",
+        "key": "qCihHcVsMqA",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "6a328e38605eaee98a3e9ee7",
+        "published_at": "2026-06-16T12:00:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Arnold Schwarzenegger Takes Out a Hit Squad - Movie Clip",
+        "key": "LkDWdUmaTXs",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "6a03421f15ca3a980268af65",
+        "published_at": "2026-05-12T14:00:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Arnold Schwarzenegger Plane Fight - Movie Clip",
+        "key": "hqmYZkxEXjM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69f5f9f883a4c0a1a600a937",
+        "published_at": "2026-04-28T18:58:47.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Final Shootout",
+        "key": "1XD-ipTrh7M",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6903a414183841db70196b31",
+        "published_at": "2025-10-18T14:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Final Shootout At The Dock",
+        "key": "N5o07fOKOjU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68754aa7c4b67c0577f91af8",
+        "published_at": "2025-07-11T14:00:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Airplane Shootout and Escape",
+        "key": "Zj-JGWmA-Zs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68616c53ee3207f5de7b4c27",
+        "published_at": "2025-06-27T14:30:47.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Eraser (1996), 35mm film trailer, flat hard matte 1.85 ratio",
+        "key": "GZNhdAuUhpA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "629f32a25507e973ae4ecc46",
+        "published_at": "2021-02-10T00:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Theatrical Trailer",
+        "key": "P3nrgwO3R-w",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "629f31e87e12f050e35c1a53",
+        "published_at": "2014-07-08T22:41:37.000Z"
+      }
+    ]
+  }
+}

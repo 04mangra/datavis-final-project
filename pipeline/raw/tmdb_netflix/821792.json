@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "821792",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 821792,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Mark Kermode reviews Bull (2021) | BFI Player",
+        "key": "mdIPFekOjVY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6328430bdcb6a30085b48e78",
+        "published_at": "2022-08-05T15:00:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official US Trailer",
+        "key": "X_3_ljcx7aI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6220bc59001bbd001bcdf781",
+        "published_at": "2022-03-02T20:00:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bull | The Threat Clip | Feat David Hayman, Paul Andrew Williams and Tamzin Outhwaite",
+        "key": "HTAlSnAnSxY",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": true,
+        "id": "61eea4ac1ad93b5108f7d58c",
+        "published_at": "2021-11-04T11:30:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "UK Theatrical Trailer",
+        "key": "zXGVfpf_I30",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6148a1c770309f0061287714",
+        "published_at": "2021-09-20T14:12:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "UK Trailer",
+        "key": "IlQ4owX-jgI",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "610d718d38469a005cae7755",
+        "published_at": "2021-08-06T17:03:41.000Z"
+      }
+    ]
+  }
+}

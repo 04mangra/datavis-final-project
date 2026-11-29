@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "235271",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 235271,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Addicted (2014) - Official Trailer",
+        "key": "ZdZ0lUxunbA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "53ce59dd0e0a265dea0063b7",
+        "published_at": "2014-06-20T16:00:08.000Z"
+      }
+    ]
+  }
+}

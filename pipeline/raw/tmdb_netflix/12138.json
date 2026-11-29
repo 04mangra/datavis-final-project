@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "12138",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 12138,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "3000 Miles to Graceland (2001) ORIGINAL TRAILER [HD 1080p]",
+        "key": "UGCh6fOUMhw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6a076e3f81561cf45b663b44",
+        "published_at": "2020-01-25T23:01:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Theatrical Trailer",
+        "key": "C86-XGyVGns",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "65a64d669bcd0f0123ba7829",
+        "published_at": "2014-07-08T23:04:37.000Z"
+      }
+    ]
+  }
+}

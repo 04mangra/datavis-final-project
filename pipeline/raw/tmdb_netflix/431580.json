@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "431580",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 431580,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Yeti's Great Escape Extended Preview",
+        "key": "0FP40T3Bjwg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65839a67880551427c2764fc",
+        "published_at": "2023-12-15T17:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Can They Save Everest? Extended Preview",
+        "key": "MoD0XbtY5rA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6472c572be2d490116c90bdf",
+        "published_at": "2023-05-22T14:00:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "5 Most Epic Moments",
+        "key": "bjowSdd_wuI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "680e72eebaac1c5a7d81321e",
+        "published_at": "2019-12-19T15:00:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Own it now on Digital, 4K, Blu-ray & DVD",
+        "key": "anhU76nzW14",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "680e72abf97f5cb6b8eb060f",
+        "published_at": "2019-12-17T15:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "Ap0NRJD-2ts",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ce654c192514136e5b8b7bf",
+        "published_at": "2019-05-23T07:00:02.000Z"
+      }
+    ]
+  }
+}

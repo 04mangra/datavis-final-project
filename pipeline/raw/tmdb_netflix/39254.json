@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "39254",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 39254,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Theatrical Trailer",
+        "key": "obYuPJH2oTE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "638cbe188d77c400cad27556",
+        "published_at": "2020-07-06T23:14:40.000Z"
+      }
+    ]
+  }
+}

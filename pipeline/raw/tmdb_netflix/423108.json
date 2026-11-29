@@ -1,0 +1,216 @@
+{
+  "tmdb_id": "423108",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 423108,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Evil Enters Archie",
+        "key": "OdDngyMarGI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69fe5aec349d38d949e91276",
+        "published_at": "2026-02-13T14:00:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Lorraine Haunted By Herself",
+        "key": "FRhnLnj5XxY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69fe627940805b5aa58ab58b",
+        "published_at": "2025-09-03T14:00:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Who's behind the door...",
+        "key": "Xx1WwRZ6cdA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a25f639a2fb40ca12031ec6",
+        "published_at": "2025-07-21T16:01:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Murderous Morgue",
+        "key": "635odZuc20c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69fe64685a3560bf0287df3a",
+        "published_at": "2025-07-17T14:00:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "David's Exorcism",
+        "key": "QJL_stMKG3U",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69fe663b3a1a6c6ee2878dc9",
+        "published_at": "2025-05-08T14:00:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Why I Don't Go Into The Basement...",
+        "key": "U1iZi9z5MCM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a29b4a02b0947111a2cdd1d",
+        "published_at": "2025-04-28T16:00:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Terrifying Nightmare Begins",
+        "key": "cFJGX4zjD8c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69fe6800c3750da23450e75d",
+        "published_at": "2025-01-27T15:00:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "When Someone Wakes Me Up From A Nap!",
+        "key": "v5BPVVeZaro",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a29b7679e9d42ff694077ec",
+        "published_at": "2024-11-04T17:01:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "10 Minute Preview",
+        "key": "z3PB6WAsaJo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "615f945f22f5d70043f68dfa",
+        "published_at": "2021-08-19T12:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Final Trailer",
+        "key": "tLFnRAzcaEc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "60b9622aabf8e2006fb33499",
+        "published_at": "2021-06-01T16:18:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Final Trailer",
+        "key": "5FEdg3FhiGc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "60b65a605c563400782c09c4",
+        "published_at": "2021-06-01T16:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Conjuring: The Devil Made Me Do It | 2021 | Clip: \"Mitigating Circumstances\" HD",
+        "key": "AB9mPsH2z1U",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "60b6e54aefd3c20041e08f6b",
+        "published_at": "2021-05-24T14:37:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Demonic Possession Featurette",
+        "key": "4GjhydkUMrQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "60a7f244e16e5a003f89fcfb",
+        "published_at": "2021-05-21T17:34:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Demonic Possession Featurette",
+        "key": "G8lJeLWRpTA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "60dffd21b686b90046e83a39",
+        "published_at": "2021-05-20T16:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Chasing Evil Featurette",
+        "key": "6Eb1V9gJ5Z4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "60a3f3d8cb75d1003f6cad3f",
+        "published_at": "2021-05-18T17:00:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "qc6jN1BcJi0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "608177732da846006e382e45",
+        "published_at": "2021-04-22T13:00:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "h9Q4zZS2v1k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6081f2879e45860058f36147",
+        "published_at": "2021-04-22T13:00:12.000Z"
+      }
+    ]
+  }
+}

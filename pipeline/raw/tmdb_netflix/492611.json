@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "492611",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 492611,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"The children are very special\"",
+        "key": "CcWyW_sFW-4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6807a303c3e8e74b6dee9e1b",
+        "published_at": "2020-04-02T16:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Own now on Digital, Blu-ray & DVD",
+        "key": "4fw2h8P8MGg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6807a318b659822812ee9798",
+        "published_at": "2020-03-16T21:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Turning - Visualist",
+        "key": "WTsGnwG7bto",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6807a2e1b659822812ee9760",
+        "published_at": "2020-01-24T00:45:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Now Showing",
+        "key": "wOR9i2cB-m8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6807a2f4b659822812ee9774",
+        "published_at": "2020-01-08T20:28:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "rl33gU2APIs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d9e0948aaf897002c5867ea",
+        "published_at": "2019-10-09T16:00:11.000Z"
+      }
+    ]
+  }
+}

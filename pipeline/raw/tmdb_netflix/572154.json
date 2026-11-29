@@ -1,0 +1,85 @@
+{
+  "tmdb_id": "572154",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 572154,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer (English Dub)",
+        "key": "nEGdeSJd9ls",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6855a6663a89d916faae15ef",
+        "published_at": "2025-06-20T00:01:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Rascal Does Not Dream of a Dreaming Girl - Shoko Makinohara Trailer",
+        "key": "JqHS7nylmVQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d89a1416c1e04000fab1b7b",
+        "published_at": "2019-09-22T19:00:02.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u300c\u9752\u6625\u30d6\u30bf\u91ce\u90ce\u306f\u3086\u3081\u307f\u308b\u5c11\u5973\u306e\u5922\u3092\u898b\u306a\u3044\u300dBlu-ray&DVD \u767a\u58f2\u544a\u77e5CM",
+        "key": "BtukvtP3tr0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6461846bdbbb420170a92813",
+        "published_at": "2019-09-05T03:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Rascal Does Not Dream of a Dreaming Girl Trailer",
+        "key": "UbLBbxSm8hs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d89a1296c1e040019aaf5cb",
+        "published_at": "2019-09-01T01:15:01.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u300c\u9752\u6625\u30d6\u30bf\u91ce\u90ce\u306f\u3086\u3081\u307f\u308b\u5c11\u5973\u306e\u5922\u3092\u898b\u306a\u3044\u300d\u672c\u4e88\u544a",
+        "key": "R_dtHtPOpTs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5e807cd8a127e500185673a5",
+        "published_at": "2019-05-15T08:00:07.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u9752\u6625\u30d6\u30bf\u91ce\u90ce\u30b7\u30ea\u30fc\u30baWEB\u7279\u5225PV",
+        "key": "3aJ3Lz0mH9g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "68585ae2f729a2cf8f53ce79",
+        "published_at": "2019-01-19T14:00:00.000Z"
+      }
+    ]
+  }
+}

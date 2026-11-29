@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "10471",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 10471,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Next Friday (2000) Original Trailer [FHD]",
+        "key": "esBRPKIxpZ0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62d1b0fd2fe2fa035617ae5e",
+        "published_at": "2021-11-22T23:00:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Next Friday - Trailer",
+        "key": "mKepqz19Qb0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec66ac3a3685448001b15",
+        "published_at": "2011-04-03T21:24:06.000Z"
+      }
+    ]
+  }
+}

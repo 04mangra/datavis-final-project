@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "298614",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 298614,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Do Not Disturb / Une heure de tranquillit\u00e9 (2014) - Trailer English Subs",
+        "key": "wUdRizsjkgQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5504347cc3a368256a000cd6",
+        "published_at": "2014-12-11T11:01:35.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Une Heure de Tranquillit\u00e9 - Bande Annonce VF",
+        "key": "zQblghf47pc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5abb85369251411e97010c56",
+        "published_at": "2014-11-19T10:54:46.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "UNE HEURE DE TRANQUILLIT\u00c9 - Teaser",
+        "key": "EAXBi0r9sU4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5adcb6099251410ad502131f",
+        "published_at": "2014-10-24T08:13:37.000Z"
+      }
+    ]
+  }
+}

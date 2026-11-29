@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "454640",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 454640,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "First 10 Minutes Of The Movie",
+        "key": "uGpHRZh5bDM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "6a40a84fb9ef48f49ac0e11d",
+        "published_at": "2019-11-02T16:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Final Trailer",
+        "key": "RDj8Y2K0ODA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d0b888ac3a36865b01e9712",
+        "published_at": "2019-06-20T13:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Featurette with Josh Gad",
+        "key": "7YqdkkWCvpE",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": false,
+        "id": "61574089eb14fa002a6efa52",
+        "published_at": "2019-05-15T23:06:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "RSKQ-lVsMdg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5cc2c7099251417d39008e97",
+        "published_at": "2019-03-27T15:00:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer",
+        "key": "egDqXpwKwnk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c726a1fc3a3685a44154f69",
+        "published_at": "2019-02-21T17:00:15.000Z"
+      }
+    ]
+  }
+}

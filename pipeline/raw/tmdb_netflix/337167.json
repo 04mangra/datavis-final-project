@@ -1,0 +1,132 @@
+{
+  "tmdb_id": "337167",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 337167,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"I Should Misbehave More Often\" - Extended Preview",
+        "key": "koNOzUP0nwY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67af65ddc46fb7c09e3b643d",
+        "published_at": "2025-02-13T18:00:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ana Tries To Settle Into Life As Mrs Grey - Extended Clip",
+        "key": "xYcEwqI9CoI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a2c4f248b545da35d41e9e7",
+        "published_at": "2022-02-12T17:00:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Christian Surprises Ana",
+        "key": "Aj6I54yrsF0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5ae5e14a925141309a006d84",
+        "published_at": "2018-04-28T00:46:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ana & Christian Are Followed",
+        "key": "fHKZeHeNOTw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5ae5e17692514102b50059eb",
+        "published_at": "2018-04-28T00:46:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ana Asks Christian",
+        "key": "S9XpznYp3H4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5ae5e18dc3a36806460032b7",
+        "published_at": "2018-04-28T00:46:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Christian Asks Ana",
+        "key": "3jKInIOqyug",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5ae5e1a10e0a26792e005a3c",
+        "published_at": "2018-04-28T00:46:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ana Surprises Christian",
+        "key": "OUSuHTgDSls",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5ae5e1b69251417ca5004a32",
+        "published_at": "2018-04-28T00:46:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ana Confronts Gia",
+        "key": "p2BzY8eX2Bc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5ae5e1cb0e0a267c54005bb2",
+        "published_at": "2018-04-28T00:46:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "nJCc5HRPxYA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5a972f4792514128a40052ea",
+        "published_at": "2017-11-06T16:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser",
+        "key": "GpAuCG6iUcA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "59b5e37bc3a3682b0a0049e6",
+        "published_at": "2017-09-10T18:00:07.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "8676",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 8676,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Little Distraction",
+        "key": "SGZS31qWIws",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "678113ceed679e53f87b29a1",
+        "published_at": "2024-11-11T15:00:28.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Theatrical Trailer",
+        "key": "LNckeLY3Kkw",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "678114460690ac06e77af5a8",
+        "published_at": "2014-07-08T23:31:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer 2",
+        "key": "7HaZ2M9aTnc",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "58f737b89251415e1d00a8e5",
+        "published_at": "2014-07-08T23:07:31.000Z"
+      }
+    ]
+  }
+}

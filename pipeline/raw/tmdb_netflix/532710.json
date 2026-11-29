@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "532710",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 532710,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Bathroom Scene",
+        "key": "AFkPuI3dGKg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6583ace8ca83544103d76b86",
+        "published_at": "2023-12-16T20:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Things We Learnt From Firestarter Bonus Feature",
+        "key": "n6vsHmXicW0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "62b10dfa90cf5100630f5662",
+        "published_at": "2022-06-15T16:00:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Something Feels Weird In My Body\" Extended Preview",
+        "key": "lHLzIzLxqPc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62b10e05c58acd00511cfcb1",
+        "published_at": "2022-06-14T19:00:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Announcement - Yours to Own Promo",
+        "key": "3v_8ATW_3yI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "62b10e33c14fee008deef6a0",
+        "published_at": "2022-06-08T13:00:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "59MJfJPP5eo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6203ec43f9a3fb0097300c52",
+        "published_at": "2022-02-09T15:59:34.000Z"
+      }
+    ]
+  }
+}

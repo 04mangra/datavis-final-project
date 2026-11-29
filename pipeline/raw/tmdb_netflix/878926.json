@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "878926",
+  "video_languages": [
+    "en",
+    "hi",
+    "null"
+  ],
+  "videos": {
+    "id": 878926,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "ByojhBwG_-E",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "650985f342d8a57e98a7a10f",
+        "published_at": "2023-09-18T05:30:00.000Z"
+      },
+      {
+        "iso_639_1": "hi",
+        "iso_3166_1": "IN",
+        "name": "Khufiya | Official Teaser | Tabu, Ali Fazal, Wamiqa Gabbi | Netflix India",
+        "key": "9kcYzWG7fxA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "632ec24eabdafc00840345df",
+        "published_at": "2022-09-24T05:41:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "First Look Teaser",
+        "key": "0plrLFZyrA4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "630d6239028f14007b1e64cf",
+        "published_at": "2022-08-29T09:57:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser",
+        "key": "xcBhgGvgDF0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6158cfb41c635b006304ec21",
+        "published_at": "2021-09-26T05:30:06.000Z"
+      }
+    ]
+  }
+}

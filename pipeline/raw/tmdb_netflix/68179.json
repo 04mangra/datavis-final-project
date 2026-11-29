@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "68179",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 68179,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer 1",
+        "key": "gkJXlIPPYe0",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "65ff3a6d0929f6017e9c0822",
+        "published_at": "2012-11-02T23:42:44.000Z"
+      }
+    ]
+  }
+}

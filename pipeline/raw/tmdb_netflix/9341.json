@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "9341",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9341,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Core (2003) Trailer | Hilary Swank | Hilary Swank | Aaron Eckhart | Stanley Tucci | DJ Qualls",
+        "key": "zcjj6ZSjtNU",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "6416703ce7414600f7ee3075",
+        "published_at": "2021-02-05T12:51:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Core (1/9) Movie CLIP - The Birds (2003) HD",
+        "key": "MAu2e0VbvY4",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": false,
+        "id": "6416706e0d5d8500ba0f6428",
+        "published_at": "2012-05-19T05:56:50.000Z"
+      }
+    ]
+  }
+}

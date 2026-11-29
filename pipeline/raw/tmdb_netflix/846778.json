@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "846778",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 846778,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Truth Or Dare\" Clip",
+        "key": "6_IZNfJXnlY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "631f6e52cc277c007aa2e8a5",
+        "published_at": "2022-09-09T21:02:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Margaux | Official Trailer | Horror Brains",
+        "key": "kHwySEWOJQM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "63352ed70f2fbd0079ba4d8d",
+        "published_at": "2022-08-10T16:41:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "3LJPT93_pLI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "62f2c5fa85b105008025faf5",
+        "published_at": "2022-08-09T20:12:37.000Z"
+      }
+    ]
+  }
+}

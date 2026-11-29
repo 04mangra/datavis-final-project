@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "1201826",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1201826,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer [Subtitled]",
+        "key": "oMoy8QI5TOg",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "654c1c501ac2927b2c828d3a",
+        "published_at": "2023-03-01T14:00:07.000Z"
+      }
+    ]
+  }
+}

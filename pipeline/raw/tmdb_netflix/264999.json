@@ -1,0 +1,168 @@
+{
+  "tmdb_id": "264999",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 264999,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "10th anniversary panel discussion",
+        "key": "DxjE4ALNXZc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "68b6365e7f29a778253ce073",
+        "published_at": "2025-09-01T13:00:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Movie Preview",
+        "key": "wN3oGxPR6Tk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63ec0c551b729400aab4c81f",
+        "published_at": "2023-02-14T17:00:41.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "London Premiere",
+        "key": "DyhR2r0CUdQ",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Featurette",
+        "official": true,
+        "id": "68b6b4b568f7d3c52520112f",
+        "published_at": "2015-07-01T09:26:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "We're Like Healers",
+        "key": "COeEkaZhFhU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68b6b585450460b491398562",
+        "published_at": "2015-06-25T11:40:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Club Dance",
+        "key": "TsHr6htMIRo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68b6b4878b1ad284493cd8a2",
+        "published_at": "2015-06-25T11:09:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "I Remember",
+        "key": "XVxGhPkGr_M",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68b6b5c069e3354a203cdac5",
+        "published_at": "2015-06-25T11:09:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Man I Knew",
+        "key": "keVx42uqmbE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68b6b54b7c5bec6e009e263d",
+        "published_at": "2015-06-24T17:21:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Male Entertainers",
+        "key": "oZSEp8IlIIQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68b6b471a988d733b154f1d9",
+        "published_at": "2015-06-18T09:01:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Money Spot",
+        "key": "olbqYTP9eN8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68b6b4583da99c665e1f2e45",
+        "published_at": "2015-06-18T08:16:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Making The Magic",
+        "key": "txZhKCBj5yU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "68b6b516bf4d65d413201571",
+        "published_at": "2015-06-16T16:26:47.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "oLoyU3xYwbs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5593b8c39251410e92002672",
+        "published_at": "2015-05-06T16:00:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer",
+        "key": "RwPR0q5es0A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5caab72c0e0a264c80f5b9c8",
+        "published_at": "2015-02-04T15:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Channing Tatum Invites You To Enter The Magic Mike Contest",
+        "key": "awMc9_5kzvw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "68b6b4057ce9979b9139869c",
+        "published_at": "2014-09-19T19:19:38.000Z"
+      }
+    ]
+  }
+}

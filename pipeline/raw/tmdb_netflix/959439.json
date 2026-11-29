@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "959439",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 959439,
+    "results": [
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u300e\u304d\u3055\u3089\u304e\u99c5\u300fDVD 11/2(\u6c34)\u767a\u58f2\uff01",
+        "key": "D-kpPxcdVDQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "63ced3ab071650008e843d5f",
+        "published_at": "2022-10-20T10:04:33.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "2022\u5e746\u67083\u65e5\uff08\u91d1\uff09\u516c\u958b\u3000\u6620\u753b\u300e\u304d\u3055\u3089\u304e\u99c5\u300f\u4e88\u544a\u7de8",
+        "key": "6A8qo6twJzc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63ced3a407165000cdfd15e0",
+        "published_at": "2022-04-11T05:54:22.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u300e\u304d\u3055\u3089\u304e\u99c5\u300f\u4e88\u544a\u30006\u67083\u65e5\uff08\u91d1\uff09\u516c\u958b",
+        "key": "EDVq6pJQGD8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "63ced3b2c6006d00817f7074",
+        "published_at": "2022-03-31T09:00:06.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6052\u677e\u7950\u91cc\u4e3b\u6f14\u300e\u304d\u3055\u3089\u304e\u99c5\u300f\u4e88\u544a\u6620\u50cf",
+        "key": "hSv9ixsCn1k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "64cc8c91e04d8a3aab19c9c4",
+        "published_at": "2022-03-28T09:00:28.000Z"
+      }
+    ]
+  }
+}

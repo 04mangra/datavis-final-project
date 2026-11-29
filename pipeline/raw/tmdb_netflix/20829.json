@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "20829",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 20829,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Adam Sandler's Thanksgiving Toast",
+        "key": "9HdpdOqZzI8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "674dcc57649cac93cb6429ea",
+        "published_at": "2024-11-26T20:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Thanksgiving Scene - Extended Preview",
+        "key": "0Jjmx8Axp6E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63796e0bfab3fa007ab6e137",
+        "published_at": "2022-11-19T15:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer 2",
+        "key": "gMhMQuOIWiQ",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec681c3a368544800320d",
+        "published_at": "2009-08-05T21:11:57.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "kzciY15Q3BA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "616f5684df86a800666e5e68",
+        "published_at": "2009-06-30T21:08:18.000Z"
+      }
+    ]
+  }
+}

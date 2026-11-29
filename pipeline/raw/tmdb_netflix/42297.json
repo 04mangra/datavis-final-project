@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "42297",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 42297,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Burlesque (2010) Bonus Feature \u2013 Meet The Cast",
+        "key": "PPG24_CLlYo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "62b5bc76df294505cab46eec",
+        "published_at": "2020-11-21T19:00:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Burlesque (2010) \u2013 FIRST 10 MINUTES",
+        "key": "f53IxKEbInU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62b5bc6d383df200613e1a99",
+        "published_at": "2020-11-20T16:30:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "_KqN85L-Vzk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62b5bcc9a3491100517c3c50",
+        "published_at": "2020-11-19T17:00:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Burlesque clip 'Welcome To Burlesque' - At Cinemas 17th December 2010",
+        "key": "fyi3B4XPvRU",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Clip",
+        "official": true,
+        "id": "62b5bd8fa3491100517c3cc6",
+        "published_at": "2010-12-13T13:44:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Burlesque clip 'Express' - At Cinemas 17th December 2010",
+        "key": "DZnSlbimp6o",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Clip",
+        "official": true,
+        "id": "62b5be1eae366803dd2e8b1d",
+        "published_at": "2010-12-13T13:43:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'Beautiful People' TV Spot",
+        "key": "cgAoA0lHJkA",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "62b5bdf6e33f830061b268a4",
+        "published_at": "2010-12-13T13:28:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "p2r_8l1c2nQ",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "62b5bd0adf294505c8f86c73",
+        "published_at": "2010-09-30T17:31:46.000Z"
+      }
+    ]
+  }
+}

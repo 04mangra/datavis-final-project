@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "1027410",
+  "video_languages": [
+    "en",
+    "tr",
+    "null"
+  ],
+  "videos": {
+    "id": 1027410,
+    "results": [
+      {
+        "iso_639_1": "tr",
+        "iso_3166_1": "TR",
+        "name": "\"KUTSAL DAMACANA 4\" 20 OCAK'TA SADECE S\u0130NEMALARDA...",
+        "key": "erVfr8s6NW0",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "63c973aafdc4fa007c9744f0",
+        "published_at": "2023-01-02T15:19:51.000Z"
+      },
+      {
+        "iso_639_1": "tr",
+        "iso_3166_1": "TR",
+        "name": "Kutsal Damacana 4 | Fragman",
+        "key": "BMznIv8jL9s",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "63b296730d417e007aab43a6",
+        "published_at": "2022-12-28T12:00:05.000Z"
+      }
+    ]
+  }
+}

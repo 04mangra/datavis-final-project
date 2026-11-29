@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "9631",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9631,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Negotiator (1998) Trailer",
+        "key": "LJ1pS1W0XXg",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec667c3a368544800173c",
+        "published_at": "2010-07-11T21:17:26.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "tmdb_id": "27579",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 27579,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Mathilde Tests the Custom Rifle Jack Built",
+        "key": "-nkP6VYZ9qk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a93fe903931fd7ee09b90b9",
+        "published_at": "2026-08-02T21:00:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Moment Jack is Discovered in Sweden by Assassins",
+        "key": "w0M-OVKs1io",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a93fea2a6dbdb24bb8e74fd",
+        "published_at": "2026-08-01T21:00:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "George Clooney's Difficult Task",
+        "key": "dLXdLozxUYc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "663fb02b5e2c40c93f9088d9",
+        "published_at": "2024-05-11T16:00:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "George Clooney Customizes His Sniper Rifle & Takes It For A Test Run",
+        "key": "utiyk42wR3A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6329b93aecbde90092379ba7",
+        "published_at": "2022-09-14T15:00:40.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "George Clooney Takes Down 2 Swedish Hunters",
+        "key": "u4Vd9snhbFE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6329b94c39b6c3007e0c3ecd",
+        "published_at": "2022-01-29T17:00:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Own it on Blu-ray & DVD 12/28",
+        "key": "kjF_uG38f1o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6a93fff53e9419ce8f5aec06",
+        "published_at": "2010-12-23T17:26:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot: Gripping",
+        "key": "4AzkkOJZbrI",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "6329b9c9c51acd007a86e136",
+        "published_at": "2010-09-02T15:54:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot: Crosshairs",
+        "key": "-cug_148oTk",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "6329ba3cecbde9007b21eb05",
+        "published_at": "2010-08-19T20:16:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot: Hunter",
+        "key": "Kmlg-xzGNaQ",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "6329ba1ecaab6d007dcc6570",
+        "published_at": "2010-08-19T15:15:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Featurette",
+        "key": "d8XEinRVC5Y",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "6329b9b62dffd8007a39a819",
+        "published_at": "2010-08-13T20:11:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot: Target",
+        "key": "DLS1pqtg10c",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "6329ba0cb6abc40091ff491e",
+        "published_at": "2010-07-30T20:20:44.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot: Secrets",
+        "key": "sQ1gqILkjrQ",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "6329b9e3caab6d007dcc6544",
+        "published_at": "2010-07-30T18:59:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer 2",
+        "key": "ChQB0vpCQWw",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "6329b993b6abc4007d3a1e40",
+        "published_at": "2010-06-23T14:05:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "QDczO-qHomM",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "6329b9742dffd80091fca5aa",
+        "published_at": "2010-05-12T18:04:33.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "474764",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 474764,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "She Was In a Cult",
+        "key": "qCXefPGZxl4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65aed83725cd85010a6ea774",
+        "published_at": "2020-05-02T21:00:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "ohLHereEOM8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5e2891e79638640019aa8f42",
+        "published_at": "2020-01-22T18:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser",
+        "key": "9p3eTU4hTAg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "65aed766f8aee800cbb0a063",
+        "published_at": "2019-06-27T16:18:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "XYUI97qAa_k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5cd20bee0e0a264a95014355",
+        "published_at": "2019-05-07T16:38:54.000Z"
+      }
+    ]
+  }
+}

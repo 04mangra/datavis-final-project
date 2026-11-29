@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1140056",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 1140056,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "CASH | Bande-annonce officielle VF | Netflix France",
+        "key": "1VkALDhaNew",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6494127aaf6e9400c8bf5c91",
+        "published_at": "2023-06-22T08:00:01.000Z"
+      }
+    ]
+  }
+}

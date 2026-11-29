@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "299584",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 299584,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Christmas Under Wraps - Starring Stars Candace Cameron-Bure, Brian Doyle-Murray and David O\u2019Donnell.",
+        "key": "Pgi9eS3jBlg",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "5d980ed0aaec71002267d570",
+        "published_at": "2014-11-30T18:31:08.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "193756",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 193756,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Let's Win This Fight - Extended Preview",
+        "key": "EDMQSjMCwas",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67bbee792492f403704657ef",
+        "published_at": "2025-02-21T17:00:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Navy SEALs Pinned Down In Ambush - Extended Preview",
+        "key": "Lh2EbExTLxc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6524aab3447f9c00c6bca55f",
+        "published_at": "2023-10-09T16:00:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Lone Survivor - Trailer",
+        "key": "0cPJ1ifjBDs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5c11c9b492514105be006426",
+        "published_at": "2013-08-01T20:09:32.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "608333",
+  "video_languages": [
+    "en",
+    "tl",
+    "null"
+  ],
+  "videos": {
+    "id": 608333,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clarita - Official TV Trailer HD, starring Jodi Sta. Maria, Arron Villaflor, Ricky Davao",
+        "key": "YDtQv61_9-A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5d00daf2c3a3680e92234e42",
+        "published_at": "2019-06-02T13:00:08.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "590995",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 590995,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "THE CRAFT: LEGACY - Official Trailer - On Demand Everywhere October 28",
+        "key": "J60ueFp-jv8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f7384708c22c00039cb4aeb",
+        "published_at": "2020-09-29T16:00:02.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "1957",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1957,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "0tahxDOAzT4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "628d2e7e229ae20051a68389",
+        "published_at": "2022-05-24T19:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "YouTube Movies Trailer",
+        "key": "FBd5_gFPxME",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5880dabd92514134cd00cc4a",
+        "published_at": "2013-12-12T01:57:30.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "466282",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 466282,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "555oiY9RWM4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b773dc1c3a36860e40003a7",
+        "published_at": "2018-07-26T14:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser",
+        "key": "mTLc_RzqaJc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5b2bfb4b92514164ed007eb0",
+        "published_at": "2018-06-21T14:00:05.000Z"
+      }
+    ]
+  }
+}

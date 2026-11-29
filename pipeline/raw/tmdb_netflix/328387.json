@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "328387",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 328387,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Nerve (2016 Movie) Official TV Spot \u2013 \u2018Watchers\u2019",
+        "key": "woYHFcMVtlw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58f7d5fd925141373f0003cf",
+        "published_at": "2016-07-18T17:13:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Nerve (2016 Movie) Official TV Spot \u2013 \u2018Control\u2019",
+        "key": "HIUPvWjdmWw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58f7d572c3a368457200030a",
+        "published_at": "2016-07-08T16:00:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Nerve (2016 Movie) Official Clip \u2013 \u201cBlindfold\u201d",
+        "key": "ERDdS6E2rUA",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Clip",
+        "official": true,
+        "id": "58f7d590c3a368456100034a",
+        "published_at": "2016-07-07T13:57:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Nerve (2016 Movie) Official Trailer \u2013 \u2018We Dare You\u2019",
+        "key": "Tyk2_bzca3E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58f7d51d925141373b000304",
+        "published_at": "2016-06-17T17:01:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Nerve (2016 Movie) Official TV Spot \u2013 \u2018Dare\u2019",
+        "key": "vpQdRqn1jOI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58f7d557c3a36845490003a8",
+        "published_at": "2016-06-03T17:00:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Nerve (2016 Movie) - Official Trailer \u2013 \u2018Watcher or Player?\u2019",
+        "key": "2PR9MOPTI7g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5794cd25c3a3687698004072",
+        "published_at": "2016-05-11T16:00:09.000Z"
+      }
+    ]
+  }
+}

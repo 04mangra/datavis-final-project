@@ -1,0 +1,145 @@
+{
+  "tmdb_id": "426284",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 426284,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Blade of The Immortal clip - Brawl",
+        "key": "atVYs0dBPuo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5a9afe1692514128be022a26",
+        "published_at": "2017-11-03T19:30:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Blade of The Immortal clip - Lesson One",
+        "key": "XLg1zbrSQrE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5a9afdfc92514128be022a02",
+        "published_at": "2017-11-03T19:29:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Blade of The Immortal clip - Bloodworms",
+        "key": "FxywyhJvzxQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5a9afde7c3a3680c080230b1",
+        "published_at": "2017-11-03T19:28:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Blade Of The Immortal clip - First Fight",
+        "key": "ubf-kZihPuk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "5a9afc8d9251412851022b3f",
+        "published_at": "2017-10-30T19:20:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Blade Of The Immortal  - Official UK trailer",
+        "key": "GajHeLJyd6Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c5c6ccac3a3684c23890c07",
+        "published_at": "2017-10-01T08:32:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Blade of the Immortal - Official Trailer",
+        "key": "6Pc5ikveEjA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5a9afc4d92514128cc022bad",
+        "published_at": "2017-08-30T16:30:00.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300e\u7121\u9650\u306e\u4f4f\u4eba\u300f\u4e88\u544a\uff08\u4e07\u6b21 VS \u69c7\u7d75\u30d0\u30c8\u30eb\u7de8\uff09\u3010HD\u30112017\u5e744\u670829\u65e5\u516c\u958b",
+        "key": "uzA6FU8Dbjg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62e2f2470e5aba006097e511",
+        "published_at": "2017-05-02T06:18:26.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300e\u7121\u9650\u306e\u4f4f\u4eba\u300f\u30ad\u30e3\u30e9\u30af\u30bf\u30fcPV\uff08\u3076\u3063\u3068\u3073\u60aa\u4eba\u7bc7\uff09\u3010HD\u30112017\u5e744\u670829\u65e5\u516c\u958b",
+        "key": "fLK0ds69KcU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "62e2f2520e5aba005b5fcbc4",
+        "published_at": "2017-03-24T01:16:44.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300e\u7121\u9650\u306e\u4f4f\u4eba\u300f\u30ad\u30e3\u30e9\u30af\u30bf\u30fcPV\uff08\u305d\u308c\u3067\u3082\u30b9\u30ad\u7bc7\uff09\u3010HD\u30112017\u5e744\u670829\u65e5\u516c\u958b",
+        "key": "Gv4LbFBxEhs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "62e2f2670e5aba005b5fcbc9",
+        "published_at": "2017-03-24T01:16:28.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300e\u7121\u9650\u306e\u4f4f\u4eba\u300f\u30ad\u30e3\u30e9\u30af\u30bf\u30fcPV\uff08\u305f\u304f\u3089\u307f\u7bc7\uff09\u3010HD\u30112017\u5e744\u670829\u65e5\u516c\u958b",
+        "key": "PbAMfja7ls8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "62e2f27bdf857c005a88a209",
+        "published_at": "2017-03-24T01:16:12.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300e\u7121\u9650\u306e\u4f4f\u4eba\u300f\u672c\u4e88\u544a\u3010HD\u30112017\u5e744\u670829\u65e5\u516c\u958b",
+        "key": "SHQiWqvh1fo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62e2f23c0e5aba006097e50c",
+        "published_at": "2017-02-05T21:13:48.000Z"
+      }
+    ]
+  }
+}

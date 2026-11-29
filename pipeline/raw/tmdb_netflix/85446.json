@@ -1,0 +1,228 @@
+{
+  "tmdb_id": "85446",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 85446,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "How they actually learned that iconic Step Up: Revolution choreography",
+        "key": "E1kG8IjcdEM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6a414024433d04267cf137ef",
+        "published_at": "2026-06-19T15:00:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Lowrider Car Choreography",
+        "key": "0thQnFC_QGc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a41407322fe6915e4f137c0",
+        "published_at": "2026-06-18T15:00:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The origin of wearing business attire in the club",
+        "key": "QEe0jo3nfUw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a4140820c35b4bad1b9868f",
+        "published_at": "2026-06-17T15:00:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Clip - \"We Are The Mob\"\"",
+        "key": "-iCfldrx7WI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67d94edbab259e03a7c6b1e4",
+        "published_at": "2012-07-26T18:59:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Clip - \"Office Mob\"\"",
+        "key": "OUc4sva2EJE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67d94ef0c24529be9208898d",
+        "published_at": "2012-07-24T02:22:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Clip - \"All Out Dancefest\"",
+        "key": "1tzTsx_68oU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67d94f29c24529be92088996",
+        "published_at": "2012-07-23T02:59:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Featurette - \"Making A Movie Is Crazy\"",
+        "key": "PZGizGOTxYw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "67d94f32ab259e03a7c6b209",
+        "published_at": "2012-07-19T18:39:56.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Featurette - \"Fun on Set\"",
+        "key": "xx9yQ0_bdBw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "67d94f1e0af62258a93659a9",
+        "published_at": "2012-07-17T04:44:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Opening Sequence\" Official Teaser",
+        "key": "jxPjmr_9a_8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67d94ea40af62258a936596f",
+        "published_at": "2012-07-17T02:55:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official TV Spot - \"Mob\"",
+        "key": "cQ59enQ8yNI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67d94f51e1e3cdcbf9c6af13",
+        "published_at": "2012-07-17T00:20:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official TV Spot - \"Boxes\"",
+        "key": "xzlHzOYnY6I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67d94f47bb433951a7366377",
+        "published_at": "2012-07-16T23:43:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Featurette - \"Meet the Cast\"",
+        "key": "Qx32611K9go",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "67d94efc3572af5bcc088ef3",
+        "published_at": "2012-07-12T18:25:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official TV Spot - \"Dances\"",
+        "key": "ivztYnoG5A4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67d94f3dbb433951a7366367",
+        "published_at": "2012-07-11T00:43:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Featurette - \"The Choreographers\"",
+        "key": "d953QvaaHsE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "67d94f123572af5bcc088f0c",
+        "published_at": "2012-07-03T18:32:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Featurette - \"Meet the Mob\"",
+        "key": "1LUhq4PiViM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "67d94f083572af5bcc088f05",
+        "published_at": "2012-06-28T16:21:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "aEAt9eTi72w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "67d94e906a7b980436c6b19a",
+        "published_at": "2012-04-03T01:20:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "UhDJJNgc1EA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "57d892f0925141682a001eff",
+        "published_at": "2012-04-02T03:02:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser",
+        "key": "y4N5tkIdUXA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "67d94e67c24529be92088939",
+        "published_at": "2012-02-02T20:10:01.000Z"
+      }
+    ]
+  }
+}

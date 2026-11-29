@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "11011",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 11011,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Mount Rushmore Escape - Movie Clips",
+        "key": "V78-8QgOBxc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6919f41bfca9a2942a9aea33",
+        "published_at": "2025-11-16T13:01:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Richie Rich (1994) Theatrical Trailer [4K] [FTD-1451]",
+        "key": "ZSO1gBHGgH0",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "69631911a4494f3aa63d6eda",
+        "published_at": "2024-03-21T05:00:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Trailer",
+        "key": "G-bUj_-k57E",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Teaser",
+        "official": false,
+        "id": "5a4f8baa0e0a26577400e605",
+        "published_at": "2017-06-14T23:05:47.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Richie Rich (5/7) Movie CLIP - Richie Runs Things (1994) HD",
+        "key": "kFFuJQRlm38",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": false,
+        "id": "6a845b4b778c4a8a073daa8c",
+        "published_at": "2016-06-21T20:44:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Christine Ebersole & Edward Herrmann sing \"Side by Side\" in Richie Rich",
+        "key": "60ng1jlKplo",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Clip",
+        "official": false,
+        "id": "6a845b284ba021e5e7595b38",
+        "published_at": "2011-11-10T07:48:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "Yddr5thpDTE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6547e6d79cc67b00fc80b84f",
+        "published_at": "2011-06-29T01:40:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "This is Nash",
+        "key": "ilW59s3W9Kw",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Clip",
+        "official": false,
+        "id": "6a845b3758bc32963d2bb63a",
+        "published_at": "2011-06-03T08:06:53.000Z"
+      }
+    ]
+  }
+}

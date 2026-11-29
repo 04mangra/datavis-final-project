@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "1018288",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1018288,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Obara'M (2022) | Official Trailer",
+        "key": "VzoiHH03BsE",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "630cd13d028f14007b1e3cd2",
+        "published_at": "2022-08-10T17:25:36.000Z"
+      }
+    ]
+  }
+}

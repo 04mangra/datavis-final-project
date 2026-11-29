@@ -1,0 +1,144 @@
+{
+  "tmdb_id": "345940",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 345940,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Final Shark Battle",
+        "key": "Xp0J0FAOTPo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6ad81a6363fda46bad72728e",
+        "published_at": "2026-10-19T04:00:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "b_4uXy2Y1SQ",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "68a6c2cfe7415686ef3e8b57",
+        "published_at": "2025-08-20T12:01:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The first kill!",
+        "key": "eX5UUMFQUT0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "66c3899e19fcb9bc2696e930",
+        "published_at": "2024-08-12T19:00:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Pippin Come Back",
+        "key": "Qs1Y7-nY8WM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64c0bcaf097c49011d8283d0",
+        "published_at": "2023-07-22T14:00:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Monster is Watching Us",
+        "key": "Qs21ZYXLxYI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64b344da0e4fc800ad5de447",
+        "published_at": "2023-07-15T14:00:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Enormous Killer Shark",
+        "key": "HUIUDHbLW50",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64667cac2bcf6700fe5f2156",
+        "published_at": "2023-05-13T15:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Extended Preview",
+        "key": "Cc24WQHjUuY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64599438ae384300fef539e7",
+        "published_at": "2023-05-09T00:01:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Cage is Being Swallowed",
+        "key": "OdCna5L5V_I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "645d3bca156cc7015e793ef7",
+        "published_at": "2023-05-08T14:00:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Digital Trailer",
+        "key": "X_HfzGwzVP8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f8b97c82667780037e8ee4f",
+        "published_at": "2018-10-03T20:22:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer 3",
+        "key": "EJKbKvyqzsM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5f8b97f22667780037e8ef78",
+        "published_at": "2018-08-09T06:17:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer 1",
+        "key": "3j4F7SNzrr4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5f8b9809a13533003519d078",
+        "published_at": "2018-07-25T08:53:04.000Z"
+      }
+    ]
+  }
+}

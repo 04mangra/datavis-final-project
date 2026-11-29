@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "41283",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 41283,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Faster (2010)",
+        "key": "SbJ3Itb4vsI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ccb0a360e0a262fcfff5f3d",
+        "published_at": "2014-01-25T19:05:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Faster - Official Trailer",
+        "key": "XDBeFAlgjio",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "604f2b374ca6760054f48b95",
+        "published_at": "2010-10-26T17:12:41.000Z"
+      }
+    ]
+  }
+}

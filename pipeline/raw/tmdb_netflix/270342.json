@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "270342",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 270342,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "On a failli \u00eatre amies - Bande-annonce",
+        "key": "vgrrC1nZnf8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5506bebc92514174b00046f2",
+        "published_at": "2014-05-18T18:19:58.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "On a failli \u00eatre amies - Bande Annonce VF",
+        "key": "aUnnv4CrvO0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ab7e1d3925141395801e024",
+        "published_at": "2014-05-16T08:21:30.000Z"
+      }
+    ]
+  }
+}

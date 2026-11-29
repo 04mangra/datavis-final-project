@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "744276",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 744276,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "After Ever Happy | Im Moving to NY (Official Clip) | Voltage Pictures",
+        "key": "7rVxq0WB09Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62f195da23be460091e83e00",
+        "published_at": "2022-08-05T18:08:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Fathom Events Spot",
+        "key": "ScTxGMrtleA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "630cc0f2b3e6270098115e5f",
+        "published_at": "2022-07-27T20:14:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "hLQ-5exgctI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62d047245690b5006b11dfac",
+        "published_at": "2022-07-14T07:02:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official UK Trailer",
+        "key": "K7AL2OARpTo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62d047c60ce1bc08107f590c",
+        "published_at": "2022-04-08T16:42:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser",
+        "key": "QrvyuDZKpFI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "61c687ead861af00d4c37257",
+        "published_at": "2021-12-24T17:45:01.000Z"
+      }
+    ]
+  }
+}

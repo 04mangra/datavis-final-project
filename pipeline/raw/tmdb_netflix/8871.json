@@ -1,0 +1,192 @@
+{
+  "tmdb_id": "8871",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 8871,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Saving Xmas & Returning The Presents",
+        "key": "hCo1_ndweZw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "692f6129543db28f676e30af",
+        "published_at": "2025-12-02T20:00:44.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "25th Anniversary Trailer",
+        "key": "UnyPPS1Z-Vs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6901441ad7160be0de2ab558",
+        "published_at": "2025-10-28T16:01:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Grinch Origin Story",
+        "key": "TDNbjHuhv1A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a0ca5bb5733468f4aa2a91f",
+        "published_at": "2024-12-09T18:15:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Holiday Cheermeister - Extended Preview",
+        "key": "9EQIyiSFMwc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67565717187d27b266a3da4b",
+        "published_at": "2024-12-06T18:00:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Grinch Has A Visitor - Extended Preview",
+        "key": "naPcyqYf2tI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "658392cbe8131d4178a4ca92",
+        "published_at": "2023-12-11T17:00:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Fathom Events Spot",
+        "key": "BI9NJoZP-SA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "653f986550733c00c5361978",
+        "published_at": "2023-10-13T19:53:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"4 O'clock: Wallow in Self-Pity\"- Extended Preview",
+        "key": "3mqqy-Lkn9g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63a51266310325007d68968d",
+        "published_at": "2022-12-21T14:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "How the Grinch Came to Be",
+        "key": "ypgMiNmwTJ0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67d1d591325e62b3d1606cb1",
+        "published_at": "2020-12-23T14:00:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Grinch Has a Heart Two Sizes Too Small",
+        "key": "UHFWB1qz13k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67d1d54f42c0ccc3ca1e3fe8",
+        "published_at": "2020-11-17T20:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "How They Brought Dr. Seuss' The Grinch to Life | Bonus Feature Spotlight",
+        "key": "OgjCpHjegzQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "67d1d6ce3602026906816b8c",
+        "published_at": "2020-05-13T16:00:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"The Grinch's Small Heart Grew Three Sizes That Day\"",
+        "key": "BirYt88a0Pc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67d1d513434c98c8ec8185a9",
+        "published_at": "2019-12-24T15:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Grinch Steals Christmas",
+        "key": "pbFma8Bd-AI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67d1d607a1f36ecddc1dd34f",
+        "published_at": "2019-12-07T17:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Promo (VHS Capture)",
+        "key": "d_9m-gRaxzA",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Teaser",
+        "official": false,
+        "id": "54cbb59d9251416794014d6d",
+        "published_at": "2015-01-30T14:24:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"How the Grinch Stole Christmas\" winning the Oscar\u00ae for Makeup",
+        "key": "MEtlJNNzgFg",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Featurette",
+        "official": true,
+        "id": "67d1d5c4325e62b3d1606cd1",
+        "published_at": "2014-02-13T02:05:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "myTaigPrbsg",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "5401335dc3a3684363002449",
+        "published_at": "2013-12-11T19:10:55.000Z"
+      }
+    ]
+  }
+}

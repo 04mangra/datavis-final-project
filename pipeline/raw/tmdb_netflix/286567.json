@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "286567",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 286567,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "MAX STEEL - Official Trailer -  In Theaters October 14",
+        "key": "FSfWGcD78v4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58f209f79251412fb9008cf5",
+        "published_at": "2016-08-31T21:49:37.000Z"
+      }
+    ]
+  }
+}

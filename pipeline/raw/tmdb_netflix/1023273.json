@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1023273",
+  "video_languages": [
+    "en",
+    "ro",
+    "null"
+  ],
+  "videos": {
+    "id": 1023273,
+    "results": [
+      {
+        "iso_639_1": "ro",
+        "iso_3166_1": "RO",
+        "name": "TRAILER NUN\u021aI, BOTEZURI, \u00ceNMORM\u00c2NT\u0102RI",
+        "key": "3p7-Or7EUHk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "638b6f358a84d200b34f4459",
+        "published_at": "2022-07-28T13:28:16.000Z"
+      }
+    ]
+  }
+}

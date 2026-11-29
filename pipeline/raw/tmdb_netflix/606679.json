@@ -1,0 +1,180 @@
+{
+  "tmdb_id": "606679",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 606679,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Grace Davis Joins David as a Special Guest on Stage",
+        "key": "ZNYp7lNBx4g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6ac0db19a162e11dddfda96d",
+        "published_at": "2026-10-02T21:00:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "David Asks Maggie to Sing \"They Don't Love You Like I Do\" in the Studio",
+        "key": "NEUHx5NwPbc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6ac0db444fb961b6845790c7",
+        "published_at": "2026-10-01T21:00:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Moment Maggie Meets David at the Grocery Store",
+        "key": "x0JUeFBv3aM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6ac0db56ce494dea00fda9a9",
+        "published_at": "2026-09-30T21:00:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Dakota Johnson & Kelvin Harrison Jr. Hit it Off",
+        "key": "5AZ3P31Jq8M",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6439368bc2679600e03a3ccc",
+        "published_at": "2022-08-27T15:00:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Dakota Johnson Sings \"They Don't Love You Like I Do\"",
+        "key": "s8aC05EBr5Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6439366b37b3a900784583c1",
+        "published_at": "2021-12-18T17:00:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "My First Gig with Tracee Ellis Ross",
+        "key": "w_A0rplEfjI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "643937471d538600d5681390",
+        "published_at": "2020-06-16T16:00:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Reel Destinations | The High Note | Episode 6",
+        "key": "ACJpQUfJ46w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "643936f437b3a900b5e707ac",
+        "published_at": "2020-05-29T01:42:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "You Know That Scene | The High Note | S3 Ep1",
+        "key": "l-Hev8lENdM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "643936dcab684900775e3957",
+        "published_at": "2020-05-27T22:34:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Find Your Voice\" Featurette",
+        "key": "o4xrlsOJ__o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "643936c21d538600f40fd2d9",
+        "published_at": "2020-05-27T20:31:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\u201cStop For A Minute\" - From the Motion Picture THE HIGH NOTE - Performed by Tracee Ellis Ross",
+        "key": "avAKY3ElghY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6439381081a7fc009ba5c659",
+        "published_at": "2020-05-22T04:00:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "60 Second Film School | Flora Greeson | Episode 2",
+        "key": "Um3PJAcl2-4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6439371c37b3a900949df1ba",
+        "published_at": "2020-05-21T16:38:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\u201cLove Myself\" - From the Motion Picture THE HIGH NOTE - Official Music Video",
+        "key": "im3lYbG-mSs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5ec6ee21140bad001c174357",
+        "published_at": "2020-05-20T16:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Focus Foodie | The High Note | Pressure Cooker Chicken Carnitas Tacos | Episode 2",
+        "key": "6WThFetGk1Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "643937281d53860077a4e45c",
+        "published_at": "2020-05-19T16:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "qpWJugM99FI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5e5925e424b3330010048c06",
+        "published_at": "2020-02-28T14:00:23.000Z"
+      }
+    ]
+  }
+}

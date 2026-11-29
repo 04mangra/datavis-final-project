@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "4564",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 4564,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Fabulous Fashion",
+        "key": "ClEsRVPx86Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "6473f1b6a199a6013328a602",
+        "published_at": "2022-07-15T14:59:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Original Theatrical Trailer",
+        "key": "8lofhd7Ubnk",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "6473f1cfbe2d490133a4a7a8",
+        "published_at": "2014-07-08T23:33:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sex and the City: Where We Left Off, Carrie",
+        "key": "W763oSg0fQE",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Featurette",
+        "official": true,
+        "id": "6473f1069ae61301045b03d1",
+        "published_at": "2008-05-28T00:23:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer",
+        "key": "UkLf0zw_EKI",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Teaser",
+        "official": true,
+        "id": "6473f2709408ec00c28f23fe",
+        "published_at": "2008-04-26T00:48:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot",
+        "key": "YypBj8Ih3GU",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Teaser",
+        "official": true,
+        "id": "6473f24ea894d6013655d4c1",
+        "published_at": "2008-04-23T12:51:11.000Z"
+      }
+    ]
+  }
+}

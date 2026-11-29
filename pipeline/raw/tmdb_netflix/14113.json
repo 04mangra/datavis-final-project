@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "14113",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 14113,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Zoom - Trailer",
+        "key": "5y7q5b3WyEc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "573134e1c3a36819ab0011fe",
+        "published_at": "2014-07-03T00:18:01.000Z"
+      }
+    ]
+  }
+}

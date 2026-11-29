@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "10771",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 10771,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jackie Chan vs. The Bug Boss FINAL FIGHT",
+        "key": "Usu4EvLtgmU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "687b47b73d8d9dfd9038d048",
+        "published_at": "2025-07-18T12:59:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "5FeOoZrWSKI",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "62c72a79f74f5f00508db94a",
+        "published_at": "2014-10-27T21:14:19.000Z"
+      }
+    ]
+  }
+}

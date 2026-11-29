@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "19635",
+  "video_languages": [
+    "en",
+    "ko",
+    "null"
+  ],
+  "videos": {
+    "id": 19635,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Friend\" Music Video (Trailer)",
+        "key": "irAI8bv1ubs",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": false,
+        "id": "53a520560e0a261436000a69",
+        "published_at": "2012-01-02T06:56:58.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "389630",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 389630,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "Sl90LWbuyVM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dd1c2ceb76cbb00137c87e8",
+        "published_at": "2016-10-31T17:57:33.000Z"
+      }
+    ]
+  }
+}

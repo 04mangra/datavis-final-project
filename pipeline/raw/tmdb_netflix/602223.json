@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "602223",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 602223,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Worst Purge Begins Extended Preview",
+        "key": "Vp_B68vYp1M",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65aedbcb25cd85010a6ea852",
+        "published_at": "2024-01-19T17:00:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Why The Film Was Filmed In English & Spanish",
+        "key": "SlJuq3y3wgw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "65fc46c3770700017c08890c",
+        "published_at": "2021-09-28T16:00:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Own it 9/14 on Digital, 9/28 on Blu-ray & DVD",
+        "key": "e6AP8lRjNto",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "65fc46b57f6c8d017c6cd364",
+        "published_at": "2021-08-25T16:02:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Rules\"",
+        "key": "7YJon5evLsY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "65fc46f10c125501650a62fe",
+        "published_at": "2021-07-16T09:28:57.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Forever\"",
+        "key": "tEu3GpidW1A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "65fc46de7f6c8d017c6cd3a4",
+        "published_at": "2021-07-16T09:28:44.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Coming\"",
+        "key": "rwRkne43oCM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "65fc46cc0c1255017e0af5d2",
+        "published_at": "2021-07-16T09:27:51.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "xOrXpK-rUaI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "609bf36b2222f600597c5e28",
+        "published_at": "2021-05-12T14:59:38.000Z"
+      }
+    ]
+  }
+}

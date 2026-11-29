@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "308187",
+  "video_languages": [
+    "en",
+    "de",
+    "null"
+  ],
+  "videos": {
+    "id": 308187,
+    "results": [
+      {
+        "iso_639_1": "de",
+        "iso_3166_1": "DE",
+        "name": "DER NANNY - Trailer F3 Deutsch HD German",
+        "key": "gJgokO-eTnY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c4c698bc3a36847938f5a71",
+        "published_at": "2015-03-06T09:48:33.000Z"
+      }
+    ]
+  }
+}

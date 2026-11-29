@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "480530",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 480530,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Creed II (2018) - Featurette - Sins of Our Father",
+        "key": "pNjk91ATS-Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "5be0fd5dc3a3680a0000225c",
+        "published_at": "2018-11-06T01:20:41.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "CREED II | Official Trailer | MGM",
+        "key": "cPNVNqn4T9I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b2a96c592514138f8006922",
+        "published_at": "2018-06-20T12:45:12.000Z"
+      }
+    ]
+  }
+}

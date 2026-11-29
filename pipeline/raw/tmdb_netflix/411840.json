@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "411840",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 411840,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "c7dD6Wdf5Ac",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f3c62f78dbc330036a78d99",
+        "published_at": "2016-12-06T00:58:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Payoff Trailer",
+        "key": "0lUv2lNF57o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f3c62c8bb10570035f47aa8",
+        "published_at": "2016-11-30T23:31:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer",
+        "key": "oTCSlHco6yg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5f3c627c982f74003764f7d1",
+        "published_at": "2016-08-17T19:00:02.000Z"
+      }
+    ]
+  }
+}

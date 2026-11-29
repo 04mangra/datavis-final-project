@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "490450",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 490450,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "PHOTO DE FAMILLE - Spot VF",
+        "key": "wH1GTLuiwAw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5bc2ff9592514179c403ecec",
+        "published_at": "2018-09-04T16:11:02.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "PHOTO DE FAMILLE - TRAILER FR",
+        "key": "H0THvwRErIg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "681046905ad0b67c66eaf95b",
+        "published_at": "2018-07-13T10:24:12.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "PHOTO DE FAMILLE - Bande Annonce VF",
+        "key": "Htv3soi-bKI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ba2353c0e0a261ec801a1cf",
+        "published_at": "2018-06-29T08:58:41.000Z"
+      }
+    ]
+  }
+}

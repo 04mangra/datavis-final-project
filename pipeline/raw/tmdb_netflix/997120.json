@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "997120",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 997120,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "First 7 Minutes",
+        "key": "SbGNflSj-VY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62fcd15f74d6c0007ec745e6",
+        "published_at": "2022-08-16T21:00:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "QZ4au55F2mQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "62c71f66b7abb5036afd721c",
+        "published_at": "2022-07-06T19:00:14.000Z"
+      }
+    ]
+  }
+}

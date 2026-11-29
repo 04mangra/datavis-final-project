@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "928270",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 928270,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "HEATWAVE | Official Trailer | Paramount Movies",
+        "key": "t-yhbvVpPgI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "630b272cca7ec6009247a9f0",
+        "published_at": "2022-05-11T07:00:11.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "22907",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 22907,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Takers trailer (HD) - At UK & Ireland Cinemas 1 October 2010",
+        "key": "0DItbZIVKhk",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec683c3a368544800346d",
+        "published_at": "2010-09-13T16:35:42.000Z"
+      }
+    ]
+  }
+}

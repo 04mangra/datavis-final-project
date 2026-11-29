@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "10166",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 10166,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Turning Children Into Mice",
+        "key": "IFE72o8fJzc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6ac421012ff55614c6f2620a",
+        "published_at": "2026-09-28T14:00:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Rat Poison In The Soup",
+        "key": "PyvU8hUl4sc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a1a09c58e4e72056543ea11",
+        "published_at": "2026-05-29T13:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Revelations of the Wicked",
+        "key": "ROTlKqGReWQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69fe604a7b893e41a6e91304",
+        "published_at": "2025-11-10T15:01:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Not me!!",
+        "key": "zo5QbagPVFk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a25f45dffaeb43eb060c55b",
+        "published_at": "2025-11-02T17:01:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Remove Your Wigs!\" - Movie Scene",
+        "key": "0tTlByCG3n0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "634fda4bbe4b36007c677bd5",
+        "published_at": "2022-10-18T14:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Movie Preview",
+        "key": "dEaEzqcHB4w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "634fdadd076ce8009175c855",
+        "published_at": "2020-10-17T17:59:50.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "7mmbKELT2VU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "634fda87be4b36007c677bfd",
+        "published_at": "2019-07-25T00:59:58.000Z"
+      }
+    ]
+  }
+}

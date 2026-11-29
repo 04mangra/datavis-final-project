@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "995206",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 995206,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [Subtitled]",
+        "key": "VwPZ8wCl4Ro",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "655a88082222f600fffbcc48",
+        "published_at": "2023-10-25T14:00:00.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300e\u6700\u5f8c\u307e\u3067\u884c\u304f\u300f\u7279\u5831\u30105\u670819\u65e5(\u91d1)\u516c\u958b\u3011",
+        "key": "83D7KhHBzME",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "63d790abc15b5500d089aafa",
+        "published_at": "2023-01-29T19:00:02.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300e\u6700\u5f8c\u307e\u3067\u884c\u304f\u300f\u30d7\u30ed\u30e2\u30fc\u30b7\u30e7\u30f3\u6620\u50cf\u30102023\u5e745\u670819\u65e5(\u91d1)\u516c\u958b\u3011",
+        "key": "1Yl2OVs1BoY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "63f8bda669c70f00dca7e9ff",
+        "published_at": "2022-11-24T19:00:00.000Z"
+      }
+    ]
+  }
+}

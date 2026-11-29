@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "407334",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 407334,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "My Summer Prince | Trailer 2016 | Taylor Cole, Lauren Holly, Jack Turner,  Marina Sirtis",
+        "key": "nQFwgx0z2Uk",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d5ac75260c75169a18c89b8",
+        "published_at": "2016-07-22T20:19:01.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1015576",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 1015576,
+    "results": [
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300e\u5927\u6cb3\u3078\u306e\u9053\u300f\u672c\u4e88\u544a 2022\u5e745\u670820\u65e5(\u91d1) \u5168\u56fd\u516c\u958b",
+        "key": "NiJzTR3xoc8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "69dd0ed50f9b641c3b1d9ee0",
+        "published_at": "2022-03-10T22:01:05.000Z"
+      }
+    ]
+  }
+}

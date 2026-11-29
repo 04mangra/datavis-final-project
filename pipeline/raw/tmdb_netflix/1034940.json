@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1034940",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 1034940,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Bande annonce officielle VF",
+        "key": "iI9uncLO5wI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "654384d36beaea014b663e39",
+        "published_at": "2023-11-02T10:30:13.000Z"
+      }
+    ]
+  }
+}

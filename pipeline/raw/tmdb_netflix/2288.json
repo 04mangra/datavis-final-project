@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "2288",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 2288,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Closer (2004) Original Trailer [FHD]",
+        "key": "bZ6nilkuYeo",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "68e4685da6d59286aebd9de0",
+        "published_at": "2024-11-25T21:30:03.000Z"
+      }
+    ]
+  }
+}

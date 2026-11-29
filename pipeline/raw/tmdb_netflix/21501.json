@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "21501",
+  "video_languages": [
+    "en",
+    "fi",
+    "null"
+  ],
+  "videos": {
+    "id": 21501,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Christmas Story (2007) Original Trailer [FHD]",
+        "key": "6PoQbuwwV9Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62ce3139719aeb0068f7182d",
+        "published_at": "2022-06-23T22:10:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Christmas Story - Trailer",
+        "key": "CIyEFKzqz0s",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": true,
+        "id": "55cb47e8c3a368768f001d8d",
+        "published_at": "2009-10-29T20:55:29.000Z"
+      },
+      {
+        "iso_639_1": "fi",
+        "iso_3166_1": "FI",
+        "name": "Joulutarina-trailer",
+        "key": "hrt7uSLIiyk",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "5fb77ea724b333003d8227e7",
+        "published_at": "2007-07-09T10:54:36.000Z"
+      }
+    ]
+  }
+}

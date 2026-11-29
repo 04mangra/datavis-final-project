@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "679989",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 679989,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "TOUT SIMPLEMENT NOIR - Spot Guest - 25 sec - actuellement",
+        "key": "5e4dRmPCjB0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5f05839b8a0e9b00369bda34",
+        "published_at": "2020-07-08T07:12:55.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "TOUT SIMPLEMENT NOIR - Bande-annonce - Au cin\u00e9ma le 8 juillet",
+        "key": "2Uk15jDnJz0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ed18c0c3dc3130021c9aebb",
+        "published_at": "2020-05-29T08:00:01.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "TOUT SIMPLEMENT NOIR - Teaser [VF]",
+        "key": "Wc_Kup3B4WM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5e61497da2d2e900155e1868",
+        "published_at": "2020-03-02T17:00:06.000Z"
+      }
+    ]
+  }
+}

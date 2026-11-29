@@ -1,0 +1,109 @@
+{
+  "tmdb_id": "476292",
+  "video_languages": [
+    "en",
+    "ja",
+    "null"
+  ],
+  "videos": {
+    "id": 476292,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Maquia: When the Promised Flower Blooms | US Blu-Ray/DVD Announcement Trailer",
+        "key": "I5ke_BwozoI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "69582e1ee4d7d287f5c39548",
+        "published_at": "2018-10-23T15:40:44.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Maquia English Dub | Official US Trailer",
+        "key": "UXeGbRn6RXo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "69582e2ea22948a6093bd9a7",
+        "published_at": "2018-08-16T19:10:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer [Subtitled]",
+        "key": "EK--rMbBh3Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6524a6d9ea84c7010c18b5b3",
+        "published_at": "2018-05-16T11:49:54.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Maquia - Official Trailer | MadFest Premiere",
+        "key": "AEWvRqZQ0RU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c60047dc3a3683ccf8f9487",
+        "published_at": "2018-05-01T05:00:01.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u300e\u3055\u3088\u306a\u3089\u306e\u671d\u306b\u7d04\u675f\u306e\u82b1\u3092\u304b\u3056\u308d\u3046\u300fPV\u6620\u50cf\uff08\u30de\u30ad\u30a2\u3068\u30a8\u30ea\u30a2\u30eb\u7bc7\uff09",
+        "key": "I_Q7LcYSehY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ae804dd9251410cdc012c78",
+        "published_at": "2018-02-28T06:57:00.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u300e\u3055\u3088\u306a\u3089\u306e\u671d\u306b\u7d04\u675f\u306e\u82b1\u3092\u304b\u3056\u308d\u3046\u300f\uff13\uff10\u79d2\u30b9\u30dd\u30c3\u30c8",
+        "key": "8nTsTSsLtHY",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "5ae804719251410d34012720",
+        "published_at": "2018-02-14T06:41:58.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300e\u3055\u3088\u306a\u3089\u306e\u671d\u306b\u7d04\u675f\u306e\u82b1\u3092\u304b\u3056\u308d\u3046\u300f\u4e88\u544a\u7de8",
+        "key": "JHwkaoRq26M",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ae803930e0a26104f013c68",
+        "published_at": "2017-12-13T21:03:11.000Z"
+      },
+      {
+        "iso_639_1": "ja",
+        "iso_3166_1": "JP",
+        "name": "\u6620\u753b\u300e\u3055\u3088\u306a\u3089\u306e\u671d\u306b\u7d04\u675f\u306e\u82b1\u3092\u304b\u3056\u308d\u3046\u300f\u7279\u5831",
+        "key": "6DA6_VYfOyw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5ae80341c3a3681343013eca",
+        "published_at": "2017-07-06T03:00:06.000Z"
+      }
+    ]
+  }
+}

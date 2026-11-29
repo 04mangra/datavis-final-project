@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "174675",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 174675,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Machine Official Trailer #1 (2013) - Robot Sci-Fi Movie HD",
+        "key": "e9oa93BrNuw",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "533ec704c3a368544800a2cf",
+        "published_at": "2013-11-21T23:19:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Machine Trailer",
+        "key": "qVadlANZ9wU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5ca6f119925141259bdecc8f",
+        "published_at": "2013-11-15T15:57:13.000Z"
+      }
+    ]
+  }
+}

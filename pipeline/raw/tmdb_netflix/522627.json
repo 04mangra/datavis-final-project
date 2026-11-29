@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "522627",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 522627,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "One Rule In The Jungle",
+        "key": "euhUe8cKvvA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "686ed77ca46a022c97a969f9",
+        "published_at": "2025-06-25T19:59:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "KlXsguV9g0E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5e01ae3875110d0018d9ca4a",
+        "published_at": "2019-12-23T16:59:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "2B0RpUGss2c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d94c8d20b7316002b3c7fdf",
+        "published_at": "2019-10-02T14:59:58.000Z"
+      }
+    ]
+  }
+}

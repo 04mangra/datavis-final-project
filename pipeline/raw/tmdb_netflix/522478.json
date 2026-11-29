@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "522478",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 522478,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "First 10 Minutes",
+        "key": "4zBcF7bI9fw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "610379216517d6002916828c",
+        "published_at": "2021-07-28T20:11:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clip - Sparkling or Still",
+        "key": "NkoizhxEGGo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "60f34a05f1759c00465d3e3e",
+        "published_at": "2021-06-15T16:00:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clip \u2013 My Voice Isn\u2019t Annoying",
+        "key": "BTxV7fGpUdc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "60f34a19635e7800296ef346",
+        "published_at": "2021-05-28T19:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Final Trailer",
+        "key": "oCR7-3cxL48",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "60f349cfb865eb0075f35539",
+        "published_at": "2021-04-27T06:59:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "euGHcnyUo84",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "60f349c2f1759c005f2d8387",
+        "published_at": "2020-01-15T14:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Teaser Trailer",
+        "key": "PWBcqCz7l_c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5da8fd443d3557000f69e80e",
+        "published_at": "2019-10-17T13:00:04.000Z"
+      }
+    ]
+  }
+}

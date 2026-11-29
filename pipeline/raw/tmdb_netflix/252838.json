@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "252838",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 252838,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Watch with a Fifty Shades Spin",
+        "key": "73ME8Zhw5QQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "54e013d3925141454f00241c",
+        "published_at": "2015-02-13T23:46:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official \"Best Friends\" Trailer",
+        "key": "R3TeI9jPPuA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "547222cac3a3680659000158",
+        "published_at": "2014-09-25T17:05:37.000Z"
+      }
+    ]
+  }
+}

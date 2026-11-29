@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "522241",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 522241,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Spot: Spies Cutdown",
+        "key": "TEPBw5K2m4E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "62fbbd1ca313b80084e7ee50",
+        "published_at": "2021-03-26T20:30:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Spot: Service",
+        "key": "FOhDqc4ohk4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "62fbbd2f2dffd8007a6f2418",
+        "published_at": "2021-03-26T20:29:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Spot: Last Man",
+        "key": "47FraR9S5rc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "62fbbd0648333a007b32bfb0",
+        "published_at": "2021-03-11T23:35:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Spot: Spy",
+        "key": "ntrALZ80GL0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "62fbbce9a22d3e007def3584",
+        "published_at": "2021-03-11T23:34:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Spot: Help",
+        "key": "i19toJJiCac",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "62fbbcd8a22d3e007def357d",
+        "published_at": "2021-03-05T02:27:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Spot: Klaxon",
+        "key": "3BXACKlDrAc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "62fbbcc07eb5f200830c23ae",
+        "published_at": "2021-03-05T02:26:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "Qeo8qs9xohM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6011b0cafd4a9600413247a9",
+        "published_at": "2021-01-27T15:29:52.000Z"
+      }
+    ]
+  }
+}

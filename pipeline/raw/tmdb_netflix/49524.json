@@ -1,0 +1,108 @@
+{
+  "tmdb_id": "49524",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 49524,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ryan Reynolds Catches His First Deado - Extended Preview",
+        "key": "_mBl-GzBHu4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6ad17fc05410fcd5c21d0f4c",
+        "published_at": "2026-10-12T17:00:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ryan Reynolds & Jeff Bridges' Food Interrogation",
+        "key": "D6jQ7n8HKjo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63b9b429ae6f0900a0d1af94",
+        "published_at": "2023-01-07T17:00:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Welcome to the R.I.P.D. - Extended Preview",
+        "key": "hsq2qLsF3Do",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "62f57d25813cb600806eef6c",
+        "published_at": "2022-08-11T16:00:23.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Final Showdown With the Deados",
+        "key": "3puttLj7dXY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6269a4fd19675700aba2aad4",
+        "published_at": "2021-08-14T13:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Featurette: OTS: Don't Tense Up",
+        "key": "knGqKJyLbhY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "6269a7ff1f98d1009adcd5a5",
+        "published_at": "2013-07-16T15:08:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Featurette: OTS: Car Destruction",
+        "key": "HIB9zPqosYs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "6269a7e8614c6d009ab91024",
+        "published_at": "2013-07-12T16:57:59.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Featurette: \"A Look Inside\"",
+        "key": "oV_vfsCUX5k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6269a7f15ab81a132fe7369c",
+        "published_at": "2013-07-09T17:10:51.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "nt59JjtWFSU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec6aac3a3685448005788",
+        "published_at": "2013-04-19T16:10:12.000Z"
+      }
+    ]
+  }
+}

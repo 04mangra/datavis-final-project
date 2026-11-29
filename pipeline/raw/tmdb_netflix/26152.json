@@ -1,0 +1,49 @@
+{
+  "tmdb_id": "26152",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 26152,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Erreur de la Banque en votre Faveur - Bande Annonce VF",
+        "key": "bcVM1gn6tIA",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "568579f792514169d0007e0c",
+        "published_at": "2009-04-06T10:09:49.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "ERREUR DE LA BANQUE... - Bande-annonce (HD 720p)",
+        "key": "ODHbo8VFxi4",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "626ac9e5394a8700532d773d",
+        "published_at": "2009-04-01T10:36:58.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Erreur de la Banque en votre Faveur - Teaser VF",
+        "key": "cyvWfLLjdW8",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "5adb9e169251410ac5011a36",
+        "published_at": "2009-02-27T10:19:30.000Z"
+      }
+    ]
+  }
+}

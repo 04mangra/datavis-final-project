@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "146198",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 146198,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Triple 9 - \"Something Big\" Film Clip",
+        "key": "zNQXoD1dk2E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "571b9730c3a36864e0002983",
+        "published_at": "2016-03-03T21:50:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Triple 9 - \"First Time Being Robbed\" Film Clip",
+        "key": "BpsZSbqKwTU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "571b96c19251414e97004e3a",
+        "published_at": "2016-03-02T19:40:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Triple 9 \"Fantastic News\" Film Clip",
+        "key": "v4eKE6NC-es",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "571b968dc3a36824340017ae",
+        "published_at": "2016-03-02T18:39:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "vEa7iTdH_Z4",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "571b9655c3a36824a30016dd",
+        "published_at": "2016-01-13T18:38:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TRIPLE 9 \u2013 OFFICIAL UK TRAILER [HD]",
+        "key": "jrBIt3GEXaA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "571b97af92514121a0003559",
+        "published_at": "2015-11-11T09:53:52.000Z"
+      }
+    ]
+  }
+}

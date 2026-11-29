@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "9788",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9788,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Fake College Acceptance Letter",
+        "key": "asWQjETONmg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68210a8a936aa744732d1877",
+        "published_at": "2025-05-11T19:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ask Me About My Weiner (Deleted Scene)",
+        "key": "6T9cv-DjL2A",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Clip",
+        "official": true,
+        "id": "66e324acf467c2ad62f91d14",
+        "published_at": "2021-01-15T17:07:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Accepted - Trailer",
+        "key": "NRfS_Pvk0Kg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "66e324de9013fe872223ad44",
+        "published_at": "2021-01-07T19:45:02.000Z"
+      }
+    ]
+  }
+}

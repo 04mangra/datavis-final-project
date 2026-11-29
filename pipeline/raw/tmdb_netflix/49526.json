@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "49526",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 49526,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "Pn6ie1zCkZU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "533ec6aac3a3685448005793",
+        "published_at": "2011-09-15T23:10:34.000Z"
+      }
+    ]
+  }
+}

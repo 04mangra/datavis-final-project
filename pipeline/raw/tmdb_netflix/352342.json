@@ -1,0 +1,61 @@
+{
+  "tmdb_id": "352342",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 352342,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Les Saisons - Module Making-of 1",
+        "key": "ESWT-zpULDc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5abe9666c3a3684444017c6b",
+        "published_at": "2016-01-22T10:27:49.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Les Saisons - Module Making-of 3",
+        "key": "OcEcRjgBym0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5abe96840e0a264a4e017c45",
+        "published_at": "2016-01-20T15:41:41.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Les Saisons - Module Making-of 2",
+        "key": "GmuIM15ByM0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "5abe967a0e0a264a60018dae",
+        "published_at": "2016-01-20T15:41:21.000Z"
+      },
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Les Saisons - Bande Annonce VF",
+        "key": "ZJFXDiGtwn0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "56bb0a7e92514169b3001ff4",
+        "published_at": "2015-11-30T14:19:18.000Z"
+      }
+    ]
+  }
+}

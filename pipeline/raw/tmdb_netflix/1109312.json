@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1109312",
+  "video_languages": [
+    "en",
+    "tr",
+    "null"
+  ],
+  "videos": {
+    "id": 1109312,
+    "results": [
+      {
+        "iso_639_1": "tr",
+        "iso_3166_1": "TR",
+        "name": "Hava Muhalefeti | Fragman (14 Nisan\u2019da Sinemalarda)",
+        "key": "uPCPVHTVMtE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "643fb8217e403d04dc2585a0",
+        "published_at": "2023-04-05T11:52:37.000Z"
+      }
+    ]
+  }
+}

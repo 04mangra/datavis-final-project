@@ -1,0 +1,120 @@
+{
+  "tmdb_id": "399566",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 399566,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kong Battles Mechagodzilla - Movie Clip",
+        "key": "bpzWO6wSnds",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a67d9a6b0c2512eb5852ee7",
+        "published_at": "2026-07-25T11:00:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Attacked Clip",
+        "key": "SGjwzAfZX5w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6610e535356a71017d23b35c",
+        "published_at": "2024-04-05T14:21:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'He Told Me' Clip",
+        "key": "IdTr32CP9mw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6610e53cd768fe017b41f2aa",
+        "published_at": "2024-04-05T14:09:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Kong and Jia Clip",
+        "key": "qwGmWs3h4tY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6610e546b09bde017ebcbe6c",
+        "published_at": "2024-04-05T14:03:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Throne Room Skirmish",
+        "key": "BKfVSTuP0JQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65346c5e42d837012c767b9a",
+        "published_at": "2023-10-21T14:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Salvation",
+        "key": "w8Pr9V2M-rE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6055ab452ac4990054ba0d0e",
+        "published_at": "2021-03-19T21:30:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Collision Course",
+        "key": "2dXRyDibGY0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "604ea52dc2b9df00547c7bdc",
+        "published_at": "2021-03-12T22:30:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Home",
+        "key": "J-FjUN0O61k",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "602d297344ea54003fd4940a",
+        "published_at": "2021-02-16T11:30:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "odM92ap8_c0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "600da9380b5fd6003f5c5e8f",
+        "published_at": "2021-01-24T17:00:04.000Z"
+      }
+    ]
+  }
+}

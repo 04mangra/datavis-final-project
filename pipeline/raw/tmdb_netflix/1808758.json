@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "1808758",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1808758,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bear-man (Short Film)",
+        "key": "ke-VO5Cn3Fo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": false,
+        "id": "6ae01734d78b39601a120309",
+        "published_at": "2026-10-25T16:52:44.000Z"
+      }
+    ]
+  }
+}

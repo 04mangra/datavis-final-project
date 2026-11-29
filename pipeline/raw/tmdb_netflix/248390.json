@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "248390",
+  "video_languages": [
+    "en",
+    "fr",
+    "null"
+  ],
+  "videos": {
+    "id": 248390,
+    "results": [
+      {
+        "iso_639_1": "fr",
+        "iso_3166_1": "FR",
+        "name": "Le Crocodile du Botswanga - Bande Annonce VF",
+        "key": "asslHRWJPEA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5ab679e90e0a261fdf00dd63",
+        "published_at": "2014-01-17T15:54:45.000Z"
+      }
+    ]
+  }
+}

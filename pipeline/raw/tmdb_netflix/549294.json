@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "549294",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 549294,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "SYNCHRONIC (2020) Official Trailer | Anthony Mackie, Jamie Dornan Mind-bending Sci-fi",
+        "key": "fl_kzTQvPVw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f630d445a78840033acb23b",
+        "published_at": "2020-09-16T16:03:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "SYNCHRONIC (2020) Trailer Tease | Anthony Mackie, Jamie Dornan Mind-bending Sci-fi",
+        "key": "D2NL9y0Tvz4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5f6242a01bf2660038dfd0a7",
+        "published_at": "2020-09-15T16:45:44.000Z"
+      }
+    ]
+  }
+}

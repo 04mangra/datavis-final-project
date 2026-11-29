@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "327833",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 327833,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Skin Trade - Official Trailer",
+        "key": "mFJOfTk_gAY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64b477c912197e00ff019951",
+        "published_at": "2015-03-12T16:00:05.000Z"
+      }
+    ]
+  }
+}

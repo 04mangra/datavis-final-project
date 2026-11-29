@@ -1,0 +1,180 @@
+{
+  "tmdb_id": "767",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 767,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Trio Visit Hogsmeade",
+        "key": "hfhrHLxrhGk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67d31df85ffc7adf0b30ef82",
+        "published_at": "2025-03-13T18:00:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Movie Preview",
+        "key": "HcryxumRxUI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "615f9c7043d9b1008de9e6da",
+        "published_at": "2020-06-19T21:59:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer 5",
+        "key": "DgeDDXcw--I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "59daa03f92514124cd04b709",
+        "published_at": "2017-10-08T22:01:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer 4B",
+        "key": "lcNtt0f6KdM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "59daa027925141251f04c373",
+        "published_at": "2017-10-08T22:00:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer 3A",
+        "key": "Jrx8zZveyVU",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "59daa00cc3a368620004bfc2",
+        "published_at": "2017-10-08T22:00:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Teaser",
+        "key": "v0TLZFFAVUg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": false,
+        "id": "59da9ff6c3a368620004bf9f",
+        "published_at": "2017-10-08T22:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "tAiy66Xrsz4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "65dd57f99ae613016374211d",
+        "published_at": "2016-08-18T16:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Impending Death of Albus Dumbledore",
+        "key": "2cQAOT13j1Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63afa4551d1bf400a71ba1f5",
+        "published_at": "2014-02-19T18:15:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "5ywxgP9OudI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "65dd57f339549a01874f14ec",
+        "published_at": "2011-06-02T04:00:53.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "IMAX\u00ae TV Spot",
+        "key": "R_uZLlv9V60",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "65c0c60b5cd16e017c9f754d",
+        "published_at": "2009-07-29T01:33:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "PruzWX8tx5Y",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "65c0c317ba480201826e7ee3",
+        "published_at": "2009-07-02T16:38:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "IMAX\u00ae Trailer",
+        "key": "q8_Sjb0vG7o",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "65c0c5f3fc6538017cedf672",
+        "published_at": "2009-06-29T22:22:54.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "fcJhR4C0NK4",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "65c0c2eeba480201826e7ead",
+        "published_at": "2009-06-17T18:03:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer 4",
+        "key": "JYLdTuL9Wjw",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "58f527dcc3a3680e50002a6a",
+        "published_at": "2009-06-12T00:30:26.000Z"
+      }
+    ]
+  }
+}

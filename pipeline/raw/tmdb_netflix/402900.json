@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "402900",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 402900,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Anne Hathaway & The Met Gala Heist - Movie Clip",
+        "key": "x94EKFsVCAA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69fb4f23d81c4e4f03b9ab66",
+        "published_at": "2026-05-06T14:01:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full Movie Preview",
+        "key": "T1J1P_uGaho",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6662a99eac845fb67b9b333a",
+        "published_at": "2024-06-06T14:31:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ball Gowns and Jewels: A Feast for the Eyes",
+        "key": "y5Tveqnmk_4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "62f874fa596a91007b8973ee",
+        "published_at": "2022-08-05T14:59:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Heist in Heels",
+        "key": "b2vlcA2BtZo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "626c56c6fcadb400a60b7b1f",
+        "published_at": "2022-04-29T20:47:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Main Trailer",
+        "key": "n5LoVcVsiSQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b077dc10e0a267b79001187",
+        "published_at": "2018-04-12T16:00:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official 1st Trailer",
+        "key": "MFWF9dU5Zc0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b077dacc3a3683daf0010a4",
+        "published_at": "2017-12-19T12:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer Teaser",
+        "key": "QerVvvNem1w",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "5b077dee925141724500133c",
+        "published_at": "2017-12-18T14:35:14.000Z"
+      }
+    ]
+  }
+}

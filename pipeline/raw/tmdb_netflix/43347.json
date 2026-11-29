@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "43347",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 43347,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Love and Other Drugs | Trailer HD | 20th Century FOX",
+        "key": "h6w7Dh-QxzY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5b1d8a6a925141668c002471",
+        "published_at": "2010-11-19T21:32:18.000Z"
+      }
+    ]
+  }
+}

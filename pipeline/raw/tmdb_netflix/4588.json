@@ -1,0 +1,97 @@
+{
+  "tmdb_id": "4588",
+  "video_languages": [
+    "en",
+    "zh",
+    "null"
+  ],
+  "videos": {
+    "id": 4588,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Meeting With Old Wu",
+        "key": "l4iRlZO1uNw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6983e576c43a59b9a94f657a",
+        "published_at": "2026-01-10T22:00:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Wong Chia Chi Sings For Mr. Yee (With English Subtitles)",
+        "key": "3jfScc_AWLg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68199142ccef39b37dc378c5",
+        "published_at": "2025-05-03T21:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Top Secret Mission [Subtitled]",
+        "key": "AStWih8qHwM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "66083e0f283ed9017c1a81cd",
+        "published_at": "2024-03-30T16:00:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The First Assassination Attempt of Mr. Yee",
+        "key": "D5_ygY6xXLc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "646f56c11130bd01fa1fa0b6",
+        "published_at": "2023-05-20T16:00:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Assassination Attempt at the Jewelry Store",
+        "key": "DSuCH9obgkY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64393a904a52f800f4f7d162",
+        "published_at": "2022-05-28T15:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Lust, Caution - Official Trailer [HD].mp4",
+        "key": "XPUIXdpImF0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "66ba02c120384dfcff30a212",
+        "published_at": "2012-02-02T16:58:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "CizN-DvGhrc",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "59a285d2c3a36847f603c4ee",
+        "published_at": "2007-07-23T17:42:24.000Z"
+      }
+    ]
+  }
+}

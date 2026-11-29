@@ -1,0 +1,252 @@
+{
+  "tmdb_id": "534",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 534,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Come With Me If You Want To Live",
+        "key": "JX1omU72i8g",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "678e5ccb5add61273d6553d2",
+        "published_at": "2025-01-17T15:00:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Terminator Salvation (2009) Original Trailer [FHD]",
+        "key": "MRN71NlONZU",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": false,
+        "id": "68e086b01519358ac625a7e5",
+        "published_at": "2024-04-07T06:45:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "I'm John Conner Scene",
+        "key": "Uvd9lcJvn48",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "678e5ea6d8a5b0d00c436772",
+        "published_at": "2019-11-09T00:51:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "I'm The Only Hope You Have",
+        "key": "JzR2aZ9odkU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "678e5ced1afc34646765484e",
+        "published_at": "2019-11-09T00:45:56.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Moto-Terminators",
+        "key": "q3S8X1_9Isg",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "678e5df51afc3464676548d8",
+        "published_at": "2013-02-06T17:19:56.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Reforging The Future",
+        "key": "-9cpGFbRLMk",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "678e5d34d8a5b0d00c4366cd",
+        "published_at": "2013-02-06T17:18:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Nuke Blast",
+        "key": "uySrYIj8mhE",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Clip",
+        "official": true,
+        "id": "678e5ee28bca661d05435f88",
+        "published_at": "2012-08-21T16:03:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer 3",
+        "key": "dayIedrLq_U",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dd84f0a28723c001455691e",
+        "published_at": "2009-06-13T00:09:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "International TV Spot",
+        "key": "fGL2aY6biEE",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Teaser",
+        "official": true,
+        "id": "678e6026d8a5b0d00c436805",
+        "published_at": "2009-06-04T15:00:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Cast featurette",
+        "key": "3IDhnX3hCUs",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "678e5fcd68e0d873636e2f00",
+        "published_at": "2009-06-03T11:49:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "McG and Christian Bale featurette",
+        "key": "xpNvHLAxXiQ",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Behind the Scenes",
+        "official": true,
+        "id": "678e5fa242f27c754c654cea",
+        "published_at": "2009-06-03T11:38:10.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot 31",
+        "key": "-ztYvTAUQko",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "678e5d58d8a5b0d00c4366e1",
+        "published_at": "2009-05-21T18:57:57.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot 38",
+        "key": "nwpLJZP0f8Y",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "678e5d951afc3464676548a2",
+        "published_at": "2009-05-21T18:54:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot 45",
+        "key": "B4xoJYuDk64",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "678e5d691c341c88996de92b",
+        "published_at": "2009-05-21T18:43:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot 47",
+        "key": "QaXBDthsuyc",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "678e5db8859fb4e6a86e2a42",
+        "published_at": "2009-05-21T18:37:31.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot 30",
+        "key": "0kLeJM5bsWM",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "678e5da65add61273d655452",
+        "published_at": "2009-05-21T18:30:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "TV Spot 28",
+        "key": "5Bp1NiJ2Cv4",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "678e5e361c341c88996de98e",
+        "published_at": "2009-05-19T22:56:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "4-Minute Trailer",
+        "key": "CYQqsFclbHQ",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "678e5f3e42f27c754c654cc0",
+        "published_at": "2009-05-11T12:39:30.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Full UK Trailer",
+        "key": "Sv6SM0w0B5A",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "5d0b8175c3a36865b01e8e69",
+        "published_at": "2008-12-11T21:39:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "International Trailer",
+        "key": "pCH6mXw--fE",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "678e60aa9cb0719f7464fae0",
+        "published_at": "2008-07-21T20:20:28.000Z"
+      }
+    ]
+  }
+}

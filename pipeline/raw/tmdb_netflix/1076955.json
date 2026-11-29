@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "1076955",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1076955,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Sunday Affair | Official Trailer | Netflix",
+        "key": "U7cnzv1zdPg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63ebcc49813cb60079421f75",
+        "published_at": "2023-01-25T09:00:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Sunday Affair | First Look Clip | Netflix",
+        "key": "rXaZ9qlGZU0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63cbd9a76d97e600b74d34ca",
+        "published_at": "2023-01-17T09:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "459151",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 459151,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Extended Preview Collection",
+        "key": "PCxDdh4Ohfk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "69bf0889170e4ccdc61b069a",
+        "published_at": "2026-03-20T18:00:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Uncle Ted Arrives At The Templeton House",
+        "key": "2CmnTJZcLK4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a3d79a6ac740d5df52ad14a",
+        "published_at": "2021-09-21T16:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer 2",
+        "key": "-rF2j6K5FoM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "60da18b0d11e0e007639c9af",
+        "published_at": "2021-06-02T17:29:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "QPzy8Ckza08",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5fbd6538d9f4a6003d99a593",
+        "published_at": "2020-11-24T15:59:53.000Z"
+      }
+    ]
+  }
+}

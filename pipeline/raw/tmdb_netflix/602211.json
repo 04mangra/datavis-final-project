@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "602211",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 602211,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "DWfPGIMDhNw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5f7ea10eb7abb500366a2a4e",
+        "published_at": "2020-10-07T17:30:14.000Z"
+      }
+    ]
+  }
+}

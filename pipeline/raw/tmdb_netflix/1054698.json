@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "1054698",
+  "video_languages": [
+    "en",
+    "it",
+    "null"
+  ],
+  "videos": {
+    "id": 1054698,
+    "results": [
+      {
+        "iso_639_1": "it",
+        "iso_3166_1": "IT",
+        "name": "I Peggiori Giorni - Trailer Ufficiale",
+        "key": "_BXQpNFY4d4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "649959dcbbd0b001252bb609",
+        "published_at": "2023-06-26T08:30:15.000Z"
+      }
+    ]
+  }
+}

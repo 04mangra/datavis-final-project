@@ -1,0 +1,132 @@
+{
+  "tmdb_id": "369885",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 369885,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Allied (2016) - \"Event\" - Paramount Pictures",
+        "key": "qsjQlGNs3BY",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": true,
+        "id": "58f5120cc3a3680e210014ff",
+        "published_at": "2016-11-30T01:42:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Allied (2016) - \"Powerful\" - Paramount Pictures",
+        "key": "w2JQLC_4eI0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58f511d692514127a6001605",
+        "published_at": "2016-11-24T17:44:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Allied (2016) - \"Testing You\" Clip - Paramount Pictures",
+        "key": "uSze6wMReFs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "58f51294925141276d0017b3",
+        "published_at": "2016-11-24T17:44:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Allied (2016) - \"On The Roof\" Clip - Paramount Pictures",
+        "key": "ImIAmFJQimI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "58f5127a925141277900157c",
+        "published_at": "2016-11-17T23:57:14.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Allied (2016) - \"Thriller\" - Paramount Pictures",
+        "key": "Jue2_mLMqvY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58f51175925141276d0016a2",
+        "published_at": "2016-11-11T01:59:42.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Allied (2016) - \"Prove\" - Paramount Pictures",
+        "key": "4j57lkCaFLc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58f5125092514127a600166e",
+        "published_at": "2016-10-24T14:45:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Allied | Buy it on digital now | Trailer 1 | Paramount UK",
+        "key": "-hQGiozwHiI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58f511ac92514127c70014fa",
+        "published_at": "2016-10-05T15:52:47.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Allied Official Trailer (2016) - Paramount Pictures",
+        "key": "0f1_fbdB6RQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58f510a392514127750014a4",
+        "published_at": "2016-10-05T13:00:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Allied (2016) - 60 Spot - Paramount Pictures",
+        "key": "j9S0qeWm8Zo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "58f5114cc3a3680e2100144f",
+        "published_at": "2016-09-20T19:21:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Allied Teaser Trailer (2016) - Paramount Pictures",
+        "key": "HSCQWX-pUSg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58f510e4c3a3680e420012ba",
+        "published_at": "2016-08-12T13:00:30.000Z"
+      }
+    ]
+  }
+}

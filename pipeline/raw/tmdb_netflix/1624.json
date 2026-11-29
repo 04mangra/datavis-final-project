@@ -1,0 +1,96 @@
+{
+  "tmdb_id": "1624",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 1624,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jim Carrey Can't Lie In Court - Extended Preview",
+        "key": "Wc0zLKhbmDs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6afd029fb56cae6904f179ad",
+        "published_at": "2026-11-17T18:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jim Carrey Roasts Everyone",
+        "key": "CfadZa96V-s",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "669c0eee9b8e53c6a78eae6e",
+        "published_at": "2024-07-20T19:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"The Pen is REEEEEE\"",
+        "key": "IY_Hq5QOl-A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6429fa0c0f36550094a98d20",
+        "published_at": "2023-04-01T16:00:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Liar Liar (1997) Original Trailer [FHD]",
+        "key": "odPUipiGYek",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "63618cf07f6c8d007afd6ca9",
+        "published_at": "2022-10-30T17:00:11.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Fletcher Just Can't Lie - Extended Preview",
+        "key": "zWtRIfc4wfI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6269ab4e64f716160f90fa07",
+        "published_at": "2022-03-22T17:00:38.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jim Carrey's Courtroom Meltdown",
+        "key": "OD4N1xy-Wns",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "622d01822afb250072c12248",
+        "published_at": "2022-03-12T17:00:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jim Carey Can't Tell a Lie",
+        "key": "_80YtMLbOks",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "622d05faea89f50079010a5e",
+        "published_at": "2020-02-19T17:00:11.000Z"
+      }
+    ]
+  }
+}

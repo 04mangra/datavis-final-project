@@ -1,0 +1,24 @@
+{
+  "tmdb_id": "10073",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 10073,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Date Movie - Trailer [HD]",
+        "key": "23QoNhfK_qg",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "534d9304c3a36867880003f6",
+        "published_at": "2012-12-10T18:34:30.000Z"
+      }
+    ]
+  }
+}

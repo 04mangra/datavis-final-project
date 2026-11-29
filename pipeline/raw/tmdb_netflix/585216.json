@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "585216",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 585216,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Clip \u2013 Welcome Back",
+        "key": "kVv66WaHrpk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "60e4760526dac1005e4072d2",
+        "published_at": "2021-07-02T19:14:17.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Clues\"",
+        "key": "G2bP-31wU_o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "60e4925807faa20048603b3f",
+        "published_at": "2021-06-30T17:52:27.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Beach Escape\"",
+        "key": "LVcpm_jjHZI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "60e4924884591c0074b5f1ad",
+        "published_at": "2021-06-30T17:52:24.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Subway Escape\"",
+        "key": "KuKpZkNy3H4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "60e4927fdb154f0074ca7936",
+        "published_at": "2021-06-30T17:52:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Survive\"",
+        "key": "2N6VRWl6R3A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "60e4928e22e480002df06f88",
+        "published_at": "2021-06-30T17:52:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "KlfUbZJVInA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "60ae4d2474507d006f740f6d",
+        "published_at": "2021-05-26T13:00:19.000Z"
+      }
+    ]
+  }
+}

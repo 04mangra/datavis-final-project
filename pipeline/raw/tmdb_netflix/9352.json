@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "9352",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 9352,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Pope Scene",
+        "key": "nbeAqSZvnXc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69dc2b7384a2925e17c7321a",
+        "published_at": "2026-04-11T19:00:43.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "EuroTrip (2004) ORIGINAL TRAILER [HD 1080p]",
+        "key": "UhaoTcD60q4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "62e1546f021cee00550268f1",
+        "published_at": "2020-11-17T00:28:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "-_Eu0X3B6OM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "578845139251410f97001f93",
+        "published_at": "2014-10-09T20:11:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "EuroTrip (2004) Bloopers Outtakes Gag Reel",
+        "key": "e9khnXfKf7g",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Bloopers",
+        "official": false,
+        "id": "578846359251410fbb0021fb",
+        "published_at": "2014-04-01T12:00:06.000Z"
+      }
+    ]
+  }
+}

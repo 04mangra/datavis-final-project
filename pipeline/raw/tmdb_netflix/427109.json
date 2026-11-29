@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "427109",
+  "video_languages": [
+    "en",
+    "es",
+    "null"
+  ],
+  "videos": {
+    "id": 427109,
+    "results": [
+      {
+        "iso_639_1": "es",
+        "iso_3166_1": "ES",
+        "name": "Los del t\u00fanel - Teaser tr\u00e1iler - Estreno en cines 20 de enero 2017",
+        "key": "hn4HZrxLUMI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "5881c949c3a368144f00954c",
+        "published_at": "2016-07-29T14:30:00.000Z"
+      }
+    ]
+  }
+}

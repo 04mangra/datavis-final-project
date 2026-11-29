@@ -1,0 +1,60 @@
+{
+  "tmdb_id": "614917",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 614917,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Will Smith Wins Best Actor for 'King Richard' | 94th Oscars",
+        "key": "7CX7jmZvytA",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "63d1231ba410c811f1926352",
+        "published_at": "2022-05-03T21:29:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Will Smith Wins Leading Actor | EE BAFTA Film Awards 2022",
+        "key": "-ocWGS00WLY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "655cef46109230011b45ccb9",
+        "published_at": "2022-03-13T22:50:18.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official \"Be Alive\" Trailer",
+        "key": "_6bsugyNpDU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "618a709369d28000449c0c4d",
+        "published_at": "2021-10-21T18:32:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "BKP_0z52ZAw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "610188f0cee481005e3755dd",
+        "published_at": "2021-07-28T16:30:02.000Z"
+      }
+    ]
+  }
+}

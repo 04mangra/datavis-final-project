@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "73500",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 73500,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "HOLIDAY TRAILER You May Not Kiss the Bride",
+        "key": "xEFe20tkaA8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6aeb2531b9cc6f177c78ec22",
+        "published_at": "2017-12-22T23:26:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "PCmDKIiomC0",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": false,
+        "id": "65ff3b5c459ad60187f882a7",
+        "published_at": "2012-09-05T18:53:55.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "tmdb_id": "72105",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 72105,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ted Roasts Mean Girl On Susan\u2019s First Day of Class - Extended Preview",
+        "key": "6jCiEX0Bg8I",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a0c9a78a4d5e72a47832c14",
+        "published_at": "2026-05-18T17:00:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Ted Needs John Right Now Extended Preview",
+        "key": "iAE9_28eTm0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65b730701089ba00e8f72a60",
+        "published_at": "2024-01-27T17:00:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Seth's Directional Debut",
+        "key": "oWW_Z_0alcI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65a2c4155690b54a7fafe666",
+        "published_at": "2012-07-16T14:10:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "A Look Inside Featurette",
+        "key": "ToIpq3pM4HA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65a2c3d7fcec2e0130d585c2",
+        "published_at": "2012-07-16T14:00:32.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Green Band Trailer",
+        "key": "xXDAs23aSQc",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dbcbc0854f6eb00154fba4e",
+        "published_at": "2012-04-11T15:12:54.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Restricted Trailer",
+        "key": "tJs8-Ytu0oA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5dbcbc8d42022800165ca947",
+        "published_at": "2012-04-04T12:21:30.000Z"
+      }
+    ]
+  }
+}

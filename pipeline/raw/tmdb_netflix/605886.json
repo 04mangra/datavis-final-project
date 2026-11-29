@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "605886",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 605886,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Swatting Mosquitoes",
+        "key": "LOmgnjDp9Kc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64426aadd35dea04d9faecd3",
+        "published_at": "2023-04-18T14:58:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "qPMi94XLoEA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "64093a9af9a3fb008297ba14",
+        "published_at": "2023-03-07T18:03:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official UK Trailer",
+        "key": "KVO1LnqzxpQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "640a308954f6eb00796a328a",
+        "published_at": "2023-03-07T18:02:00.000Z"
+      }
+    ]
+  }
+}

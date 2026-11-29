@@ -1,0 +1,48 @@
+{
+  "tmdb_id": "87502",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 87502,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Denzel Washington Saves Lives in a Plane Crash",
+        "key": "MfBjOxlMrpY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "68ac1861544b5cb6df6ce880",
+        "published_at": "2025-08-23T12:59:46.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Denzel Washington Fights the Urge to Drink - Full Scene",
+        "key": "5w5riZBdR0Y",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67af5943f12cec6e301cc2c8",
+        "published_at": "2025-02-14T14:00:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "WmjawuFvDu4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "58ffdb3092514161a6003915",
+        "published_at": "2012-06-07T20:12:38.000Z"
+      }
+    ]
+  }
+}

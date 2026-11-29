@@ -1,0 +1,72 @@
+{
+  "tmdb_id": "25",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 25,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Welcome to the Suck",
+        "key": "4IMZUL0RzTY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6910b1c19e0edb599f874f39",
+        "published_at": "2025-11-08T20:00:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Staff Sergeant Sykes\u2019 Scout Sniper Course - Extended Preview",
+        "key": "s0yQySbdSL8",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62c0cf06e54d5d004c454649",
+        "published_at": "2022-04-29T16:00:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Fight the Power",
+        "key": "3m-ahkask9E",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "62c0cf2571f09500599a7643",
+        "published_at": "2021-05-29T13:00:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "-aBP-c28_1M",
+        "site": "YouTube",
+        "size": 480,
+        "type": "Trailer",
+        "official": false,
+        "id": "5906c61fc3a3684a7602813c",
+        "published_at": "2012-01-10T07:04:55.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jake Gyllenhaal - Jarhead - Behind the Scenes",
+        "key": "TV8zlBwdiKY",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Featurette",
+        "official": false,
+        "id": "64605f81ef8b32015554b8e4",
+        "published_at": "2007-05-09T18:56:46.000Z"
+      }
+    ]
+  }
+}

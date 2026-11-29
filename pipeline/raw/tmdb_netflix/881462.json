@@ -1,0 +1,25 @@
+{
+  "tmdb_id": "881462",
+  "video_languages": [
+    "en",
+    "it",
+    "null"
+  ],
+  "videos": {
+    "id": 881462,
+    "results": [
+      {
+        "iso_639_1": "it",
+        "iso_3166_1": "IT",
+        "name": "Era Ora | Trailer Ufficiale | Netflix Italia",
+        "key": "9TVp3SIzUVA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "63ee704819ab5900790985e5",
+        "published_at": "2023-02-16T11:00:00.000Z"
+      }
+    ]
+  }
+}

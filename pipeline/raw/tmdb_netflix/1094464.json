@@ -1,0 +1,37 @@
+{
+  "tmdb_id": "1094464",
+  "video_languages": [
+    "en",
+    "zh",
+    "null"
+  ],
+  "videos": {
+    "id": 1094464,
+    "results": [
+      {
+        "iso_639_1": "zh",
+        "iso_3166_1": "CN",
+        "name": "Delicious Romance International Trailer\uff5c\u300a\u7231\u5f88\u7f8e\u5473\u300b\u56fd\u9645\u9884\u544a",
+        "key": "BQAtSwI_0qI",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6454c668c044290143e4246e",
+        "published_at": "2023-04-23T06:06:58.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\u7231\u5f88\u7f8e\u5473 I DELICIOUS ROMANCE (Official Trailer) - In Cinemas 20 APRIL 2023",
+        "key": "h1Ee0mDpswY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "6438bca237b3a900784548a7",
+        "published_at": "2023-04-10T06:21:02.000Z"
+      }
+    ]
+  }
+}

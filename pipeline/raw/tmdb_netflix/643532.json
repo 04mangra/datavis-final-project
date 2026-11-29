@@ -1,0 +1,240 @@
+{
+  "tmdb_id": "643532",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 643532,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Will Hears \"The Kid's\" Plan",
+        "key": "ASOrlO8Oy_0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "694d63a4219c77e555fb077a",
+        "published_at": "2025-12-13T22:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Concerning Text Messages Distract Will at the Final Table",
+        "key": "ippc2W7cLio",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "67b3b5daa65d6303e7e0f0a8",
+        "published_at": "2025-02-15T22:00:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "No Limits Texas Hold'em Tournament",
+        "key": "VGjVVGpu4tU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6699508d584efd80544b7f67",
+        "published_at": "2024-07-10T16:00:33.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Strange Deal",
+        "key": "do_eEcRQ2i0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65369bf191f0ea00fe1b0705",
+        "published_at": "2023-09-30T20:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Card Counter Q&A with Paul Schrader",
+        "key": "nOZ4lgJQowI",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Featurette",
+        "official": true,
+        "id": "659b27784d0e8d01fd9e8712",
+        "published_at": "2023-08-07T14:53:40.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Bet Small And Win Modestly",
+        "key": "6uOlmC92kU4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6269b6a05ab81a132e215730",
+        "published_at": "2021-12-03T17:00:09.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "11/30 On Digital, 12/14 On Blu-ray & DVD",
+        "key": "5_lTcQ2ogeg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "673509eb4c0d01863c76ec23",
+        "published_at": "2021-11-23T18:21:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'The Turn' 30s Spot",
+        "key": "QGA3oQBYy0o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "6735099a4955eacd19ea225d",
+        "published_at": "2021-11-02T17:12:20.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'Special Skills' 30s Spot",
+        "key": "9pvNfBvXGGs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "673509bfce7401f4a4d9ca5b",
+        "published_at": "2021-11-01T15:55:40.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'Mercy' 30s Spot",
+        "key": "vARQSJgAo2o",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "673509e02fafaec42553fd1e",
+        "published_at": "2021-11-01T15:46:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "'All in' 30s Spot",
+        "key": "9TdG_PfcPTA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "673509b9ce7401f4a4d9ca53",
+        "published_at": "2021-11-01T15:40:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Stories from Set",
+        "key": "kuuNBpGc0xo",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6269b6de1f98d10066472109",
+        "published_at": "2021-10-01T16:00:35.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Interview with Writer & Director Paul Schrader",
+        "key": "p_VKNGgecMA",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Featurette",
+        "official": true,
+        "id": "67350a0cce7401f4a4d9ca67",
+        "published_at": "2021-09-14T08:07:50.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "60 Second Film School with Paul Schrader",
+        "key": "rSH343IsD5A",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "6269b6cb1967570067aa4641",
+        "published_at": "2021-09-09T15:00:25.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"You Should Read Some Books\" Clip",
+        "key": "HUxP619RzPU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6269b6bf1967570067aa4637",
+        "published_at": "2021-08-27T23:43:41.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Wish The Kid Had Been Here\" Clip",
+        "key": "DcNEyXRvjcM",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6269b6f7158c8535c1a3407a",
+        "published_at": "2021-08-26T17:31:48.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Justify What We Did\" Clip",
+        "key": "DUfeXblvg7U",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6269b87d3876510167e70287",
+        "published_at": "2021-08-26T17:31:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "7RvVT1cDiNc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "610037904e52ed00758170ae",
+        "published_at": "2021-07-27T15:00:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Card Counter Q&A Ft. Star Oscar Isaac and writer Paul Schrader",
+        "key": "oG74Mzx1t50",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "648eca61c2ff3d00e2e0a7f6",
+        "published_at": "2020-06-30T14:44:53.000Z"
+      }
+    ]
+  }
+}

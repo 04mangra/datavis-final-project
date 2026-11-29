@@ -1,0 +1,36 @@
+{
+  "tmdb_id": "522162",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 522162,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Midway (2019 Movie) New Trailer \u2013 Ed Skrein, Mandy Moore, Nick Jonas, Woody Harrelson",
+        "key": "l9laReRAYFk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5da67472a24232001777bda8",
+        "published_at": "2019-09-12T15:21:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Midway (2019 Movie) Teaser Trailer \u2014 Ed Skrein, Patrick Wilson, Nick Jonas",
+        "key": "Z_7eN5iloyk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "id": "5da6746747721500185e8f06",
+        "published_at": "2019-06-27T14:00:06.000Z"
+      }
+    ]
+  }
+}

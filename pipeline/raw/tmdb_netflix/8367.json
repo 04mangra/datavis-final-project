@@ -1,0 +1,120 @@
+{
+  "tmdb_id": "8367",
+  "video_languages": [
+    "en",
+    "null"
+  ],
+  "videos": {
+    "id": 8367,
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Clip - Blow",
+        "key": "RSKXUGkDTUk",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "6a288466f099a8db52eccdb6",
+        "published_at": "2026-06-09T14:00:37.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Clip - Traitor",
+        "key": "wzPbweou3s0",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Clip",
+        "official": true,
+        "id": "6a1704163dce3440f0d2af67",
+        "published_at": "2026-05-27T14:00:15.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Official Trailer",
+        "key": "k8IYE8N3ink",
+        "site": "YouTube",
+        "size": 2160,
+        "type": "Trailer",
+        "official": true,
+        "id": "6a0b248a687c7eb3705fbdfc",
+        "published_at": "2026-05-18T14:01:07.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Sword Fight For The Princess",
+        "key": "mPDMBPGgAFc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "6a17043da33e671144d47f17",
+        "published_at": "2026-05-16T14:01:16.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Robin Takes Charge of the Merry Men",
+        "key": "PRWZHJPkb3Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "69469d086d365600fafb0c53",
+        "published_at": "2025-12-06T14:00:52.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Battle In The Trees",
+        "key": "Q6vsdIyQkoc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "678e5c751afc34646765483a",
+        "published_at": "2025-01-15T15:00:26.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Readying The Troops",
+        "key": "OqsjhS4UDto",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "678e5ca0859fb4e6a86e29c3",
+        "published_at": "2024-06-12T16:00:21.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Alan Rickman Wins Supporting Actor for Robin Hood: Prince of Thieves in 1992",
+        "key": "ICdPZKc9bVY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Featurette",
+        "official": true,
+        "id": "65e710b75684630186a8d64b",
+        "published_at": "2015-01-17T09:34:36.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Trailer",
+        "key": "DJSsMR5NUuc",
+        "site": "YouTube",
+        "size": 360,
+        "type": "Trailer",
+        "official": true,
+        "id": "5c1afaa99251414af55340a9",
+        "published_at": "2014-07-08T23:32:54.000Z"
+      }
+    ]
+  }
+}
