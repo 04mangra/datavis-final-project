@@ -7,15 +7,29 @@
 	import Phone from '#lib/story/Phone.svelte';
 	import Icebergs from '#lib/story/Icebergs.svelte';
 	import Posters from '#lib/story/Posters.svelte';
+	import Top10Row from '#lib/story/Top10Row.svelte';
 
 	let countries = $state([]);
 	let films = $state([]);
+	let top10 = $state([]);
 	let exploreMode = $state('local');
 
 	const n = (v) => (v === '' ? null : +v);
 
 	onMount(async () => {
-		const [c, f] = await Promise.all([d3.csv('/data/story_countries.csv'), d3.csv('/data/story_films.csv')]);
+		const [c, f, t] = await Promise.all([
+			d3.csv('/data/story_countries.csv'),
+			d3.csv('/data/story_films.csv'),
+			d3.csv('/data/top10_films.csv')
+		]);
+		top10 = t.map((d) => ({
+			...d,
+			rank: +d.rank,
+			weeks_at_1: +d.weeks_at_1,
+			n_countries: +d.n_countries,
+			views: n(d.most_viewed_views),
+			video_id: d.most_viewed_video_id
+		}));
 		countries = c.map((d) => ({
 			...d,
 			col: +d.col,
@@ -63,36 +77,37 @@
 	<link rel="preconnect" href="https://fonts.googleapis.com" />
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
 	<link
-		href="https://fonts.googleapis.com/css2?family=Bungee&family=Bungee+Shade&family=Walter+Turncoat&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400&display=swap"
+		href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bungee&family=Walter+Turncoat&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400&display=swap"
 		rel="stylesheet"
 	/>
 </svelte:head>
 
 <div class="story">
+<!-- Step 1: Exposition. -->
+<header class="hero">
+	<p class="eyebrow">Netflix Top 10 · 93 countries · 2023</p>
+	<h1>Popular, but Not Viral</h1>
+	<p class="dek">The Netflix hits your feed never showed you</p>
+	<div class="hero-text">
+		<p>
+			If you're anything like me, your social media feed is full of movie recommendations. From viral trailers to critics'
+			top 10 movie picks for the holidays, I'm always keeping a mental list of what to watch next.
+		</p>
+	</div>
+</header>
+
+<!-- Step 1b: The 2023 Top 10, Netflix style. -->
+<section class="top10" aria-labelledby="top10-title">
+	<div class="top10-head">
+		<h2 id="top10-title">Top 10 Movies on Netflix in 2023</h2>
+		<p>Ranked by how many weeks each film was #1, added up across 93 countries' weekly Top 10s.</p>
+	</div>
+	{#if top10.length}
+		<Top10Row films={top10} />
+	{/if}
+</section>
+
 <main>
-	<!-- Step 1: Exposition. The phone. -->
-	<header class="hero">
-		<div class="hero-text">
-			<p class="eyebrow">Netflix Top 10 · 93 countries · 2023</p>
-			<h1>Popular, but Not Viral</h1>
-			<p class="dek">The Netflix hits your feed never showed you</p>
-			<p>
-				The internet tells us what to watch. Trailers trend, clips go viral, and the films with the most buzz end up in front of
-				everyone.
-			</p>
-			<p>
-				Before 2019, few Americans had heard of Bong Joon-ho. Then <em>Parasite</em> became the first non-English film to win
-				Best Picture. Two years later, <em>Squid Game</em> became Netflix's most-watched series ever. Both were local Korean
-				stories, until the internet noticed.
-			</p>
-			<p class="question">So what's popular in other countries right now that the internet hasn't noticed yet?</p>
-			<p class="method">
-				To measure buzz, we counted <strong>YouTube trailer views</strong> for every film in a Netflix Top 10 in 2023, across 93
-				countries. Throughout this story, <strong>brighter means more trailer views</strong>.
-			</p>
-		</div>
-		<Phone variant="trending" />
-	</header>
 
 	<!-- Step 2: Exposition -> Rising action. Chart 1. -->
 	<h2 class="section-title" id="map">Everyone's watching the same thing… right?</h2>
@@ -241,48 +256,67 @@
 		font-weight: 400;
 		line-height: 1.05;
 	}
+	/* Opening section: Netflix palette on black. The rest of the page is still cream. */
 	.hero {
 		min-height: 100vh;
-		display: grid;
-		grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+		background: #000;
+		color: #f5f5f1;
+		display: flex;
+		flex-direction: column;
 		align-items: center;
-		gap: 4rem;
-		padding: 5rem 0 3rem;
+		justify-content: center;
+		padding: 5rem 1.5rem 3rem;
+		text-align: center;
 	}
 	.hero-text {
 		max-width: 38rem;
+		text-align: justify;
+		font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
 	}
 	.eyebrow {
 		display: inline-block;
 		margin: 0 0 1rem;
-		padding: 0.3rem 0.7rem;
-		background: #1d1a17;
-		color: #ffd23f;
-		font-family: 'Bungee', system-ui, sans-serif;
+		color: #f5f5f1;
+		font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+		font-weight: 700;
 		font-size: 0.8rem;
 		letter-spacing: 0.1em;
+		text-transform: uppercase;
 	}
 	h1 {
 		margin: 0;
-		font-family: 'Bungee Shade', 'Bungee', system-ui, sans-serif;
+		font-family: 'Bebas Neue', 'Helvetica Neue', Helvetica, Arial, sans-serif;
 		font-size: clamp(3.2rem, 8vw, 6.5rem);
-		color: #d7263d;
+		color: #e50914;
 	}
 	.dek {
 		margin: 0.75rem 0 2rem;
-		font-family: 'Walter Turncoat', cursive;
+		font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
 		font-size: clamp(1.3rem, 2.4vw, 1.8rem);
-		color: #1f6fd1;
+		/* #b81d24 lightened: the palette red is too low-contrast on black. */
+		color: #d9454b;
 	}
-	.question {
-		font-size: 1.35rem;
+	/* The Top 10 row continues the black opening section. */
+	.top10 {
+		background: #000;
+		color: #f5f5f1;
+		padding: 6rem 0 12rem;
+		font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+	}
+	.top10-head {
+		padding: 0 3.5rem 1.5rem;
+	}
+	.top10-head h2 {
+		margin: 0 0 0.4rem;
+		font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+		font-size: clamp(1.6rem, 3vw, 2.4rem);
 		font-weight: 700;
+		line-height: 1.1;
 	}
-	.method {
-		padding: 1.1rem 1.4rem;
-		background: #fff;
-		border-left: 4px solid #1d1a17;
-		box-shadow: 6px 6px 0 rgb(29 26 23 / 0.12);
+	.top10-head p {
+		margin: 0;
+		color: #b3b3ae;
+		font-size: 0.95rem;
 	}
 	.section-title {
 		max-width: 56rem;
@@ -438,7 +472,6 @@
 		}
 	}
 	@media (max-width: 52rem) {
-		.hero,
 		.panel {
 			grid-template-columns: 1fr;
 		}
