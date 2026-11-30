@@ -21,10 +21,10 @@
 	const AISLE = 0.07; // radians taken by each of the two aisles
 
 	const buckets = [
-		{ key: '1', label: 'Hit in 1 country', test: (n) => n === 1 },
+		{ key: '1', label: '1 country', test: (n) => n === 1 },
 		{ key: '2-3', label: '2–3 countries', test: (n) => n >= 2 && n <= 3 },
-		{ key: '4-10', label: '4–10', test: (n) => n >= 4 && n <= 10 },
-		{ key: '11-30', label: '11–30', test: (n) => n >= 11 && n <= 30 },
+		{ key: '4-10', label: '4–10 countries', test: (n) => n >= 4 && n <= 10 },
+		{ key: '11-30', label: '11–30 countries', test: (n) => n >= 11 && n <= 30 },
 		{ key: '31+', label: '31+ countries', test: (n) => n >= 31 }
 	];
 	const bucketOf = (n) => buckets.find((b) => b.test(n)).key;
@@ -145,6 +145,15 @@
 		for (let k = n; k > 0; k--) d += ` Q ${w * k - w / 2} 70 ${w * (k - 1)} 34`;
 		return d + ' Z';
 	})();
+	// Legend: sample seats along the trailer-views scale (log, same as the glow).
+	const rampViews = [2e5, 1e6, 4e6, 15e6, 6e7];
+	const CHAIR_PATHS = [
+		'M -4.2 -5 Q -4.2 -6.2 -3 -6.2 L 3 -6.2 Q 4.2 -6.2 4.2 -5 L 4.2 1 L -4.2 1 Z',
+		'M -4.8 0.4 h 9.6 v 3.6 h -9.6 Z',
+		'M -6 -1.8 h 1.7 v 6 h -1.7 Z',
+		'M 4.3 -1.8 h 1.7 v 6 h -1.7 Z'
+	];
+
 	const footlights = d3.range(26).map((k) => 300 + (k * 800) / 25);
 </script>
 
@@ -176,6 +185,14 @@
 				<stop offset="0.75" stop-color={RED} />
 				<stop offset="1" stop-color="#9e1428" />
 			</linearGradient>
+			<radialGradient id="exit-halo" r="0.5">
+				<stop offset="0" stop-color="#3ddc84" stop-opacity="0.35" />
+				<stop offset="1" stop-color="#3ddc84" stop-opacity="0" />
+			</radialGradient>
+			<filter id="exit-glow" x="-30%" y="-60%" width="160%" height="220%">
+				<feGaussianBlur stdDeviation="1.6" result="b" />
+				<feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+			</filter>
 			<radialGradient id="sconce" r="0.5">
 				<stop offset="0" stop-color="#fff6d0" />
 				<stop offset="1" stop-color="#ffd23f" stop-opacity="0" />
@@ -220,16 +237,18 @@
 
 		{#each rowLabels as l (l.label)}
 			<g transform="translate({l.x},{l.y})" class="row-label">
-				<rect x="-66" y="-12" width="132" height="24" rx="11" fill="#fff" stroke="#1d1a17" stroke-width="1.5" />
+				<rect x="-70" y="-12" width="140" height="24" rx="11" fill="#fff" stroke="#1d1a17" stroke-width="1.5" />
 				<text text-anchor="middle" dy="5">{l.label}</text>
 			</g>
 		{/each}
 
-		<!-- exit signs -->
+		<!-- exit signs: lit boxes mounted on the wall, not buttons -->
 		{#each [190, W - 190] as ex (ex)}
-			<g transform="translate({ex - 34},{110})">
-				<rect width="68" height="26" rx="3" fill="#1d7a46" />
-				<text x="34" y="18" text-anchor="middle" class="exit">EXIT</text>
+			<g transform="translate({ex},{122})" aria-hidden="true">
+				<ellipse cx="0" cy="2" rx="62" ry="30" fill="url(#exit-halo)" />
+				<rect x="-3" y="-30" width="6" height="16" fill="#3a3530" />
+				<rect x="-38" y="-16" width="76" height="30" fill="#1d1a17" stroke="#3a3530" stroke-width="3" />
+				<text x="0" y="7" text-anchor="middle" class="exit" filter="url(#exit-glow)">EXIT</text>
 			</g>
 		{/each}
 
@@ -253,8 +272,6 @@
 		<rect x="0" y="0" width={W} height="10" fill="#e8a200" />
 	</svg>
 
-	<label class="filter"><input type="checkbox" bind:checked={localOnly} /> Local films only</label>
-
 	{#if hovered}
 		<div class="tooltip" style="left:{tip.x}px; top:{tip.y}px">
 			<strong class="film">{hovered.f.title}</strong>
@@ -266,10 +283,51 @@
 		</div>
 	{/if}
 
-	<figcaption>
-		<strong>2,676 films, one seat each.</strong> Front rows: hits in one country. Back rows: hits everywhere. The more lit a seat,
-		the more YouTube trailer views: <span class="g">gold</span> = global film, <span class="b">blue</span> = local film, dashed =
-		no trailer found.
+	{#snippet chair(fill, dashed = false)}
+		<svg class="swatch" viewBox="-7 -7 14 12" aria-hidden="true">
+			{#each CHAIR_PATHS as d (d)}
+				<path
+					{d}
+					fill={dashed ? '#f4ede1' : fill}
+					stroke={dashed ? NONE : 'rgb(29 26 23 / 0.45)'}
+					stroke-width="0.6"
+					stroke-dasharray={dashed ? '1.5 1' : null}
+				/>
+			{/each}
+		</svg>
+	{/snippet}
+
+	<figcaption class="legend">
+		<div class="key">
+			<span class="key-title">Each seat</span>
+			<span class="item">{@render chair(glowColor(4e6, false))} <span>= one film <small>(2,676 in all)</small></span></span>
+		</div>
+		<div class="key">
+			<span class="key-title">Rows</span>
+			<span class="item"><span>Front: Top 10 in <b>1</b> country → back: <b>31+</b> countries</span></span>
+		</div>
+		<div class="key">
+			<span class="key-title">Brightness = YouTube trailer views</span>
+			<div class="ramps">
+				<span class="ramp-name">Global film</span>
+				<span class="ramp">{#each rampViews as v (v)}{@render chair(glowColor(v, false))}{/each}</span>
+				<span class="ramp-name">Local film</span>
+				<span class="ramp">{#each rampViews as v (v)}{@render chair(glowColor(v, true))}{/each}</span>
+				<span></span>
+				<span class="ramp-ends"><span>≤200K</span><span>60M+</span></span>
+			</div>
+		</div>
+		<div class="key">
+			<span class="key-title">Try it</span>
+			<button type="button" class="switch" role="switch" aria-checked={localOnly} onclick={() => (localOnly = !localOnly)}>
+				<span class="track" aria-hidden="true"><span class="knob"></span></span>
+				Local films only
+			</button>
+		</div>
+		<div class="key">
+			<span class="key-title">No trailer</span>
+			<span class="item">{@render chair(null, true)} <span>dashed = none found</span></span>
+		</div>
 	</figcaption>
 </figure>
 
@@ -284,23 +342,63 @@
 	svg {
 		width: 100%;
 		height: auto;
-		max-height: 88vh;
+		max-height: 76vh;
 		display: block;
 		touch-action: none;
 	}
 	use {
 		transition: opacity 0.5s;
 	}
-	.filter {
-		position: absolute;
-		top: 5.5rem;
-		right: 12%;
-		padding: 0.4rem 0.95rem;
+	.switch {
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+		padding: 0.25rem 0.8rem 0.25rem 0.3rem;
 		border: 2px solid #1d1a17;
 		border-radius: 999px;
 		background: #fff;
+		box-shadow: 3px 3px 0 #1d1a17;
+		font: inherit;
 		font-weight: 700;
+		color: #1d1a17;
 		cursor: pointer;
+		transition: transform 0.1s, box-shadow 0.1s;
+	}
+	.switch:hover {
+		background: #fff6d0;
+	}
+	.switch:active {
+		transform: translate(2px, 2px);
+		box-shadow: 1px 1px 0 #1d1a17;
+	}
+	.switch:focus-visible {
+		outline: 3px solid #1f6fd1;
+		outline-offset: 2px;
+	}
+	.track {
+		position: relative;
+		width: 2.4rem;
+		height: 1.3rem;
+		border-radius: 999px;
+		background: #d9d0c2;
+		transition: background 0.2s;
+	}
+	.knob {
+		position: absolute;
+		top: 0.15rem;
+		left: 0.15rem;
+		width: 1rem;
+		height: 1rem;
+		border-radius: 50%;
+		background: #fff;
+		border: 1.5px solid #1d1a17;
+		transition: transform 0.2s;
+	}
+	.switch[aria-checked='true'] .track {
+		background: #1f6fd1;
+	}
+	.switch[aria-checked='true'] .knob {
+		transform: translateX(1.1rem);
 	}
 	.stage {
 		font-family: 'Bungee', system-ui, sans-serif;
@@ -310,8 +408,9 @@
 	}
 	.exit {
 		font-family: 'Bungee', system-ui, sans-serif;
-		font-size: 14px;
-		fill: #fff;
+		font-size: 17px;
+		letter-spacing: 0.08em;
+		fill: #5dff9e;
 	}
 	.row-label text {
 		font-size: 13px;
@@ -340,19 +439,68 @@
 		font-weight: 700;
 		font-variant-numeric: tabular-nums;
 	}
-	figcaption {
-		margin: 0.25rem auto 0;
-		max-width: 60rem;
-		text-align: center;
+	/* Legend card under the stage: sample seats, so the key looks like the chart. */
+	.legend {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		align-items: flex-start;
+		gap: 0.6rem 2.2rem;
+		width: fit-content;
+		max-width: 100%;
+		margin: 0.6rem auto 0;
+		padding: 0.7rem 1.4rem;
+		background: #fff;
+		border: 2px solid #1d1a17;
+		border-radius: 10px;
+		box-shadow: 4px 4px 0 rgb(29 26 23 / 0.15);
 		font-size: 0.85rem;
+		color: #1d1a17;
+	}
+	.key {
+		display: grid;
+		gap: 0.3rem;
+	}
+	.key-title {
+		font-family: 'Bungee', system-ui, sans-serif;
+		font-size: 0.72rem;
+		letter-spacing: 0.04em;
 		color: #5a524a;
 	}
-	.g {
-		color: #8a5f00;
-		font-weight: 700;
+	.item {
+		display: flex;
+		align-items: center;
+		gap: 0.35rem;
 	}
-	.b {
-		color: #1f6fd1;
+	.item small {
+		color: #5a524a;
+	}
+	.swatch {
+		width: 1.25rem;
+		height: 1.1rem;
+		flex: none;
+	}
+	.ramps {
+		display: grid;
+		grid-template-columns: auto auto;
+		justify-content: start;
+		align-items: center;
+		column-gap: 0.4rem;
+		row-gap: 0.1rem;
+	}
+	.ramp {
+		display: flex;
+		align-items: center;
+		gap: 0.1rem;
+	}
+	.ramp-name {
 		font-weight: 700;
+		white-space: nowrap;
+	}
+	.ramp-ends {
+		display: flex;
+		justify-content: space-between;
+		font-size: 0.72rem;
+		color: #5a524a;
 	}
 </style>
