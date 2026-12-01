@@ -25,6 +25,7 @@
 		'Title Holder',
 		'Lesson in Murder'
 	];
+	const TICKET_PAPER = ['#ffd23f', '#ffb3c1', '#9fd3ff', '#b8e986', '#ffc58a', '#d9c2ff'];
 	const watchlist = $derived(WATCHLIST.map((t) => films.find((f) => f.title === t)).filter(Boolean));
 
 	const n = (v) => (v === '' ? null : +v);
@@ -214,15 +215,21 @@
 		</ol>
 
 		<section class="watchlist" aria-labelledby="watchlist-title">
-			<h3 id="watchlist-title">Start here: six hidden hits</h3>
-			<p>Each was a Top 10 hit in only one country, where people kept watching it for weeks. Look them up.</p>
+			<p class="wl-kicker">Your next movie night</p>
+			<h3 id="watchlist-title"><span>Six hidden hits to look up</span></h3>
+			<p class="wl-dek">Each was a Top 10 hit in just one country, where people kept watching it for weeks.</p>
 			<ul>
-				{#each watchlist as f (f.title)}
-					<li class="ticket">
-						<span class="t-country">{f.home}</span>
-						<span class="t-title">{f.title}</span>
-						<span class="t-weeks"><b>{f.weeks} weeks</b> in the Top 10</span>
-						<span class="t-views">{f.views ? `Trailer: ${formatViews(f.views)}` : 'No trailer online'}</span>
+				{#each watchlist as f, i (f.title)}
+					<li class="ticket" style="--paper:{TICKET_PAPER[i % TICKET_PAPER.length]}; --tilt:{[-2, 1.5, -1, 2, -1.5, 1][i % 6]}deg">
+						<div class="t-main">
+							<span class="t-admit">Admit one · {f.home}</span>
+							<span class="t-title">{f.title}</span>
+							<span class="t-views">{f.views ? `Trailer: ${formatViews(f.views)}` : 'No trailer online'}</span>
+						</div>
+						<div class="t-stub" aria-label="{f.weeks} weeks in the Top 10">
+							<span class="t-num">{f.weeks}</span>
+							<span class="t-unit">weeks in<br />the Top 10</span>
+						</div>
 					</li>
 				{/each}
 			</ul>
@@ -469,21 +476,36 @@
 		font-size: 0.95rem;
 		font-style: italic;
 	}
-	/* Closing watchlist: ticket stubs, so the takeaway becomes something to do. */
+	/* Closing watchlist: a fan of real cinema tickets, each with a tear-off stub. */
 	.watchlist {
-		width: min(64rem, 100%);
-		margin: 5rem 0 2rem;
+		width: min(68rem, 100%);
+		margin: 6rem 0 3rem;
 	}
-	.watchlist h3 {
-		margin: 0 0 0.4rem;
-		font-family: 'Bungee', system-ui, sans-serif;
-		font-size: clamp(1.4rem, 3vw, 2.1rem);
-		font-weight: 400;
+	.wl-kicker {
+		margin: 0 0 0.6rem;
+		font-family: 'Walter Turncoat', cursive;
+		font-size: 1.2rem;
 		color: #1f6fd1;
 	}
-	.watchlist > p {
-		margin: 0 auto 2rem;
-		max-width: 40rem;
+	.watchlist h3 {
+		margin: 0;
+	}
+	.watchlist h3 span {
+		display: inline-block;
+		padding: 0.55rem 1.6rem 0.45rem;
+		background: #1d1a17;
+		border: 4px solid #d7263d;
+		border-radius: 8px;
+		box-shadow: 0 0 0 4px #1d1a17;
+		font-family: 'Bungee', system-ui, sans-serif;
+		font-weight: 400;
+		font-size: clamp(1.3rem, 2.8vw, 2rem);
+		color: #ffd23f;
+		letter-spacing: 0.03em;
+	}
+	.wl-dek {
+		margin: 1.2rem auto 2.75rem;
+		max-width: 36rem;
 		font-size: 1.1rem;
 	}
 	.watchlist ul {
@@ -491,52 +513,81 @@
 		margin: 0;
 		padding: 0;
 		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
-		gap: 1.25rem;
+		grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
+		gap: 2rem 1.75rem;
 		text-align: left;
 	}
 	.ticket {
-		position: relative;
+		--notch: 0.75rem;
 		display: grid;
-		gap: 0.25rem;
-		padding: 1rem 1.25rem 1rem 1.6rem;
-		background: #fff;
-		border: 2px solid #1d1a17;
-		border-left: 10px solid #1f6fd1;
-		border-radius: 6px;
-		box-shadow: 5px 5px 0 rgb(29 26 23 / 0.15);
+		grid-template-columns: 1fr 5.5rem;
+		min-height: 8.5rem;
+		background: var(--paper);
+		color: #1d1a17;
+		transform: rotate(var(--tilt));
+		filter: drop-shadow(5px 6px 0 rgb(29 26 23 / 0.2));
+		transition: transform 0.2s;
+		/* half-circle notches where the stub tears off */
+		-webkit-mask: radial-gradient(circle var(--notch) at calc(100% - 5.5rem) 0, #0000 98%, #000) top / 100% 51% no-repeat,
+			radial-gradient(circle var(--notch) at calc(100% - 5.5rem) 100%, #0000 98%, #000) bottom / 100% 51% no-repeat;
+		mask: radial-gradient(circle var(--notch) at calc(100% - 5.5rem) 0, #0000 98%, #000) top / 100% 51% no-repeat,
+			radial-gradient(circle var(--notch) at calc(100% - 5.5rem) 100%, #0000 98%, #000) bottom / 100% 51% no-repeat;
 	}
-	/* the torn-off notch of a ticket stub */
-	.ticket::after {
-		content: '';
-		position: absolute;
-		right: -2px;
-		top: 50%;
-		width: 1.1rem;
-		height: 1.6rem;
-		transform: translateY(-50%);
-		background: #fbf3e4;
-		border: 2px solid #1d1a17;
-		border-right: none;
-		border-radius: 1rem 0 0 1rem;
+	.ticket:hover {
+		transform: rotate(0deg) scale(1.03);
 	}
-	.t-country {
-		font-family: 'Walter Turncoat', cursive;
-		color: #1f6fd1;
-		font-size: 0.95rem;
+	.t-main {
+		display: flex;
+		flex-direction: column;
+		gap: 0.35rem;
+		padding: 0.95rem 1rem 0.9rem 1.15rem;
+		/* a printed inner border, like a real ticket */
+		background:
+			linear-gradient(#1d1a17, #1d1a17) 0.5rem 0.5rem / calc(100% - 1rem) 1.5px no-repeat,
+			linear-gradient(#1d1a17, #1d1a17) 0.5rem calc(100% - 0.5rem) / calc(100% - 1rem) 1.5px no-repeat;
+	}
+	.t-admit {
+		font-family: 'Bungee', system-ui, sans-serif;
+		font-size: 0.7rem;
+		letter-spacing: 0.12em;
+		text-transform: uppercase;
+		opacity: 0.75;
 	}
 	.t-title {
+		flex: 1;
 		font-family: 'Bungee', system-ui, sans-serif;
-		font-size: 1.15rem;
-		line-height: 1.15;
-		padding-right: 1rem;
-	}
-	.t-weeks {
-		font-size: 0.95rem;
+		font-size: 1.2rem;
+		line-height: 1.1;
 	}
 	.t-views {
 		font-size: 0.85rem;
-		color: #5a524a;
+		font-weight: 700;
+	}
+	.t-stub {
+		display: grid;
+		place-content: center;
+		justify-items: center;
+		gap: 0.2rem;
+		border-left: 3px dashed rgb(29 26 23 / 0.55);
+		background: rgb(255 255 255 / 0.35);
+		text-align: center;
+	}
+	.t-num {
+		font-family: 'Bungee', system-ui, sans-serif;
+		font-size: 2.4rem;
+		line-height: 1;
+	}
+	.t-unit {
+		font-size: 0.68rem;
+		font-weight: 700;
+		line-height: 1.2;
+		text-transform: uppercase;
+		letter-spacing: 0.04em;
+	}
+	@media (prefers-reduced-motion: reduce) {
+		.ticket {
+			transition: none;
+		}
 	}
 	/* Quiet on purpose: the credits are reference, not part of the show. */
 	.credits {
