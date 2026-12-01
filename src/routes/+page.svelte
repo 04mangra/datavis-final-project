@@ -116,12 +116,13 @@
 
 	// Chart 2 steps.
 	const theaterSteps = [
-		`<p>Maybe we picked dim examples. So here is <strong>every film</strong> that made a Netflix Top 10 in 2023: <span class="num">2,676</span> seats, one per film, seen from the stage.</p>
-		 <p>Front rows: films that were a hit in only one country. Back rows: films that were a hit almost everywhere. A seat glows by its trailer views.</p>`,
-		`<p>The front rows are the biggest group: <span class="num">1,119</span> films were a Top 10 hit in just <strong>one</strong> country.</p>
-		 <p>They're mostly dark. Their median trailer has <span class="num">0.9M</span> views, and <span class="num">36%</span> have no trailer we could find.</p>`,
-		`<p>The back of the house blazes. Films that charted in <span class="num">11–30</span> countries have a median of <span class="num">4.7M</span> trailer views, about <span class="num">5×</span> more.</p>
-		 <p>The more countries a film reaches, the more buzz its trailer gets online, mostly. Try <em>Local films only</em> to see where the local hits sit.</p>`
+		`<p>Three films could be a coincidence. So here is <strong>every film</strong> that made a Netflix Top 10 in 2023: <span class="num">2,676</span> seats, one per film.</p>
+		 <p>Front rows: a hit in just one country. Back rows: a hit in 31 or more. <strong>The darker the seat, the more YouTube views its trailer has.</strong> An empty seat means no trailer at all.</p>`,
+		`<p>The front rows are the biggest group: <span class="num">1,119</span> films were a Top 10 hit in only one country.</p>
+		 <p>Their trailers have a median of <span class="num">0.9M</span> views, and <span class="num">36%</span> have no trailer at all.</p>`,
+		`<p>Move back and the empty seats thin out: <span class="num">36%</span> of the front rows have no trailer, then <span class="num">29%</span>, <span class="num">24%</span>, <span class="num">19%</span>, and just <span class="num">10%</span> at the back.</p>`,
+		`<p>Buzz climbs with reach. Films that charted in <span class="num">11–30</span> countries have a median of <span class="num">4.7M</span> trailer views, about <span class="num">5×</span> the front rows.</p>
+		 <p>At the very back (<span class="num">31+</span> countries) it levels off at <span class="num">3.6M</span>.</p>`
 	];
 </script>
 
@@ -241,15 +242,17 @@
 		</section>
 	{/if}
 
-	<!-- Step 4: Climax (evidence). Chart 2. -->
-	<h2 class="section-title" id="theater">It's not just a few films</h2>
-	{#if films.length}
-		<Scrolly id="theater" steps={theaterSteps} lane={false}>
-			{#snippet graphic(step)}
-				<Theater {films} focus={step === 1 ? 'front' : step === 2 ? 'back' : 'none'} />
-			{/snippet}
-		</Scrolly>
-	{/if}
+	<!-- Step 4: Climax (evidence). Chart 2, on the same red carpet as the map. -->
+	<div class="carpet">
+		<h2 class="section-title gold" id="theater">It's not just a few films</h2>
+		{#if films.length}
+			<Scrolly id="theater" steps={theaterSteps} lane={false}>
+				{#snippet graphic(step)}
+					<Theater {films} focus={['none', 'front', 'empty', 'back'][step]} />
+				{/snippet}
+			</Scrolly>
+		{/if}
+	</div>
 
 	<!-- Step 5a: Falling action. Where does this happen? -->
 	<section class="panel wide" id="posters">
@@ -624,7 +627,7 @@
 		}
 	}
 	/* A little more line spacing so the underline has room under its line. */
-	#map.section-title {
+	.section-title.gold {
 		line-height: 1.25;
 	}
 	.section-title {

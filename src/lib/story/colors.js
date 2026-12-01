@@ -52,6 +52,14 @@ export function weeksRed(weeks) {
 	return weeks > 0 ? SEQ_REDS[d3.bisectRight(WEEK_BREAKS, weeks)] : null;
 }
 
+// The theater: trailer views in six classes, evenly spaced on a log scale. More views = darker.
+export const VIEW_BREAKS = [6e5, 2e6, 6e6, 2e7, 6e7];
+export const VIEW_LABELS = ['under 0.6M', '0.6–2M', '2–6M', '6–20M', '20–60M', '60M+'];
+
+export function viewsRed(views) {
+	return views > 0 ? SEQ_REDS[d3.bisectRight(VIEW_BREAKS, views)] : null;
+}
+
 export function shareRed(n) {
 	return n > 0 ? SEQ_REDS[d3.bisectRight(SHARE_BREAKS, n)] : null;
 }

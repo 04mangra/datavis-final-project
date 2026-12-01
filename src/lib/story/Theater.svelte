@@ -1,13 +1,17 @@
 <script>
 	// Chart 2: the theater, seen from the stage. Each seat is one film from any country's
 	// 2023 Top 10. Front rows = films that charted in 1 country, back rows = 31+ countries.
-	// A seat is lit by its trailer views; a dashed seat means no trailer was found.
-	// Curtains, footlights, aisles, sconces and exit signs are decoration only.
+	// A seat's red shade is its trailer views (darker = more); an empty, outline-only seat
+	// means no trailer was found.
+	// Frame, curtains, footlights, aisles and sconces are decoration only, styled like the
+	// map's marquee: dark red and gold around a cream floor.
 	import * as d3 from 'd3';
-	import { glowColor, formatViews, NONE, RED, INK } from './colors.js';
+	import { viewsRed, formatViews, INK, SEQ_REDS, VIEW_LABELS } from './colors.js';
 
-	/** @type {{ films: any[], focus?: 'none'|'front'|'back', localOnly?: boolean }} */
-	let { films, focus = 'none', localOnly = $bindable(false) } = $props();
+	/** @type {{ films: any[], focus?: 'none'|'front'|'empty'|'back' }} */
+	let { films, focus = 'none' } = $props();
+
+	const EMPTY_STROKE = '#221f1f'; // outline of an empty seat (no trailer)
 
 	const W = 1400;
 	const H = 860;
@@ -114,7 +118,7 @@
 	const delaunay = $derived(d3.Delaunay.from(seats, (s) => s.x, (s) => s.y));
 
 	function active(s) {
-		if (localOnly && !s.f.is_local) return false;
+		if (focus === 'empty') return !(s.f.views > 0);
 		if (focus === 'front') return s.bucket === '1';
 		if (focus === 'back') return s.bucket === '11-30' || s.bucket === '31+';
 		return true;
@@ -145,8 +149,6 @@
 		for (let k = n; k > 0; k--) d += ` Q ${w * k - w / 2} 70 ${w * (k - 1)} 34`;
 		return d + ' Z';
 	})();
-	// Legend: sample seats along the trailer-views scale (log, same as the glow).
-	const rampViews = [2e5, 1e6, 4e6, 15e6, 6e7];
 	const CHAIR_PATHS = [
 		'M -4.2 -5 Q -4.2 -6.2 -3 -6.2 L 3 -6.2 Q 4.2 -6.2 4.2 -5 L 4.2 1 L -4.2 1 Z',
 		'M -4.8 0.4 h 9.6 v 3.6 h -9.6 Z',
@@ -162,7 +164,7 @@
 		bind:this={svg}
 		viewBox="0 0 {W} {H}"
 		role="img"
-		aria-label="A theater seen from the stage. Each seat is a film; front rows are films popular in one country, back rows films popular in 31 or more countries. Seats are lit by trailer views."
+		aria-label="A theater seen from the stage. Each seat is a film; front rows are films popular in one country, back rows films popular in 31 or more countries. Darker seats have more trailer views; empty seats have no trailer."
 		onpointermove={onMove}
 		onpointerleave={() => (hovered = null)}
 	>
@@ -174,33 +176,27 @@
 				<rect x="-6" y="-1.8" width="1.7" height="6" rx="0.8" />
 				<rect x="4.3" y="-1.8" width="1.7" height="6" rx="0.8" />
 			</symbol>
-			<filter id="seat-glow" x="-20%" y="-20%" width="140%" height="140%">
-				<feGaussianBlur stdDeviation="2" result="b" />
-				<feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
-			</filter>
+			<!-- curtain folds in the marquee's reds -->
 			<linearGradient id="drape" x1="0" x2="1">
-				<stop offset="0" stop-color="#9e1428" />
-				<stop offset="0.25" stop-color={RED} />
-				<stop offset="0.5" stop-color="#9e1428" />
-				<stop offset="0.75" stop-color={RED} />
-				<stop offset="1" stop-color="#9e1428" />
+				<stop offset="0" stop-color="#7c0206" />
+				<stop offset="0.25" stop-color="#c8262e" />
+				<stop offset="0.5" stop-color="#8c1018" />
+				<stop offset="0.75" stop-color="#c8262e" />
+				<stop offset="1" stop-color="#7c0206" />
 			</linearGradient>
-			<radialGradient id="exit-halo" r="0.5">
-				<stop offset="0" stop-color="#3ddc84" stop-opacity="0.35" />
-				<stop offset="1" stop-color="#3ddc84" stop-opacity="0" />
-			</radialGradient>
-			<filter id="exit-glow" x="-30%" y="-60%" width="160%" height="220%">
-				<feGaussianBlur stdDeviation="1.6" result="b" />
-				<feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
-			</filter>
+			<clipPath id="proscenium"><rect x="0" y="0" width={W} height={H} rx="16" /></clipPath>
 			<radialGradient id="sconce" r="0.5">
 				<stop offset="0" stop-color="#fff6d0" />
 				<stop offset="1" stop-color="#f6d77a" stop-opacity="0" />
 			</radialGradient>
 		</defs>
 
+		<g clip-path="url(#proscenium)">
+		<!-- cream floor, so the red seats read clearly on the carpet -->
+		<rect x="0" y="0" width={W} height={H} fill="#fbf3e4" />
 		<!-- back wall of the auditorium, with sconces -->
-		<path d={arc(rMax + 37, wallA0, wallA1)} fill="none" stroke="#7a1c2b" stroke-width="46" />
+		<path d={arc(rMax + 37, wallA0, wallA1)} fill="none" stroke="#5c0008" stroke-width="46" />
+		<path d={arc(rMax + 14, wallA0, wallA1)} fill="none" stroke="#f6d77a" stroke-width="1.5" />
 		{#each sconces as a, k (k)}
 			<circle cx={CX + (rMax + 37) * Math.cos(a)} cy={CY + (rMax + 37) * Math.sin(a)} r="14" fill="url(#sconce)" />
 			<circle cx={CX + (rMax + 37) * Math.cos(a)} cy={CY + (rMax + 37) * Math.sin(a)} r="3.5" fill="#f6d77a" />
@@ -208,13 +204,13 @@
 
 		<!-- aisle carpets -->
 		{#each aisles as d, k (k)}
-			<path {d} fill="#b8333f" opacity="0.35" />
+			<path {d} fill="#221f1f" opacity="0.07" />
 		{/each}
 
 		<!-- the seats -->
-		<g filter="url(#seat-glow)">
+		<g>
 			{#each seats as s (s.f.title)}
-				{@const fill = glowColor(s.f.views, s.f.is_local)}
+				{@const fill = viewsRed(s.f.views)}
 				<use
 					href="#chair"
 					x={-SEAT / 2}
@@ -222,10 +218,9 @@
 					width={SEAT}
 					height={SEAT}
 					transform="translate({s.x},{s.y}) rotate({s.rot})"
-					fill={fill === 'none' ? '#f4ede1' : fill}
-					stroke={fill === 'none' ? NONE : 'rgb(34 31 31 / 0.4)'}
-					stroke-width="0.6"
-					stroke-dasharray={fill === 'none' ? '1.5 1' : null}
+					fill={fill ?? 'none'}
+					stroke={fill ? 'rgb(34 31 31 / 0.35)' : EMPTY_STROKE}
+					stroke-width={fill ? 0.5 : 0.9}
 					opacity={active(s) ? 1 : 0.1}
 				/>
 			{/each}
@@ -237,39 +232,36 @@
 
 		{#each rowLabels as l (l.label)}
 			<g transform="translate({l.x},{l.y})" class="row-label">
-				<rect x="-70" y="-12" width="140" height="24" rx="11" fill="#fff" stroke="#221f1f" stroke-width="1.5" />
+				<rect x="-66" y="-11" width="132" height="22" rx="11" fill="#fbf3e4" stroke="#221f1f" stroke-width="1.2" />
 				<text text-anchor="middle" dy="5">{l.label}</text>
 			</g>
 		{/each}
 
-		<!-- exit signs: lit boxes mounted on the wall, not buttons -->
-		{#each [190, W - 190] as ex (ex)}
-			<g transform="translate({ex},{122})" aria-hidden="true">
-				<ellipse cx="0" cy="2" rx="62" ry="30" fill="url(#exit-halo)" />
-				<rect x="-3" y="-30" width="6" height="16" fill="#3a3530" />
-				<rect x="-38" y="-16" width="76" height="30" fill="#221f1f" stroke="#3a3530" stroke-width="3" />
-				<text x="0" y="7" text-anchor="middle" class="exit" filter="url(#exit-glow)">EXIT</text>
-			</g>
-		{/each}
-
 		<!-- the stage you're standing on, with footlights -->
-		<path d="M 260 {H} L 300 {CY + 18} Q {CX} {CY - 30} {W - 300} {CY + 18} L {W - 260} {H} Z" fill="#5b3a26" />
-		<path d="M 300 {CY + 18} Q {CX} {CY - 30} {W - 300} {CY + 18}" fill="none" stroke="#e8a200" stroke-width="4" />
+		<path d="M 260 {H} L 300 {CY + 18} Q {CX} {CY - 30} {W - 300} {CY + 18} L {W - 260} {H} Z" fill="#221f1f" />
+		<path d="M 300 {CY + 18} Q {CX} {CY - 30} {W - 300} {CY + 18}" fill="none" stroke="#f6d77a" stroke-width="2.5" />
 		{#each footlights as fx, k (k)}
 			{@const fy = CY + 18 - 48 * (1 - ((fx - CX) / (CX - 300)) ** 2) * 0.5}
 			<circle cx={fx} cy={fy + 8} r="4" fill="#f6d77a" />
 			<circle cx={fx} cy={fy + 8} r="10" fill="url(#sconce)" />
 		{/each}
-		<text x={CX} y={H - 30} text-anchor="middle" class="stage">YOU ARE HERE · ON STAGE</text>
 
 		<!-- stage curtains framing the view, tied back at the sides -->
 		<path d="M 0 0 L 150 0 Q 120 380 70 520 Q 150 700 210 {H} L 0 {H} Z" fill="url(#drape)" />
 		<path d="M {W} 0 L {W - 150} 0 Q {W - 120} 380 {W - 70} 520 Q {W - 150} 700 {W - 210} {H} L {W} {H} Z" fill="url(#drape)" />
+		<!-- gold edge on each curtain, gold tie-backs, valance and rod -->
+		<path d="M 150 0 Q 120 380 70 520 Q 150 700 210 {H}" fill="none" stroke="#f6d77a" stroke-width="1.5" opacity="0.8" />
+		<path d="M {W - 150} 0 Q {W - 120} 380 {W - 70} 520 Q {W - 150} 700 {W - 210} {H}" fill="none" stroke="#f6d77a" stroke-width="1.5" opacity="0.8" />
 		{#each [70, W - 70] as tx (tx)}
-			<rect x={tx - 16} y="512" width="32" height="14" rx="6" fill="#e8a200" />
+			<rect x={tx - 16} y="512" width="32" height="12" rx="6" fill="#f6d77a" stroke="#7c0206" stroke-width="1" />
 		{/each}
 		<path d={valance} fill="url(#drape)" />
-		<rect x="0" y="0" width={W} height="10" fill="#e8a200" />
+		<path d={valance} fill="none" stroke="#f6d77a" stroke-width="1.2" opacity="0.8" />
+		<rect x="0" y="0" width={W} height="9" fill="#f6d77a" />
+		</g>
+		<!-- proscenium frame: dark red edge with a gold pinstripe, like the marquee -->
+		<rect x="1.5" y="1.5" width={W - 3} height={H - 3} rx="15" fill="none" stroke="#5c0008" stroke-width="3" />
+		<rect x="6" y="6" width={W - 12} height={H - 12} rx="11" fill="none" stroke="#f6d77a" stroke-width="1.2" opacity="0.85" />
 	</svg>
 
 	{#if hovered}
@@ -277,21 +269,19 @@
 			<strong class="film">{hovered.f.title}</strong>
 			<span>
 				{hovered.f.n_countries === 1 ? `Top 10 only in ${hovered.f.home}` : `Top 10 in ${hovered.f.n_countries} countries`}
-				· {hovered.f.is_local ? 'local film' : 'global film'}
 			</span>
 			<span class="views">Trailer: {formatViews(hovered.f.views)}</span>
 		</div>
 	{/if}
 
-	{#snippet chair(fill, dashed = false)}
+	{#snippet chair(fill)}
 		<svg class="swatch" viewBox="-7 -7 14 12" aria-hidden="true">
 			{#each CHAIR_PATHS as d (d)}
 				<path
 					{d}
-					fill={dashed ? '#f4ede1' : fill}
-					stroke={dashed ? NONE : 'rgb(34 31 31 / 0.45)'}
-					stroke-width="0.6"
-					stroke-dasharray={dashed ? '1.5 1' : null}
+					fill={fill ?? 'none'}
+					stroke={fill ? 'rgb(34 31 31 / 0.45)' : EMPTY_STROKE}
+					stroke-width={fill ? 0.6 : 0.9}
 				/>
 			{/each}
 		</svg>
@@ -300,33 +290,23 @@
 	<figcaption class="legend">
 		<div class="key">
 			<span class="key-title">Each seat</span>
-			<span class="item">{@render chair(glowColor(4e6, false))} <span>= one film <small>(2,676 in all)</small></span></span>
+			<span class="item">{@render chair(SEQ_REDS[3])} <span>= one film <small>(2,676 in all)</small></span></span>
 		</div>
 		<div class="key">
 			<span class="key-title">Rows</span>
 			<span class="item"><span>Front: Top 10 in <b>1</b> country → back: <b>31+</b> countries</span></span>
 		</div>
 		<div class="key">
-			<span class="key-title">Brightness = YouTube trailer views</span>
-			<div class="ramps">
-				<span class="ramp-name">Global film</span>
-				<span class="ramp">{#each rampViews as v (v)}{@render chair(glowColor(v, false))}{/each}</span>
-				<span class="ramp-name">Local film</span>
-				<span class="ramp">{#each rampViews as v (v)}{@render chair(glowColor(v, true))}{/each}</span>
-				<span></span>
-				<span class="ramp-ends"><span>≤200K</span><span>60M+</span></span>
-			</div>
+			<span class="key-title">YouTube trailer views</span>
+			<span class="ramp">
+				{#each SEQ_REDS as col, k (col)}
+					<span class="ramp-step">{@render chair(col)}<small>{VIEW_LABELS[k]}</small></span>
+				{/each}
+			</span>
 		</div>
 		<div class="key">
-			<span class="key-title">Try it</span>
-			<button type="button" class="switch" role="switch" aria-checked={localOnly} onclick={() => (localOnly = !localOnly)}>
-				<span class="track" aria-hidden="true"><span class="knob"></span></span>
-				Local films only
-			</button>
-		</div>
-		<div class="key">
-			<span class="key-title">No trailer</span>
-			<span class="item">{@render chair(null, true)} <span>dashed = none found</span></span>
+			<span class="key-title">Empty seat</span>
+			<span class="item">{@render chair(null)} <span>= no trailer found</span></span>
 		</div>
 	</figcaption>
 </figure>
@@ -348,69 +328,6 @@
 	}
 	use {
 		transition: opacity 0.5s;
-	}
-	.switch {
-		display: flex;
-		align-items: center;
-		gap: 0.5rem;
-		padding: 0.25rem 0.8rem 0.25rem 0.3rem;
-		border: 2px solid #221f1f;
-		border-radius: 999px;
-		background: #fff;
-		box-shadow: 3px 3px 0 #221f1f;
-		font: inherit;
-		font-weight: 700;
-		color: #221f1f;
-		cursor: pointer;
-		transition: transform 0.1s, box-shadow 0.1s;
-	}
-	.switch:hover {
-		background: #fff6d0;
-	}
-	.switch:active {
-		transform: translate(2px, 2px);
-		box-shadow: 1px 1px 0 #221f1f;
-	}
-	.switch:focus-visible {
-		outline: 3px solid #1f6fd1;
-		outline-offset: 2px;
-	}
-	.track {
-		position: relative;
-		width: 2.4rem;
-		height: 1.3rem;
-		border-radius: 999px;
-		background: #d9d0c2;
-		transition: background 0.2s;
-	}
-	.knob {
-		position: absolute;
-		top: 0.15rem;
-		left: 0.15rem;
-		width: 1rem;
-		height: 1rem;
-		border-radius: 50%;
-		background: #fff;
-		border: 1.5px solid #221f1f;
-		transition: transform 0.2s;
-	}
-	.switch[aria-checked='true'] .track {
-		background: #1f6fd1;
-	}
-	.switch[aria-checked='true'] .knob {
-		transform: translateX(1.1rem);
-	}
-	.stage {
-		font-family: 'Bungee', system-ui, sans-serif;
-		font-size: 18px;
-		fill: #f6d77a;
-		letter-spacing: 0.1em;
-	}
-	.exit {
-		font-family: 'Bungee', system-ui, sans-serif;
-		font-size: 17px;
-		letter-spacing: 0.08em;
-		fill: #5dff9e;
 	}
 	.row-label text {
 		font-size: 13px;
@@ -439,7 +356,7 @@
 		font-weight: 700;
 		font-variant-numeric: tabular-nums;
 	}
-	/* Legend card under the stage: sample seats, so the key looks like the chart. */
+	/* Legend card under the stage: a cream card like the map's, with sample seats. */
 	.legend {
 		display: flex;
 		flex-wrap: wrap;
@@ -448,12 +365,11 @@
 		gap: 0.6rem 2.2rem;
 		width: fit-content;
 		max-width: 100%;
-		margin: 0.6rem auto 0;
-		padding: 0.7rem 1.4rem;
-		background: #fff;
-		border: 2px solid #221f1f;
-		border-radius: 10px;
-		box-shadow: 4px 4px 0 rgb(34 31 31 / 0.15);
+		margin: 0.75rem auto 0;
+		padding: 0.7rem 1.3rem;
+		background: #fbf3e4;
+		border-radius: 6px;
+		box-shadow: 0 2px 0 rgb(34 31 31 / 0.25);
 		font-size: 0.85rem;
 		color: #221f1f;
 	}
@@ -462,10 +378,9 @@
 		gap: 0.3rem;
 	}
 	.key-title {
-		font-family: 'Bungee', system-ui, sans-serif;
-		font-size: 0.72rem;
-		letter-spacing: 0.04em;
-		color: #5a524a;
+		font-weight: 700;
+		font-size: 0.8rem;
+		color: #221f1f;
 	}
 	.item {
 		display: flex;
@@ -480,27 +395,19 @@
 		height: 1.1rem;
 		flex: none;
 	}
-	.ramps {
-		display: grid;
-		grid-template-columns: auto auto;
-		justify-content: start;
-		align-items: center;
-		column-gap: 0.4rem;
-		row-gap: 0.1rem;
-	}
 	.ramp {
 		display: flex;
-		align-items: center;
+		align-items: flex-start;
+		gap: 0.35rem;
+	}
+	.ramp-step {
+		display: grid;
+		justify-items: center;
 		gap: 0.1rem;
 	}
-	.ramp-name {
-		font-weight: 700;
-		white-space: nowrap;
-	}
-	.ramp-ends {
-		display: flex;
-		justify-content: space-between;
-		font-size: 0.72rem;
+	.ramp-step small {
+		font-size: 0.68rem;
 		color: #5a524a;
+		white-space: nowrap;
 	}
 </style>
