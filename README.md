@@ -33,9 +33,15 @@ Color means the same thing everywhere: **gold** = global film, **blue** = local 
 
 ## Run it
 
+**You need:** [Node.js](https://nodejs.org) 22.17 or newer (we used 24) and npm. Python 3
+is only needed to rebuild the data.
+
 ```sh
+git clone https://github.com/04mangra/datavis-final-project.git
+cd datavis-final-project
+git checkout final-project
 npm install
-npm run dev        # http://localhost:5173
+npm run dev        # open http://localhost:5173
 ```
 
 No API keys are needed to run the site: all data and images are committed.
@@ -47,24 +53,28 @@ npm run preview    # serve the build locally
 
 ## Built with
 
-- [SvelteKit](https://svelte.dev/docs/kit) and Svelte 5 (runes)
-- [D3](https://d3js.org) for scales, color, the map projection, CSV loading and hover
-- [Scrollama](https://github.com/russellsamora/scrollama) for scroll steps
-- [topojson-client](https://github.com/topojson/topojson-client) and
-  [world-atlas](https://github.com/topojson/world-atlas) for country shapes
-- Python (`requests`, `python-dotenv`) and Node for the data pipeline
-- Fonts: Bungee, Bungee Shade, Walter Turncoat, Source Serif 4, Bebas Neue (Google Fonts)
+**Website** (installed by `npm install`, versions from `package.json`)
 
-## Project layout
+| Library | Version | Used for |
+|---|---|---|
+| [SvelteKit](https://svelte.dev/docs/kit) | 3.0 | App framework and dev server |
+| [Svelte](https://svelte.dev) | 5.57 | Components, with runes (`$state`, `$derived`, `$props`) |
+| [Vite](https://vite.dev) | 8.3 | Build tool behind SvelteKit |
+| [D3](https://d3js.org) | 7.9 | Scales, color interpolation, map projection, CSV loading, Delaunay hover |
+| [Scrollama](https://github.com/russellsamora/scrollama) | 3.2 | Triggering each scroll step |
+| [topojson-client](https://github.com/topojson/topojson-client) | 3.1 | Turning the world map file into country shapes |
+| [world-atlas](https://github.com/topojson/world-atlas) | 2.0 | World country boundaries (1:110m) |
 
-| Path | What it holds |
-|---|---|
-| `src/routes/+page.svelte` | The whole story (the site has one page) |
-| `src/lib/story/` | One component per scene: `MarqueeMap`, `Icebergs`, `Theater`, `Posters`, `Phone`, `Top10Row`, plus `Scrolly` and `colors.js` |
-| `static/data/` | The CSV files the page loads (see below) |
-| `static/posters/`, `static/thumbs/`, `static/top10/` | Film posters and trailer thumbnails |
-| `pipeline/` | Scripts that fetch and build the data; raw API responses are cached in `pipeline/raw/` |
-| `prototype-1/` | Our first version (genre map) and the data only it used |
+**Data pipeline**
+
+| Library | Version | Used for |
+|---|---|---|
+| Python | 3 | Fetch scripts (`pipeline/*.py`) |
+| [requests](https://requests.readthedocs.io) | 2.31+ | Calling the TMDB and YouTube APIs |
+| [python-dotenv](https://github.com/theskumar/python-dotenv) | 1.0+ | Reading API keys from `.env` |
+| Node.js + D3 | (same as above) | `pipeline/build_story_data.mjs` |
+
+**Fonts** (Google Fonts): Bungee, Bungee Shade, Walter Turncoat, Source Serif 4, Bebas Neue.
 
 ## Data
 
