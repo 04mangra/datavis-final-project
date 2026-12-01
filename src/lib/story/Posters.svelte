@@ -145,7 +145,7 @@
 	}
 	.lit .poster {
 		background: linear-gradient(180deg, #ffe27a, #ffb800);
-		color: #1d1a17;
+		color: #221f1f;
 		filter: none;
 	}
 	/* With a real poster: the image fills the frame and the country's details sit on a
@@ -170,7 +170,7 @@
 	}
 	.lit .poster.photo {
 		background: linear-gradient(180deg, #ffe27a, #ffb800);
-		color: #1d1a17;
+		color: #221f1f;
 	}
 	.kicker {
 		font-family: 'Walter Turncoat', cursive;
@@ -178,7 +178,7 @@
 		color: #a9d4ff;
 	}
 	.lit .kicker {
-		color: #d7263d;
+		color: #e50914;
 	}
 	.country {
 		font-family: 'Bungee', system-ui, sans-serif;
@@ -203,7 +203,7 @@
 		background:
 			radial-gradient(circle at 25% 50%, rgb(255 210 63 / 0.25) 0 3px, transparent 4px) 0 0 / 28px 28px,
 			#3a1018;
-		border-top: 8px solid #1d1a17;
+		border-top: 8px solid #221f1f;
 	}
 	figcaption {
 		max-width: 60rem;

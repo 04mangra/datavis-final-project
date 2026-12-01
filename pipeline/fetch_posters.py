@@ -23,6 +23,7 @@ FILMS = {
     881764: "Girls to Buy",
     1057914: "Hustler vs Scammer",
     778946: "Mission Majnu",
+    611359: "Tu Jhoothi Main Makkaar",  # comparison page after the map
 }
 IMAGE_BASE = "https://image.tmdb.org/t/p/w500"
 OUT_DIR = REPO_ROOT / "static" / "posters"

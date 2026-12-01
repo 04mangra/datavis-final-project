@@ -77,11 +77,11 @@
 		margin: 0 0 0 3vw;
 		padding: 1.5rem;
 		background: #fff;
-		border-left: 3px solid #1d1a17;
-		box-shadow: 6px 6px 0 rgb(29 26 23 / 0.12);
+		border-left: 3px solid #221f1f;
+		box-shadow: 6px 6px 0 rgb(34 31 31 / 0.12);
 		font-size: 1.1rem;
 		line-height: 1.6;
-		color: #1d1a17;
+		color: #221f1f;
 	}
 	.box :global(p) {
 		margin: 0 0 0.8rem;

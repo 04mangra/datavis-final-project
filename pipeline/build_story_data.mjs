@@ -48,14 +48,16 @@ const byCountry = d3.group(rows, (d) => d.country_name);
 
 const countries = exposition.map((e) => {
 	const g = byCountry.get(e.country_name) ?? [];
-	// Weeks in this country's Top 10, per local film.
+	// Weeks in this country's Top 10, per local film. Ties go to the film with more rank
+	// points (11 - rank each week: 10 for #1 ... 1 for #10), then to the title.
 	const localWeeks = d3
 		.rollups(
 			g.filter((d) => d.is_local_film === 'True'),
-			(v) => v.length,
+			(v) => [v.length, d3.sum(v, (d) => 11 - +d.weekly_rank)],
 			(d) => d.show_title
 		)
-		.sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+		.sort((a, b) => b[1][0] - a[1][0] || b[1][1] - a[1][1] || a[0].localeCompare(b[0]))
+		.map(([title, [weeks]]) => [title, weeks]);
 	const [localTitle, localW] = localWeeks[0] ?? ['', null];
 	const top = filmByTitle.get(e.top_film);
 	const local = localTitle ? filmByTitle.get(localTitle) : null;

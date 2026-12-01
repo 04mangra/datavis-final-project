@@ -5,8 +5,9 @@
 import * as d3 from 'd3';
 
 export const PAGE_BG = '#fbf3e4'; // cream, like a Pudding page
-export const INK = '#1d1a17';
-export const RED = '#d7263d'; // marquee frames and the curtain
+export const INK = '#221f1f'; // Netflix palette near-black
+export const RED = '#e50914'; // Netflix red: accents and the curtain
+export const RED_DARK = '#b81d24'; // Netflix dark red: the marquee frame, so it stands out on the red carpet
 export const GOLD = '#e8a200';
 export const BLUE = '#1f6fd1';
 // Fully lit ends of each ramp: the most trailer views.
@@ -34,6 +35,25 @@ export function glowColor(views, local) {
 	const base = local ? BLUE : GOLD;
 	const lit = local ? BLUE_LIT : GOLD_LIT;
 	return t < 0.6 ? d3.interpolateLab(DIM, base)(t / 0.6) : d3.interpolateLab(base, lit)((t - 0.6) / 0.4);
+}
+
+// The map's opening step: how many countries share a country's top film, in six classes.
+// One hue (Netflix red's own OKLCH hue, 28°), lightness falling in equal steps
+// (L 0.87 -> 0.37); chroma held at 0.16 except where light reds can't reach it in sRGB.
+export const SEQ_REDS = ['#fec4bc', '#fe9184', '#e7685b', '#c4483e', '#a12721', '#7c0206'];
+export const SHARE_BREAKS = [2, 4, 7, 11, 16];
+export const SHARE_LABELS = ['1', '2–3', '4–6', '7–10', '11–15', '16+'];
+
+// Local-hit steps: weeks the local hit spent in its country's Top 10. More weeks = darker.
+export const WEEK_BREAKS = [2, 3, 5, 7, 11];
+export const WEEK_LABELS = ['1', '2', '3–4', '5–6', '7–10', '11+'];
+
+export function weeksRed(weeks) {
+	return weeks > 0 ? SEQ_REDS[d3.bisectRight(WEEK_BREAKS, weeks)] : null;
+}
+
+export function shareRed(n) {
+	return n > 0 ? SEQ_REDS[d3.bisectRight(SHARE_BREAKS, n)] : null;
 }
 
 export function formatViews(views) {

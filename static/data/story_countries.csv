@@ -1,5 +1,5 @@
 country_name,country_iso2,iso_numeric,region,top_film,top_weeks,top_reach,top_views,top_is_local,local_film,local_weeks,local_views,local_share,median_views,col,row
-Argentina,AR,032,Americas,Leave the World Behind,4,93,16774245,false,Mamá se fue de viaje,3,,0.040,3446068,5,11
+Argentina,AR,032,Americas,Leave the World Behind,4,93,16774245,false,Women on the Edge,3,,0.040,3446068,5,11
 Australia,AU,036,Oceania,Paw Patrol: The Movie,21,77,28876935,false,Leo,4,15652793,0.047,7935819,18,10
 Austria,AT,040,Europe,Extraction 2,6,93,15703838,false,Austria 2 Australia,1,,0.002,5390864,11,2
 Bahamas,BS,044,Americas,The Mother,6,93,12816479,false,,,,0.000,3446068,4,4
@@ -25,17 +25,17 @@ Estonia,EE,233,Europe,Paw Patrol: The Movie,33,77,28876935,false,,,,0.000,107263
 Finland,FI,246,Europe,Paw Patrol: The Movie,27,77,28876935,false,Ricky Rapper and the Strongman,3,32839,0.011,5390864,13,0
 France,FR,250,Europe,Glass Onion: A Knives Out Mystery,5,93,16509304,false,AKA,4,4333434,0.219,3588976,8,2
 Germany,DE,276,Europe,Paw Patrol: The Movie,9,77,28876935,false,All Quiet on the Western Front,10,14538091,0.108,5767866,10,2
-Greece,GR,300,Europe,Dr. Seuss' The Grinch,11,58,52390377,false,El Greco,2,,0.025,5895949,8,4
+Greece,GR,300,Europe,Dr. Seuss' The Grinch,11,58,52390377,false,My Name Is Eftihia,2,111129,0.025,5895949,8,4
 Guadeloupe,GP,312,Americas,Leave the World Behind,4,93,16774245,false,Anna,1,10486567,0.002,3476498,6,5
 Guatemala,GT,320,Americas,Sing,17,40,35384146,false,,,,0.000,4407717.5,3,5
 Honduras,HN,340,Americas,Paw Patrol: The Movie,8,77,28876935,false,,,,0.000,3534965,4,5
 Hong Kong,HK,344,Asia,F9: The Fast Saga,10,78,55911134,false,Hand Rolled Cigarette,5,,0.057,5767866,17,5
-Hungary,HU,348,Europe,Paw Patrol: The Movie,29,77,28876935,false,Be My Dad!,4,,0.053,4333434,12,2
+Hungary,HU,348,Europe,Paw Patrol: The Movie,29,77,28876935,false,Riviera East,4,,0.053,4333434,12,2
 Iceland,IS,352,Europe,Paw Patrol: The Movie,35,77,28876935,false,,,,0.000,5931990,7,0
-India,IN,356,Asia,Tu Jhoothi Main Makkaar,9,24,78172583,true,Mission Majnu,9,40302330,0.628,16661159,15,5
+India,IN,356,Asia,Tu Jhoothi Main Makkaar,9,24,78172583,true,Tu Jhoothi Main Makkaar,9,78172583,0.628,16661159,15,5
 Indonesia,ID,360,Asia,F9: The Fast Saga,9,78,55911134,false,Stealing Raden Saleh,13,2859354,0.243,3476498,17,7
 Ireland,IE,372,Europe,Dr. Seuss' The Grinch,14,58,52390377,false,The Deepest Breath,5,3296354,0.015,5392453,7,1
-Israel,IL,376,Asia,Paw Patrol: The Movie,20,77,28876935,false,44 Hours,3,,0.017,5627227.5,12,5
+Israel,IL,376,Asia,Paw Patrol: The Movie,20,77,28876935,false,God's Neighbors,3,,0.017,5627227.5,12,5
 Italy,IT,380,Europe,Heart of Stone,5,93,21198063,false,Still Time,5,275588,0.128,2830514,10,3
 Jamaica,JM,388,Americas,The Mother,6,93,12816479,false,,,,0.000,3550418.5,5,5
 Japan,JP,392,Asia,Harry Potter and the Sorcerer's Stone,26,5,690687,false,Jujutsu Kaisen 0: The Movie,12,19595563,0.330,2614328,18,3
@@ -75,11 +75,11 @@ Serbia,RS,688,Europe,Dr. Seuss' The Grinch,11,58,52390377,false,,,,0.000,5392453
 Singapore,SG,702,Asia,F9: The Fast Saga,9,78,55911134,false,Ah Girls Go Army,4,,0.023,7737452,16,7
 Slovakia,SK,703,Europe,Paw Patrol: The Movie,38,77,28876935,false,Invalid,8,326649,0.036,4333434,12,1
 Slovenia,SI,705,Europe,Dr. Seuss' The Grinch,10,58,52390377,false,,,,0.000,5767866,11,3
-South Africa,ZA,710,Africa,The Mother,6,93,12816479,false,iNumber Number: Jozi Gold,3,389085,0.045,5977243.5,10,10
+South Africa,ZA,710,Africa,The Mother,6,93,12816479,false,The Queenstown Kings,3,185403,0.045,5977243.5,10,10
 South Korea,KR,410,Asia,Kill Boksoon,8,84,1239667,true,Kill Boksoon,8,1239667,0.370,2358464,17,3
 Spain,ES,724,Europe,Luther: The Fallen Sun,5,93,11334794,false,Rosa Peral's Tapes,5,,0.136,4230900,8,3
 Sri Lanka,LK,144,Asia,Mrs. Chatterjee vs Norway,5,53,20897233,false,,,,0.000,12170097,14,6
-Sweden,SE,752,Europe,Paw Patrol: The Movie,25,77,28876935,false,Forever,4,236153,0.075,4356546.5,10,0
+Sweden,SE,752,Europe,Paw Patrol: The Movie,25,77,28876935,false,The Year I Started Masturbating,4,12342,0.075,4356546.5,10,0
 Switzerland,CH,756,Europe,Glass Onion: A Knives Out Mystery,8,93,16509304,false,NYAD,3,1489635,0.006,4230900,9,3
 Taiwan,TW,158,Asia,Marry My Dead Body,14,6,457022,true,Marry My Dead Body,14,457022,0.064,5392453,17,4
 Thailand,TH,764,Asia,F9: The Fast Saga,10,78,55911134,false,Love Destiny The Movie,8,2543136,0.211,3576331,15,6

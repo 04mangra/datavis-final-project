@@ -5,7 +5,6 @@
 	import MarqueeMap from '#lib/story/MarqueeMap.svelte';
 	import Theater from '#lib/story/Theater.svelte';
 	import Phone from '#lib/story/Phone.svelte';
-	import Icebergs from '#lib/story/Icebergs.svelte';
 	import Posters from '#lib/story/Posters.svelte';
 	import Top10Row from '#lib/story/Top10Row.svelte';
 	import { formatViews } from '#lib/story/colors.js';
@@ -13,7 +12,49 @@
 	let countries = $state([]);
 	let films = $state([]);
 	let top10 = $state([]);
+
+	// The comparison page after the map: these countries' biggest local hits, from the data.
+	const COMPARE = [
+		{ iso: 'IN', poster: '/posters/611359.jpg' },
+		{ iso: 'VN', poster: '/posters/1057914.jpg' },
+		{ iso: 'US', poster: '/top10/438695-poster.jpg' }
+	];
+	const compare = $derived(
+		COMPARE.map(({ iso, poster }) => {
+			const c = countries.find((d) => d.country_iso2 === iso);
+			return c && { iso, poster, country: c.country_name, film: c.local_film, weeks: +c.local_weeks, views: c.local_views };
+		}).filter(Boolean)
+	);
 	let exploreMode = $state('local');
+
+	/**
+	 * Ties the underline to scroll position: sets --p on the node from 0 (heading just
+	 * entering at the bottom of the screen) to 1 (heading 40% of the way up).
+	 * @param {HTMLElement} node
+	 */
+	function drawOnScroll(node) {
+		let frame = 0;
+		const update = () => {
+			frame = 0;
+			const top = node.getBoundingClientRect().top;
+			const vh = window.innerHeight;
+			const p = Math.min(1, Math.max(0, (vh * 0.95 - top) / (vh * 0.55)));
+			node.style.setProperty('--p', p.toFixed(3));
+		};
+		const onScroll = () => {
+			if (!frame) frame = requestAnimationFrame(update);
+		};
+		update();
+		window.addEventListener('scroll', onScroll, { passive: true });
+		window.addEventListener('resize', onScroll);
+		return {
+			destroy() {
+				cancelAnimationFrame(frame);
+				window.removeEventListener('scroll', onScroll);
+				window.removeEventListener('resize', onScroll);
+			}
+		};
+	}
 
 	// The closing watchlist: one-country local hits with long Top 10 runs, one per country.
 	// Weeks and views are read from story_films.csv so they always match the data.
@@ -61,17 +102,16 @@
 		}));
 	});
 
-	const G = (t) => `<span class="chip global">${t}</span>`;
-	const L = (t) => `<span class="chip local">${t}</span>`;
 
 	// Chart 1 steps: one change per box.
 	const mapSteps = [
-		`<p>Every week, each of the 93 countries on Netflix gets its own Top 10. On this marquee, each country shows its <strong>#1 film of 2023</strong>, and <strong>lights up by that film's YouTube trailer views</strong>.</p>
-		 <p>Almost the whole world is lit. Only <span class="num">30</span> different films hold the #1 spot; ${G('Paw Patrol: The Movie')} alone is #1 in <span class="num">20</span> countries. The median #1 film has <span class="num">28.9M</span> trailer views.</p>`,
-		`<p>But look closer. Switch each country to its <strong>biggest local hit</strong>, a film made there, and the lights go down.</p>
-		 <p><span class="num">59</span> of 93 countries had a ${L('local film')} in their Top 10. Their trailers have a median of <span class="num">0.84M</span> views, about <span class="num">34×</span> less. <span class="num">20</span> have no trailer at all.</p>`,
-		`<p>In Vietnam, ${L('Hustler vs Scammer')} spent <span class="num">25 weeks</span> in the Top 10. Only three films stayed longer in any country: <em>Paw Patrol</em>, <em>Sing</em> and <em>Harry Potter</em>. Its trailer has <span class="num">16K</span> views.</p>
-		 <p>Meanwhile the US's biggest local film, ${L('Sing 2')}, blazes with <span class="num">49.7M</span>.</p>`
+		`<p>Netflix publishes a weekly Top 10 for <span class="num">93</span> countries, and we collected every list from 2023. Each shaded country shows its <strong>top film of the year</strong>, the one that ranked highest over the whole year.</p>
+		 <p>Notice how often the same film comes up: <strong>the darker a country, the more countries share its top film</strong>. Hover over a country to see which film it is.</p>`,
+		`<p>Look closer at the three biggest patches. <em>Paw Patrol: The Movie</em>, <em>F9: The Fast Saga</em> and <em>Dr. Seuss' The Grinch</em> were all made in the same country: <strong>the United States</strong>.</p>
+		 <p>Between them, they're the top film in <span class="num">42</span> of the <span class="num">93</span> countries, and their trailers are huge: <span class="num">28.9M</span>, <span class="num">55.9M</span> and <span class="num">52.4M</span> views on YouTube.</p>`,
+		`<p>Now look at the films each country made for itself. <span class="num">59</span> of the <span class="num">93</span> countries had a local film in their Top 10, and each one here shows its <strong>biggest local hit</strong>.</p>
+		 <p><strong>The darker the red, the more weeks that film spent in its country's Top 10.</strong> <span class="num">18</span> of them stayed for 7 weeks or more. Hover over a country to see its film.</p>`,
+		`<p>Three local hits, three very different trailers.</p>`
 	];
 
 	// Chart 2 steps.
@@ -130,35 +170,76 @@
 		<Top10Row films={top10} />
 	{/if}
 	<div class="hero-text top10-after">
-		<p class="feed-question">How many of these did your feed ever show you?</p>
+		<p class="feed-question">How many of these did your social media feed ever show you?</p>
 	</div>
 </section>
 
 <main>
 
 	<!-- Step 2: Exposition -> Rising action. Chart 1. -->
-	<h2 class="section-title" id="map">Everyone's watching the same thing… right?</h2>
-	{#if countries.length}
-		<Scrolly id="map" steps={mapSteps}>
-			{#snippet graphic(step)}
-				<MarqueeMap {countries} mode={step === 0 ? 'top' : 'local'} highlight={step === 2 ? ['VN', 'US'] : []} />
-			{/snippet}
-		</Scrolly>
-	{/if}
+	<!-- Red carpet: velvet background behind the map heading and the marquee map. -->
+	<div class="carpet">
+		<h2 class="section-title gold" id="map">
+			So what are people around the world
+			<span class="scribble" use:drawOnScroll
+				>actually<svg viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"
+					><defs
+						><linearGradient id="scribble-gold" x1="0" x2="1" y1="0" y2="0"
+							><stop offset="0" stop-color="#f6d77a" /><stop offset="0.4" stop-color="#fffbe8" /><stop
+								offset="0.7"
+								stop-color="#fff3c4"
+							/><stop offset="1" stop-color="#f6d77a" /></linearGradient
+						></defs
+					><path pathLength="1" d="M3 7 C 30 3, 56 10, 84 6 S 134 2, 160 6 S 188 10, 197 3" /></svg
+				></span
+			>
+			watching?
+		</h2>
+		{#if countries.length}
+			<Scrolly id="map" steps={mapSteps}>
+				{#snippet graphic(step)}
+					<MarqueeMap
+							{countries}
+							{films}
+							mode={['intro', 'origin', 'local', 'local'][step]}
+							highlight={step === 3 ? ['IN', 'VN', 'US'] : []}
+						/>
+				{/snippet}
+			</Scrolly>
+		{/if}
 
-	<!-- Step 3: Climax. The icebergs, full screen. -->
-	<section class="scene" id="icebergs">
-		<Icebergs />
-		<div class="scene-box">
-			<h2>Popular, but invisible online</h2>
-			<p>
-				Both films were a Top 10 hit in only one country. <em>Hustler vs Scammer</em> stayed in Vietnam's Top 10
-				<strong>more than three times as long</strong> as <em>Trolls</em> stayed in America's.
-			</p>
-			<p>Only one of them got the buzz.</p>
-			<p class="pull">Local hits rule their own country's charts. Online, they barely exist.</p>
-		</div>
-	</section>
+	</div>
+
+	<!-- Between the map and the theater: three local hits side by side, Netflix style. -->
+	{#if compare.length === 3}
+		<section class="compare" aria-label="Three local hits compared">
+			<div class="compare-card">
+				<p>
+					No local hit lasted longer than <em>Hustler vs Scammer</em>. It spent <strong>25 weeks</strong> in Vietnam's Top 10,
+					nearly twice as long as <em>Sing 2</em> in the US and almost three times as long as <em>Tu Jhoothi Main Makkaar</em> in
+					India.
+				</p>
+				<p>
+					But online, it barely exists: its trailer has <strong>16K</strong> views. <em>Sing 2</em>'s has <strong>49.7M</strong>,
+					and <em>Tu Jhoothi Main Makkaar</em>'s has <strong>78.2M</strong>, thousands of times more.
+				</p>
+				<div class="compare-posters">
+					{#each compare as f (f.iso)}
+						<figure class="compare-film" class:feature={f.iso === 'VN'}>
+							<img src={f.poster} alt="Poster for {f.film}" loading="lazy" />
+							<figcaption>
+								<span class="cf-country">{f.country}</span>
+								<span class="cf-title">{f.film}</span>
+								<span class="cf-stat"><b>{f.weeks}</b> weeks in the Top 10</span>
+								<span class="cf-stat"><b>{formatViews(f.views).replace(' views', '')}</b> trailer views</span>
+							</figcaption>
+						</figure>
+					{/each}
+				</div>
+				<p class="compare-punch">Popular, but not viral.</p>
+			</div>
+		</section>
+	{/if}
 
 	<!-- Step 4: Climax (evidence). Chart 2. -->
 	<h2 class="section-title" id="theater">It's not just a few films</h2>
@@ -289,14 +370,14 @@
 	.story {
 		min-height: 100vh;
 		background: #fbf3e4;
-		color: #1d1a17;
+		color: #221f1f;
 		font-family: 'Source Serif 4', Georgia, serif;
 		font-size: 1.1rem;
 		overflow-x: clip;
 	}
-	/* Pale tint of Netflix red #e50914, with dark text so selections read on black and cream. */
+	/* Palette gold with near-black text, so selections read on black, red and cream. */
 	.story :global(::selection) {
-		background: #f7c1c3;
+		background: #f6d77a;
 		color: #221f1f;
 	}
 	main {
@@ -318,13 +399,17 @@
 		flex-direction: column;
 		align-items: center;
 		justify-content: center;
-		padding: 9rem 1.5rem 0;
+		/* Same space above the eyebrow and below the intro. */
+		padding: 9rem 1.5rem;
 		text-align: center;
 	}
 	.hero-text {
 		max-width: 38rem;
 		text-align: justify;
 		font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+	}
+	.hero .hero-text p:last-child {
+		margin-bottom: 0;
 	}
 	.eyebrow {
 		display: inline-block;
@@ -346,14 +431,14 @@
 		margin: 0.75rem 0 2rem;
 		font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
 		font-size: clamp(1.3rem, 2.4vw, 1.8rem);
-		/* #b81d24 lightened: the palette red is too low-contrast on black. */
-		color: #d9454b;
+		color: #e50914;
 	}
 	/* The Top 10 row continues the black opening section. */
 	.top10 {
 		background: #000;
 		color: #f5f5f1;
-		padding: 3rem 0 12rem;
+		/* Ends below the question by the same gap as subtitle to intro: 2rem + one 1.1rem paragraph margin. */
+		padding: 0 0 3.1rem;
 		font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
 	}
 	/* The closing question sits under the row, in the same column as the opening text. */
@@ -375,12 +460,178 @@
 	.feed-question {
 		font-size: 1.35rem;
 		font-weight: 700;
+		text-align: center;
+		margin-bottom: 0;
+	}
+	/* Red carpet: velvet in title red #e50914, shaded toward Netflix dark red #b81d24.
+	   Layers: soft sheen, fine pile lines, grain, and dark-red folds at the edges. */
+	.carpet {
+		margin-inline: calc(50% - 50vw);
+		padding: 9rem calc(50vw - 50%) 8rem;
+		background-color: #e50914;
+		background-image:
+			radial-gradient(ellipse 60% 45% at 50% 0%, rgb(255 255 255 / 0.12), transparent 70%),
+			radial-gradient(ellipse 120% 85% at 50% 45%, transparent 45%, rgb(184 29 36 / 0.85)),
+			repeating-linear-gradient(90deg, rgb(255 255 255 / 0.03) 0 1px, transparent 1px 3px),
+			repeating-linear-gradient(0deg, rgb(120 0 10 / 0.08) 0 1px, transparent 1px 4px),
+			url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.3 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+	}
+	.carpet > .section-title {
+		margin-top: 0;
+	}
+	/* A narrower text lane on the map scrolly, so the map itself can be bigger. */
+	.carpet :global(.box) {
+		max-width: 20rem;
+		background: #fbf3e4;
+	}
+	@media (min-width: 70rem) {
+		.carpet :global(.lane .graphic) {
+			padding-left: calc(20rem + 4vw);
+			padding-right: 1.5vw;
+		}
+	}
+	/* The comparison page: the intro's Netflix look (black, Helvetica, Netflix red). */
+	.compare {
+		display: grid;
+		place-items: center;
+		min-height: 100vh;
+		margin-inline: calc(50% - 50vw);
+		padding: 5rem calc(50vw - 50% + 1.5rem);
+		background: #000;
+		color: #f5f5f1;
+		font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+	}
+	.compare-card {
+		max-width: 58rem;
+		text-align: center;
+	}
+	.compare-card > p {
+		max-width: 38rem;
+		margin: 0 auto 1rem;
+		line-height: 1.6;
+		text-align: justify;
+	}
+	.compare-card strong {
+		color: #fff;
+	}
+	.compare-posters {
+		display: grid;
+		grid-template-columns: 1fr 1.25fr 1fr;
+		align-items: end;
+		gap: 1.75rem;
+		max-width: 42rem; /* keeps the whole page on one screen at 1440x900 */
+		margin: 2.25rem auto 1.5rem;
+	}
+	.compare-film {
+		margin: 0;
+	}
+	.compare-film img {
+		display: block;
+		width: 100%;
+		aspect-ratio: 2 / 3;
+		object-fit: cover;
+		border-radius: 4px;
+		background: #221f1f;
+		box-shadow: 0 14px 30px rgb(0 0 0 / 0.6);
+	}
+	.compare-film.feature img {
+		outline: 3px solid #e50914;
+		outline-offset: 4px;
+	}
+	.compare-film figcaption {
+		display: grid;
+		align-content: start;
+		gap: 0.15rem;
+		min-height: 7.2rem; /* same height for every caption, so the poster bottoms line up */
+		margin-top: 0.9rem;
+		font-size: 0.9rem;
+		color: #b3b3ae;
+	}
+	.cf-country {
+		font-size: 0.75rem;
+		font-weight: 700;
+		letter-spacing: 0.12em;
+		text-transform: uppercase;
+		color: #e50914;
+	}
+	.cf-title {
+		font-weight: 700;
+		font-size: 1.05rem;
+		color: #f5f5f1;
+	}
+	.cf-stat b {
+		color: #f5f5f1;
+		font-variant-numeric: tabular-nums;
+	}
+	.compare-punch {
+		margin: 0.5rem auto 0 !important;
+		font-family: 'Bebas Neue', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+		font-size: clamp(2.6rem, 6vw, 4.5rem);
+		line-height: 1;
+		text-align: center !important;
+		color: #e50914;
+	}
+	/* Metallic gold lettering: a banded gold gradient clipped to the text. The gradient is
+	   one line tall (matches the heading's 1.25 line-height) and repeats, so every line,
+	   including the inline-block "actually", gets its own highlight.
+	   .section-title.gold outranks .section-title's red. */
+	.section-title.gold,
+	.section-title.gold .scribble {
+		background-image: linear-gradient(
+			180deg,
+			#fffbe8 6%,
+			#fff3c4 30%,
+			#f6d77a 52%,
+			#fff3c4 64%,
+			#f6d77a 92%
+		);
+		background-size: 100% 1.25em;
+		background-repeat: repeat-y;
+		-webkit-background-clip: text;
+		background-clip: text;
+		color: transparent;
+	}
+	.section-title.gold {
+		/* dark-red edge keeps the pale gold readable on the bright red */
+		filter: drop-shadow(0 2px 0 #7a0a10) drop-shadow(0 0 10px rgb(80 0 0 / 0.45));
+	}
+	/* "actually": a hand-drawn gold underline that draws in as you scroll (--p, 0 to 1). */
+	.scribble {
+		position: relative;
+		display: inline-block;
+		white-space: nowrap;
+	}
+	.scribble svg {
+		position: absolute;
+		left: -3%;
+		bottom: -0.24em;
+		width: 106%;
+		height: 0.3em; /* keeps the 200x12 drawing roughly in proportion at this width */
+		overflow: visible;
+	}
+	.scribble path {
+		fill: none;
+		stroke: url(#scribble-gold);
+		stroke-width: 3.2;
+		stroke-linecap: round;
+		stroke-linejoin: round;
+		stroke-dasharray: 1;
+		stroke-dashoffset: calc(1 - var(--p, 0));
+	}
+	@media (prefers-reduced-motion: reduce) {
+		.scribble path {
+			stroke-dashoffset: 0;
+		}
+	}
+	/* A little more line spacing so the underline has room under its line. */
+	#map.section-title {
+		line-height: 1.25;
 	}
 	.section-title {
 		max-width: 56rem;
 		margin: 10rem auto 0;
 		font-size: clamp(2.2rem, 5vw, 4rem);
-		color: #d7263d;
+		color: #e50914;
 		text-align: center;
 	}
 	.panel {
@@ -401,45 +652,13 @@
 	.panel-text h2 {
 		margin: 0 0 1.25rem;
 		font-size: clamp(2rem, 4.5vw, 3.4rem);
-		color: #d7263d;
+		color: #e50914;
 	}
 	.panel-text p {
 		max-width: 36rem;
 	}
 	.panel.wide .panel-text p {
 		margin-inline: auto;
-	}
-	.pull {
-		font-family: 'Walter Turncoat', cursive;
-		font-size: 1.6rem;
-		line-height: 1.3;
-		color: #1f6fd1;
-	}
-	/* Full-screen illustration with a Pudding-style text box over it. */
-	.scene {
-		position: relative;
-		width: 100vw;
-		height: 100vh;
-		min-height: 40rem;
-		margin: 10rem 0 0 calc(50% - 50vw);
-	}
-	.scene-box {
-		position: absolute;
-		top: 8%;
-		left: 3vw;
-		max-width: 27rem;
-		padding: 1.5rem;
-		background: #fff;
-		border-left: 3px solid #1d1a17;
-		box-shadow: 6px 6px 0 rgb(29 26 23 / 0.12);
-	}
-	.scene-box h2 {
-		margin: 0 0 1rem;
-		font-size: clamp(1.6rem, 3vw, 2.4rem);
-		color: #d7263d;
-	}
-	.scene-box p:last-child {
-		margin-bottom: 0;
 	}
 	.conclusion {
 		margin: 12rem 0 6rem;
@@ -452,7 +671,7 @@
 		max-width: 60rem;
 		margin: 0;
 		font-size: clamp(2rem, 4.5vw, 3.6rem);
-		color: #d7263d;
+		color: #e50914;
 	}
 	.conclusion > p {
 		max-width: 40rem;
@@ -468,8 +687,8 @@
 		gap: 0.75rem;
 		font-size: 1.2rem;
 		background: #fff;
-		border-left: 4px solid #1d1a17;
-		box-shadow: 6px 6px 0 rgb(29 26 23 / 0.12);
+		border-left: 4px solid #221f1f;
+		box-shadow: 6px 6px 0 rgb(34 31 31 / 0.12);
 	}
 	/* Closing watchlist: a fan of real cinema tickets, each with a tear-off stub. */
 	.watchlist {
@@ -488,14 +707,14 @@
 	.watchlist h3 span {
 		display: inline-block;
 		padding: 0.55rem 1.6rem 0.45rem;
-		background: #1d1a17;
-		border: 4px solid #d7263d;
+		background: #221f1f;
+		border: 4px solid #e50914;
 		border-radius: 8px;
-		box-shadow: 0 0 0 4px #1d1a17;
+		box-shadow: 0 0 0 4px #221f1f;
 		font-family: 'Bungee', system-ui, sans-serif;
 		font-weight: 400;
 		font-size: clamp(1.3rem, 2.8vw, 2rem);
-		color: #ffd23f;
+		color: #f6d77a;
 		letter-spacing: 0.03em;
 	}
 	.wl-dek {
@@ -518,9 +737,9 @@
 		grid-template-columns: 1fr 5.5rem;
 		min-height: 8.5rem;
 		background: var(--paper);
-		color: #1d1a17;
+		color: #221f1f;
 		transform: rotate(var(--tilt));
-		filter: drop-shadow(5px 6px 0 rgb(29 26 23 / 0.2));
+		filter: drop-shadow(5px 6px 0 rgb(34 31 31 / 0.2));
 		transition: transform 0.2s;
 		/* half-circle notches where the stub tears off */
 		-webkit-mask: radial-gradient(circle var(--notch) at calc(100% - 5.5rem) 0, #0000 98%, #000) top / 100% 51% no-repeat,
@@ -538,8 +757,8 @@
 		padding: 0.95rem 1rem 0.9rem 1.15rem;
 		/* a printed inner border, like a real ticket */
 		background:
-			linear-gradient(#1d1a17, #1d1a17) 0.5rem 0.5rem / calc(100% - 1rem) 1.5px no-repeat,
-			linear-gradient(#1d1a17, #1d1a17) 0.5rem calc(100% - 0.5rem) / calc(100% - 1rem) 1.5px no-repeat;
+			linear-gradient(#221f1f, #221f1f) 0.5rem 0.5rem / calc(100% - 1rem) 1.5px no-repeat,
+			linear-gradient(#221f1f, #221f1f) 0.5rem calc(100% - 0.5rem) / calc(100% - 1rem) 1.5px no-repeat;
 	}
 	.t-admit {
 		font-family: 'Bungee', system-ui, sans-serif;
@@ -563,7 +782,7 @@
 		place-content: center;
 		justify-items: center;
 		gap: 0.2rem;
-		border-left: 3px dashed rgb(29 26 23 / 0.55);
+		border-left: 3px dashed rgb(34 31 31 / 0.55);
 		background: rgb(255 255 255 / 0.35);
 		text-align: center;
 	}
@@ -598,7 +817,7 @@
 		font-family: 'Source Serif 4', Georgia, serif;
 		font-weight: 700;
 		font-size: 1.3rem;
-		color: #1d1a17;
+		color: #221f1f;
 	}
 	.credit-grid {
 		display: grid;
@@ -627,7 +846,7 @@
 		margin: 0;
 		font-size: 1rem;
 		font-weight: 700;
-		color: #1d1a17;
+		color: #221f1f;
 	}
 	.small {
 		margin: 1.5rem 0 0;

@@ -91,20 +91,20 @@
 		width: min(20rem, 80vw);
 		aspect-ratio: 9 / 19.5;
 		padding: 0.6rem;
-		background: #1d1a17;
+		background: #221f1f;
 		border-radius: 3rem;
 		transform: rotate(-4deg);
 		box-shadow:
 			0 0 0 3px #3a3530,
-			0 0 0 16px #ffd23f,
-			20px 24px 0 16px rgb(29 26 23 / 0.18);
+			0 0 0 16px #f6d77a,
+			20px 24px 0 16px rgb(34 31 31 / 0.18);
 	}
 	.phone.hidden {
 		transform: rotate(4deg);
 		box-shadow:
 			0 0 0 3px #3a3530,
 			0 0 0 16px #4ba3ff,
-			20px 24px 0 16px rgb(29 26 23 / 0.18);
+			20px 24px 0 16px rgb(34 31 31 / 0.18);
 	}
 	.side-btn {
 		position: absolute;
@@ -139,13 +139,13 @@
 		font-family: system-ui, sans-serif;
 		font-size: 0.72rem;
 		font-weight: 700;
-		color: #1d1a17;
+		color: #221f1f;
 	}
 	.island {
 		width: 5.5rem;
 		height: 1.5rem;
 		border-radius: 999px;
-		background: #1d1a17;
+		background: #221f1f;
 	}
 	.icons {
 		font-size: 0.6rem;
@@ -175,8 +175,8 @@
 		white-space: nowrap;
 	}
 	.tab.on {
-		background: #1d1a17;
-		color: #ffd23f;
+		background: #221f1f;
+		color: #f6d77a;
 		font-weight: 700;
 	}
 	ul {
@@ -199,7 +199,7 @@
 		place-items: center;
 		background:
 			var(--img, none) center / cover no-repeat,
-			linear-gradient(135deg, var(--tone), #1d1a17 150%);
+			linear-gradient(135deg, var(--tone), #221f1f 150%);
 		color: #fff;
 		overflow: hidden;
 	}
@@ -228,10 +228,10 @@
 	}
 	.name {
 		font-weight: 700;
-		color: #1d1a17;
+		color: #221f1f;
 	}
 	.views.big {
-		color: #d7263d;
+		color: #e50914;
 		font-weight: 800;
 		font-size: 0.85rem;
 	}
@@ -251,7 +251,7 @@
 		width: 7rem;
 		height: 0.3rem;
 		border-radius: 999px;
-		background: #1d1a17;
+		background: #221f1f;
 		transform: translateX(-50%);
 	}
 	figcaption {

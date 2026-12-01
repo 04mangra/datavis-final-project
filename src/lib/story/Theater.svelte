@@ -195,7 +195,7 @@
 			</filter>
 			<radialGradient id="sconce" r="0.5">
 				<stop offset="0" stop-color="#fff6d0" />
-				<stop offset="1" stop-color="#ffd23f" stop-opacity="0" />
+				<stop offset="1" stop-color="#f6d77a" stop-opacity="0" />
 			</radialGradient>
 		</defs>
 
@@ -203,7 +203,7 @@
 		<path d={arc(rMax + 37, wallA0, wallA1)} fill="none" stroke="#7a1c2b" stroke-width="46" />
 		{#each sconces as a, k (k)}
 			<circle cx={CX + (rMax + 37) * Math.cos(a)} cy={CY + (rMax + 37) * Math.sin(a)} r="14" fill="url(#sconce)" />
-			<circle cx={CX + (rMax + 37) * Math.cos(a)} cy={CY + (rMax + 37) * Math.sin(a)} r="3.5" fill="#ffd23f" />
+			<circle cx={CX + (rMax + 37) * Math.cos(a)} cy={CY + (rMax + 37) * Math.sin(a)} r="3.5" fill="#f6d77a" />
 		{/each}
 
 		<!-- aisle carpets -->
@@ -223,7 +223,7 @@
 					height={SEAT}
 					transform="translate({s.x},{s.y}) rotate({s.rot})"
 					fill={fill === 'none' ? '#f4ede1' : fill}
-					stroke={fill === 'none' ? NONE : 'rgb(29 26 23 / 0.4)'}
+					stroke={fill === 'none' ? NONE : 'rgb(34 31 31 / 0.4)'}
 					stroke-width="0.6"
 					stroke-dasharray={fill === 'none' ? '1.5 1' : null}
 					opacity={active(s) ? 1 : 0.1}
@@ -237,7 +237,7 @@
 
 		{#each rowLabels as l (l.label)}
 			<g transform="translate({l.x},{l.y})" class="row-label">
-				<rect x="-70" y="-12" width="140" height="24" rx="11" fill="#fff" stroke="#1d1a17" stroke-width="1.5" />
+				<rect x="-70" y="-12" width="140" height="24" rx="11" fill="#fff" stroke="#221f1f" stroke-width="1.5" />
 				<text text-anchor="middle" dy="5">{l.label}</text>
 			</g>
 		{/each}
@@ -247,7 +247,7 @@
 			<g transform="translate({ex},{122})" aria-hidden="true">
 				<ellipse cx="0" cy="2" rx="62" ry="30" fill="url(#exit-halo)" />
 				<rect x="-3" y="-30" width="6" height="16" fill="#3a3530" />
-				<rect x="-38" y="-16" width="76" height="30" fill="#1d1a17" stroke="#3a3530" stroke-width="3" />
+				<rect x="-38" y="-16" width="76" height="30" fill="#221f1f" stroke="#3a3530" stroke-width="3" />
 				<text x="0" y="7" text-anchor="middle" class="exit" filter="url(#exit-glow)">EXIT</text>
 			</g>
 		{/each}
@@ -257,7 +257,7 @@
 		<path d="M 300 {CY + 18} Q {CX} {CY - 30} {W - 300} {CY + 18}" fill="none" stroke="#e8a200" stroke-width="4" />
 		{#each footlights as fx, k (k)}
 			{@const fy = CY + 18 - 48 * (1 - ((fx - CX) / (CX - 300)) ** 2) * 0.5}
-			<circle cx={fx} cy={fy + 8} r="4" fill="#ffd23f" />
+			<circle cx={fx} cy={fy + 8} r="4" fill="#f6d77a" />
 			<circle cx={fx} cy={fy + 8} r="10" fill="url(#sconce)" />
 		{/each}
 		<text x={CX} y={H - 30} text-anchor="middle" class="stage">YOU ARE HERE · ON STAGE</text>
@@ -289,7 +289,7 @@
 				<path
 					{d}
 					fill={dashed ? '#f4ede1' : fill}
-					stroke={dashed ? NONE : 'rgb(29 26 23 / 0.45)'}
+					stroke={dashed ? NONE : 'rgb(34 31 31 / 0.45)'}
 					stroke-width="0.6"
 					stroke-dasharray={dashed ? '1.5 1' : null}
 				/>
@@ -337,7 +337,7 @@
 		width: 100%;
 		max-width: 110rem;
 		margin: 0;
-		color: #1d1a17;
+		color: #221f1f;
 	}
 	svg {
 		width: 100%;
@@ -354,13 +354,13 @@
 		align-items: center;
 		gap: 0.5rem;
 		padding: 0.25rem 0.8rem 0.25rem 0.3rem;
-		border: 2px solid #1d1a17;
+		border: 2px solid #221f1f;
 		border-radius: 999px;
 		background: #fff;
-		box-shadow: 3px 3px 0 #1d1a17;
+		box-shadow: 3px 3px 0 #221f1f;
 		font: inherit;
 		font-weight: 700;
-		color: #1d1a17;
+		color: #221f1f;
 		cursor: pointer;
 		transition: transform 0.1s, box-shadow 0.1s;
 	}
@@ -369,7 +369,7 @@
 	}
 	.switch:active {
 		transform: translate(2px, 2px);
-		box-shadow: 1px 1px 0 #1d1a17;
+		box-shadow: 1px 1px 0 #221f1f;
 	}
 	.switch:focus-visible {
 		outline: 3px solid #1f6fd1;
@@ -391,7 +391,7 @@
 		height: 1rem;
 		border-radius: 50%;
 		background: #fff;
-		border: 1.5px solid #1d1a17;
+		border: 1.5px solid #221f1f;
 		transition: transform 0.2s;
 	}
 	.switch[aria-checked='true'] .track {
@@ -403,7 +403,7 @@
 	.stage {
 		font-family: 'Bungee', system-ui, sans-serif;
 		font-size: 18px;
-		fill: #ffd23f;
+		fill: #f6d77a;
 		letter-spacing: 0.1em;
 	}
 	.exit {
@@ -415,7 +415,7 @@
 	.row-label text {
 		font-size: 13px;
 		font-weight: 700;
-		fill: #1d1a17;
+		fill: #221f1f;
 	}
 	.tooltip {
 		position: absolute;
@@ -425,8 +425,8 @@
 		max-width: 17rem;
 		padding: 0.7rem 0.85rem;
 		background: #fff;
-		border-left: 3px solid #1d1a17;
-		box-shadow: 4px 4px 0 rgb(29 26 23 / 0.15);
+		border-left: 3px solid #221f1f;
+		box-shadow: 4px 4px 0 rgb(34 31 31 / 0.15);
 		font-size: 0.9rem;
 		pointer-events: none;
 		z-index: 5;
@@ -451,11 +451,11 @@
 		margin: 0.6rem auto 0;
 		padding: 0.7rem 1.4rem;
 		background: #fff;
-		border: 2px solid #1d1a17;
+		border: 2px solid #221f1f;
 		border-radius: 10px;
-		box-shadow: 4px 4px 0 rgb(29 26 23 / 0.15);
+		box-shadow: 4px 4px 0 rgb(34 31 31 / 0.15);
 		font-size: 0.85rem;
-		color: #1d1a17;
+		color: #221f1f;
 	}
 	.key {
 		display: grid;

@@ -51,7 +51,7 @@
 			{@const h = tipH(f.views)}
 			{@const d = f.weeks * WEEK}
 			<path d={below(f.cx, d)} fill="#9cc8f2" stroke="#0b2a55" stroke-width="2" opacity="0.95" />
-			<path d={above(f.cx, h)} fill="#fff" stroke="#1d1a17" stroke-width="3" stroke-linejoin="round" />
+			<path d={above(f.cx, h)} fill="#fff" stroke="#221f1f" stroke-width="3" stroke-linejoin="round" />
 			<text x={f.cx - Math.max(60, d * 0.32) - 16} y={WATER + Math.max(d * 0.55, 60)} text-anchor="end" class="depth">
 				{f.weeks} weeks
 			</text>
@@ -68,16 +68,16 @@
 		<text x={films[1].cx} y={WATER - 240} text-anchor="middle" class="name">{films[1].title}</text>
 		<text x={films[1].cx} y={WATER - 216} text-anchor="middle" class="where">{films[1].where}</text>
 		<text x={films[1].cx} y={WATER - 70} text-anchor="middle" class="views" fill={films[1].color}>{fmt(films[1].views)} views</text>
-		<path d="M {films[1].cx} {WATER - 58} L {films[1].cx} {WATER - 14}" stroke="#1d1a17" stroke-width="2" marker-end="url(#arrow)" />
+		<path d="M {films[1].cx} {WATER - 58} L {films[1].cx} {WATER - 14}" stroke="#221f1f" stroke-width="2" marker-end="url(#arrow)" />
 		<text x={films[1].cx - 14} y={WATER - 26} text-anchor="end" class="note">the whole tip</text>
 		<defs>
 			<marker id="arrow" viewBox="0 0 10 10" refX="5" refY="9" markerWidth="8" markerHeight="8" orient="auto">
-				<path d="M 0 0 L 10 0 L 5 10 Z" fill="#1d1a17" transform="rotate(-90 5 5)" />
+				<path d="M 0 0 L 10 0 L 5 10 Z" fill="#221f1f" transform="rotate(-90 5 5)" />
 			</marker>
 		</defs>
 
 		<!-- waterline and wave marks -->
-		<line x1="0" x2={W} y1={WATER} y2={WATER} stroke="#1d1a17" stroke-width="3" />
+		<line x1="0" x2={W} y1={WATER} y2={WATER} stroke="#221f1f" stroke-width="3" />
 		{#each waves as wx (wx)}
 			<path d="M {wx} {WATER + 14} q 15 -8 30 0" fill="none" stroke="#bcdcff" stroke-width="2" opacity="0.6" />
 		{/each}
@@ -104,7 +104,7 @@
 	.name {
 		font-family: 'Bungee', system-ui, sans-serif;
 		font-size: 30px;
-		fill: #1d1a17;
+		fill: #221f1f;
 	}
 	.where {
 		font-size: 18px;
@@ -118,7 +118,7 @@
 	.note {
 		font-family: 'Walter Turncoat', cursive;
 		font-size: 18px;
-		fill: #1d1a17;
+		fill: #221f1f;
 	}
 	.depth {
 		font-family: 'Bungee', system-ui, sans-serif;
@@ -133,7 +133,7 @@
 	.axis {
 		font-family: 'Bungee', system-ui, sans-serif;
 		font-size: 16px;
-		fill: #1d1a17;
+		fill: #221f1f;
 	}
 	.axis.under {
 		fill: #dbeaff;
