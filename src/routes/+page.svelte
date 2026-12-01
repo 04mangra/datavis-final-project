@@ -8,11 +8,24 @@
 	import Icebergs from '#lib/story/Icebergs.svelte';
 	import Posters from '#lib/story/Posters.svelte';
 	import Top10Row from '#lib/story/Top10Row.svelte';
+	import { formatViews } from '#lib/story/colors.js';
 
 	let countries = $state([]);
 	let films = $state([]);
 	let top10 = $state([]);
 	let exploreMode = $state('local');
+
+	// The closing watchlist: one-country local hits with long Top 10 runs, one per country.
+	// Weeks and views are read from story_films.csv so they always match the data.
+	const WATCHLIST = [
+		'Hustler vs Scammer',
+		'The Diary of Paulina P.',
+		'Decision to Leave',
+		'Luxembourg, Luxembourg',
+		'Title Holder',
+		'Lesson in Murder'
+	];
+	const watchlist = $derived(WATCHLIST.map((t) => films.find((f) => f.title === t)).filter(Boolean));
 
 	const n = (v) => (v === '' ? null : +v);
 
@@ -101,6 +114,7 @@
 	<div class="top10-head">
 		<h2 id="top10-title">Top 10 Movies on Netflix in 2023</h2>
 		<p>Ranked by how many weeks each film was #1, added up across 93 countries' weekly Top 10s.</p>
+		<p class="top10-note">This is what the world watched together. But every country also had hits of its own that never made a list like this one, and never showed up in your feed.</p>
 	</div>
 	{#if top10.length}
 		<Top10Row films={top10} />
@@ -165,10 +179,14 @@
 		<div class="panel-text">
 			<h2>What the algorithm didn't show you</h2>
 			<p>
-				Americans did watch foreign films on Netflix in 2023: <em>Nowhere</em> from Spain, <em>AKA</em> from France,
-				<em>JUNG_E</em> from Korea. But all 20 non-English films in the US Top 10 were already hits in 30 to 93 countries.
+				Feeds and trending pages tend to show you what's already big: a trailer with millions of views gets shown to millions
+				more. A local hit with a few thousand views never gets that first push.
 			</p>
-			<p>The hits that stayed home, the ones people watched for weeks, never trended.</p>
+			<p>
+				So the foreign films that do reach the US are the ones that already went global. Americans watched <em>Nowhere</em>
+				from Spain, <em>AKA</em> from France and <em>JUNG_E</em> from Korea, but all 20 non-English films in the US Top 10 were
+				already hits in 30 to 93 countries. The hits that stayed home never trended, so they never reached you.
+			</p>
 		</div>
 	</section>
 
@@ -184,6 +202,21 @@
 			<li>Online buzz mostly goes to the global blockbusters.</li>
 			<li>If you only watch what's trending, you're missing what millions of people love.</li>
 		</ol>
+
+		<section class="watchlist" aria-labelledby="watchlist-title">
+			<h3 id="watchlist-title">Start here: six hidden hits</h3>
+			<p>Each was a Top 10 hit in only one country, where people kept watching it for weeks. Look them up.</p>
+			<ul>
+				{#each watchlist as f (f.title)}
+					<li class="ticket">
+						<span class="t-country">{f.home}</span>
+						<span class="t-title">{f.title}</span>
+						<span class="t-weeks"><b>{f.weeks} weeks</b> in the Top 10</span>
+						<span class="t-views">{f.views ? `Trailer: ${formatViews(f.views)}` : 'No trailer online'}</span>
+					</li>
+				{/each}
+			</ul>
+		</section>
 	</section>
 
 	<!-- Step 7: Data sources and authors. -->
@@ -412,6 +445,78 @@
 		background: #fff;
 		border-left: 4px solid #1d1a17;
 		box-shadow: 6px 6px 0 rgb(29 26 23 / 0.12);
+	}
+	.top10-note {
+		font-style: italic;
+	}
+	/* Closing watchlist: ticket stubs, so the takeaway becomes something to do. */
+	.watchlist {
+		width: min(64rem, 100%);
+		margin: 5rem 0 2rem;
+	}
+	.watchlist h3 {
+		margin: 0 0 0.4rem;
+		font-family: 'Bungee', system-ui, sans-serif;
+		font-size: clamp(1.4rem, 3vw, 2.1rem);
+		font-weight: 400;
+		color: #1f6fd1;
+	}
+	.watchlist > p {
+		margin: 0 auto 2rem;
+		max-width: 40rem;
+		font-size: 1.1rem;
+	}
+	.watchlist ul {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+		gap: 1.25rem;
+		text-align: left;
+	}
+	.ticket {
+		position: relative;
+		display: grid;
+		gap: 0.25rem;
+		padding: 1rem 1.25rem 1rem 1.6rem;
+		background: #fff;
+		border: 2px solid #1d1a17;
+		border-left: 10px solid #1f6fd1;
+		border-radius: 6px;
+		box-shadow: 5px 5px 0 rgb(29 26 23 / 0.15);
+	}
+	/* the torn-off notch of a ticket stub */
+	.ticket::after {
+		content: '';
+		position: absolute;
+		right: -2px;
+		top: 50%;
+		width: 1.1rem;
+		height: 1.6rem;
+		transform: translateY(-50%);
+		background: #fbf3e4;
+		border: 2px solid #1d1a17;
+		border-right: none;
+		border-radius: 1rem 0 0 1rem;
+	}
+	.t-country {
+		font-family: 'Walter Turncoat', cursive;
+		color: #1f6fd1;
+		font-size: 0.95rem;
+	}
+	.t-title {
+		font-family: 'Bungee', system-ui, sans-serif;
+		font-size: 1.15rem;
+		line-height: 1.15;
+		padding-right: 1rem;
+	}
+	.t-weeks {
+		font-size: 0.95rem;
+	}
+	.t-views {
+		font-size: 0.85rem;
+		color: #5a524a;
 	}
 	/* Quiet on purpose: the credits are reference, not part of the show. */
 	.credits {

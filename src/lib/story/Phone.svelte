@@ -16,12 +16,12 @@
 		{ title: 'Adipurush', views: 93959386, tone: '#b06ad6', vid: 'scNmYjoR-qM' }
 	];
 	const hidden = [
-		{ title: 'Hustler vs Scammer', country: 'Vietnam', weeks: 25, views: 16075, tone: '#3f8fd6', vid: 'rCfgqxLwT20' },
 		{ title: 'Face Off 6', country: 'Vietnam', weeks: 13, views: 195682, tone: '#2f6fae', vid: 'L-XhraxUsAs' },
 		{ title: 'Girls to Buy', country: 'Poland', weeks: 10, views: 469057, tone: '#4a86c2', vid: 'Yjs8Q16pKnI' },
 		{ title: 'İllegal Hayatlar', country: 'Turkey', weeks: 8, views: null, tone: '#365f8c' },
 		{ title: 'Jagun Jagun', country: 'Nigeria', weeks: 7, views: null, tone: '#2f6fae' },
-		{ title: 'Kutsal Damacana 4', country: 'Turkey', weeks: 7, views: 150264, tone: '#4a86c2', vid: 'BMznIv8jL9s' }
+		{ title: 'Kutsal Damacana 4', country: 'Turkey', weeks: 7, views: 150264, tone: '#4a86c2', vid: 'BMznIv8jL9s' },
+		{ title: 'Moo 2', country: 'Thailand', weeks: 7, views: null, tone: '#365f8c' }
 	];
 	const items = $derived(variant === 'trending' ? trending : hidden);
 </script>
