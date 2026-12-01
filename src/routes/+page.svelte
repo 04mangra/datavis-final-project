@@ -122,7 +122,6 @@
 <section class="top10" aria-labelledby="top10-title">
 	<div class="top10-head">
 		<h2 id="top10-title">Top 10 Movies on Netflix in 2023</h2>
-		<p class="top10-note">This is what the world watched together. But every country also had hits of its own that never made a list like this one, and never showed up in your feed.</p>
 	</div>
 	{#if top10.length}
 		<Top10Row films={top10} />
@@ -468,13 +467,6 @@
 		background: #fff;
 		border-left: 4px solid #1d1a17;
 		box-shadow: 6px 6px 0 rgb(29 26 23 / 0.12);
-	}
-	.top10-note {
-		max-width: 48rem;
-		margin: 0;
-		color: #b3b3ae;
-		font-size: 0.95rem;
-		font-style: italic;
 	}
 	/* Closing watchlist: a fan of real cinema tickets, each with a tear-off stub. */
 	.watchlist {
