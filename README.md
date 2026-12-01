@@ -65,7 +65,7 @@ path is empty.
 
 | Path | What it holds |
 |---|---|
-| [`STORYBOARD.md`](STORYBOARD.md) | Our storyboard: the research question and each step of the story with how the visualization shows it |
+| [`STORYBOARD.md`](STORYBOARD.md) | Our storyboard: research question, audience, message, and each step of the story with how the visualization shows it |
 | [`CLAUDE.md`](CLAUDE.md) | Project rules for our AI coding assistant (Claude Code), which it reads at the start of every session: stack, story rules, data constraints, git workflow, definition of done |
 | `src/routes/+page.svelte` | The whole story (the site has one page) |
 | `src/lib/story/` | One component per scene: `MarqueeMap`, `Theater`, `Posters`, `Phone`, `Top10Row`, plus `Scrolly` and `colors.js` (the red palette and its class breaks) |
