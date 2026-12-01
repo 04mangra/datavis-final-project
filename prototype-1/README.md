@@ -15,6 +15,15 @@ never built or loaded.
 | `src/lib/components/NetflixGenres.svelte` | The scroll steps for the geography page |
 | `src/lib/components/WorldMap.svelte` | The world map those steps drive |
 | `src/lib/components/BackLink.svelte` | "Back" link used on the old pages |
+| `static/data/country_genre_summary.csv` | Genre share and "lift" per country (genre map) |
+| `static/data/film_reach.csv` | Countries, weeks, regions and best rank per film |
+| `static/data/country_profiles.csv` | Per country: top genres, local film share and its 3 most similar "twin" countries |
+| `static/data/country_reference.csv` | Region, subregion and languages for Netflix's 94 countries |
+| `static/data/netflix_2023_films_enriched.csv` | The 2023 master table the map read (the pipeline keeps its own copy in `pipeline/input/`) |
+| `static/analysis_subset.csv` | IMDb Top 250 subset from our very first idea, "what makes a movie successful" |
+
+The data files sit at the same paths they had in the site, so copying `prototype-1/` over
+the project root would put everything back where the old code expects it.
 
 To run it again, check out that commit: `git checkout 8445dd3`, then `npm run dev`
 (and `git checkout final-project` to come back).

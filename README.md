@@ -1,56 +1,156 @@
-# sv
+# Popular, but Not Viral
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+**The Netflix hits your feed never showed you.** A scrollytelling data story about the
+films in every country's 2023 Netflix Top 10, and how many YouTube trailer views they got.
+Being in a country's Top 10 is not the same as being popular online: local hits are
+nearly invisible on the internet, so viewers in the US mostly hear about foreign films
+that have already gone global.
 
-## Creating a project
+By **Julia Zaki & Pooja Mangra**, data visualization final project.
 
-If you're seeing this, you've probably already done this step. Congrats!
+- **Audience:** movie lovers in the US who find films through trailers and trending lists.
+- **Research question:** does a film's popularity on Netflix match its popularity online,
+  and how does that differ across countries?
+- **Answer:** no. Local hits get a median of 0.84M trailer views, about 34× fewer than the
+  median #1 film (28.9M).
 
-```sh
-# create a new project
-npx sv create my-app
-```
+## The story
 
-To recreate this project with the same configuration:
+The page scrolls like a Pudding story: text boxes pass over a sticky graphic, with one
+change per step. There are two charts; every other scene is an illustration.
 
-```sh
-# recreate this project
-npx sv@1.3.0 create --template minimal --no-types --install npm movie-vis
-```
+| Step | Scene | What it shows |
+|---|---|---|
+| Exposition | Netflix-style Top 10 row | The films the whole world watched together in 2023 |
+| Rising action | **Chart 1: marquee world map** | Each country's #1 film, lit by trailer views. Switching to each country's biggest *local* hit turns much of the map dark |
+| Climax | Icebergs | *Trolls* (US only, 7 weeks, 36.4M views) vs. *Hustler vs Scammer* (Vietnam only, 25 weeks, 16K views): tip = trailer views, body = weeks in the Top 10 |
+| Not just a few films | **Chart 2: theater seats** | All 2,676 films, one seat each. Front rows are one-country hits, back rows are hits in 31+ countries; seats glow by trailer views. Toggle: local films only |
+| Falling action | Poster wall, "Not trending" phone | Where this happens, and the local hits the algorithm never surfaced |
+| Conclusion | Explorable map, watchlist | Takeaways, the map free to explore, and six hidden hits to look up |
 
-## Adding features
+Color means the same thing everywhere: **gold** = global film, **blue** = local film,
+**brightness** = trailer views (log scale), **dashed** = no trailer found.
 
-Add features to your project with `sv add`:
-
-```sh
-npx sv add
-```
-
-For example, to add Tailwind CSS:
-
-```sh
-npx sv add tailwindcss
-```
-
-## Developing
-
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+## Run it
 
 ```sh
-npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
+npm install
+npm run dev        # http://localhost:5173
 ```
 
-## Building
-
-To create a production version of your app:
+No API keys are needed to run the site: all data and images are committed.
 
 ```sh
-npm run build
+npm run build      # production build
+npm run preview    # serve the build locally
 ```
 
-You can preview the production build with `npm run preview`.
+## Built with
 
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+- [SvelteKit](https://svelte.dev/docs/kit) and Svelte 5 (runes)
+- [D3](https://d3js.org) for scales, color, the map projection, CSV loading and hover
+- [Scrollama](https://github.com/russellsamora/scrollama) for scroll steps
+- [topojson-client](https://github.com/topojson/topojson-client) and
+  [world-atlas](https://github.com/topojson/world-atlas) for country shapes
+- Python (`requests`, `python-dotenv`) and Node for the data pipeline
+- Fonts: Bungee, Bungee Shade, Walter Turncoat, Source Serif 4, Bebas Neue (Google Fonts)
+
+## Project layout
+
+| Path | What it holds |
+|---|---|
+| `src/routes/+page.svelte` | The whole story (the site has one page) |
+| `src/lib/story/` | One component per scene: `MarqueeMap`, `Icebergs`, `Theater`, `Posters`, `Phone`, `Top10Row`, plus `Scrolly` and `colors.js` |
+| `static/data/` | The CSV files the page loads (see below) |
+| `static/posters/`, `static/thumbs/`, `static/top10/` | Film posters and trailer thumbnails |
+| `pipeline/` | Scripts that fetch and build the data; raw API responses are cached in `pipeline/raw/` |
+| `prototype-1/` | Our first version (genre map) and the data only it used |
+
+## Data
+
+### Sources
+
+| Source | What we took | Link |
+|---|---|---|
+| Netflix Top 10 | Weekly Top 10 films for each country, 2023 | https://top10.netflix.com |
+| TMDB (The Movie Database) API | Genres, original language, production country, release year, posters, and each film's list of trailers | https://developer.themoviedb.org/docs |
+| YouTube Data API v3 | View counts and thumbnails of each film's most-viewed official trailer, pulled November 2026 | https://developers.google.com/youtube/v3 |
+| ISO country regions | Region and subregion per country | https://github.com/lukes/ISO-3166-Countries-with-Regional-Codes |
+| Country languages | Main languages per country | https://github.com/mledoze/countries |
+
+This product uses the TMDB API but is not endorsed or certified by TMDB.
+
+### Files in `static/data/`
+
+| File | Rows | What it is | Used by |
+|---|---|---|---|
+| `final_project_data.csv` | 49,290 | The master table: one row per country × week × rank in 2023 (93 countries × 53 weeks × 10 ranks; 2,676 films). Each film's genre, origin, language and local flag, plus its most-viewed trailer (`most_viewed_video_id`, `most_viewed_views`, `trailer_status`) | Build scripts |
+| `story_films.csv` | 2,676 | One row per film: countries charted in, weeks in the Top 10, trailer views, local or not | Theater, phone, watchlist |
+| `story_countries.csv` | 93 | One row per country: #1 film, biggest local hit, trailer views for both, median trailer views | Marquee map, poster wall |
+| `exposition_countries.csv` | 93 | Each country's #1 film (most weeks at #1, ties broken alphabetically) with its numeric ISO code for the map | `build_story_data.mjs` |
+| `top10_films.csv` | 10 | The films with the most weeks at #1, added up across all countries | Netflix Top 10 row |
+
+### How the data was built
+
+1. **Netflix Top 10:** filtered to films (no TV) in 2023. Russia is in the country list
+   but has no 2023 data, because Netflix left Russia in 2022, so the story covers 93 countries.
+2. **Joined to TMDB by title:** the year a film first charted picks between films with the
+   same title, and unmatched titles were fixed by hand. 2,503 films matched exactly, 120
+   matched an alternate title (marked for checking), 8 matched with no genre, 45 had no match.
+3. **Joined to the country table** on `country_iso2` for region and languages.
+4. **Local flag:** a film is *local* when its TMDB production country is the country whose
+   Top 10 it appears in.
+5. **Trailer views:** only YouTube videos that TMDB lists as an *official* "Trailer", in
+   English, the film's original language, or with no language tag. The most-viewed one wins.
+   Of 2,676 films: 1,918 have views, 704 have no official trailer, 45 had no TMDB match,
+   7 trailers are no longer available, 2 hide their views. These films are kept and shown
+   as "no trailer".
+
+### Data constraints
+
+- Every CSV value loads as a string: convert numbers before using them.
+- One row of the master table is one film in one country in one week, not one film.
+- The local flag is `"True"`/`"False"` in `final_project_data.csv` but `"true"`/`"false"`
+  in `story_films.csv` and `story_countries.csv`.
+- A blank view count means "no trailer", never 0. `trailer_status` says why.
+- Trailer views are lifetime totals pulled in November 2026, not 2023 views.
+- In `story_films.csv`, `weeks` is summed over every country a film charted in; it equals
+  weeks in one country only when `n_countries` is 1.
+- A few local flags depend on TMDB's production-country data and may be wrong. Trailer
+  views measure YouTube only, not all of social media.
+
+### Rebuilding the data
+
+API keys go in a `.env` file at the project root (gitignored, never committed):
+
+```sh
+TMDB_API_KEY=...
+YOUTUBE_API_KEY=...
+```
+
+```sh
+pip install -r pipeline/requirements.txt
+python pipeline/fetch_netflix_trailers.py   # adds trailer views -> pipeline/output/final_project_data.csv
+cp pipeline/output/final_project_data.csv static/data/
+node pipeline/build_story_data.mjs          # -> static/data/story_films.csv, story_countries.csv
+python pipeline/build_top10.py              # -> pipeline/output/top10_films.csv + static/top10/
+cp pipeline/output/top10_films.csv static/data/
+python pipeline/fetch_posters.py            # -> static/posters/, static/thumbs/
+```
+
+Every raw API response is cached in `pipeline/raw/`, so rerunning a script never repeats a
+request it has already made. If YouTube's daily quota runs out, rerun the same script the
+next day and it picks up where it stopped.
+
+## Prototype 1
+
+Our first version asked which genres each country watches more than the world average,
+shown on a scrolling world map. We replaced it when we changed our question to popularity
+vs. virality. Its code and the data files only it used are kept in
+[`prototype-1/`](prototype-1/); see its README for how to view it.
+
+## Credits
+
+Julia Zaki & Pooja Mangra. Data from Netflix, TMDB and YouTube (see [Sources](#sources)).
+Film posters and trailer thumbnails belong to their owners and are used for this
+educational project only.
