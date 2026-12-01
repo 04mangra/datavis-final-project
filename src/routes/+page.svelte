@@ -63,7 +63,7 @@
 		'The Diary of Paulina P.',
 		'Decision to Leave',
 		'Luxembourg, Luxembourg',
-		'Title Holder',
+		'Thunder Monk',
 		'Lesson in Murder'
 	];
 	const TICKET_PAPER = ['#ffd23f', '#ffb3c1', '#9fd3ff', '#b8e986', '#ffc58a', '#d9c2ff'];

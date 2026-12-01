@@ -23,7 +23,7 @@ change per step. There are two charts; every other scene is an illustration.
 
 | Step | Scene | What it shows |
 |---|---|---|
-| Exposition | Netflix-style Top 10 row | The films the whole world watched together in 2023 |
+| Exposition | Netflix-style Top 10 row | The US's top films of 2023: mostly global blockbusters with millions of trailer views. Then: what about the rest of the world? |
 | Rising action | **Chart 1: marquee world map** | Each country's #1 film, lit by trailer views. Switching to each country's biggest *local* hit turns much of the map dark |
 | Climax | Icebergs | *Trolls* (US only, 7 weeks, 36.4M views) vs. *Hustler vs Scammer* (Vietnam only, 25 weeks, 16K views): tip = trailer views, body = weeks in the Top 10 |
 | Not just a few films | **Chart 2: theater seats** | All 2,676 films, one seat each. Front rows are one-country hits, back rows are hits in 31+ countries; seats glow by trailer views. Toggle: local films only |
@@ -113,7 +113,7 @@ This product uses the TMDB API but is not endorsed or certified by TMDB.
 | `story_films.csv` | 2,676 | One row per film: countries charted in, weeks in the Top 10, trailer views, local or not | Theater, phone, watchlist |
 | `story_countries.csv` | 93 | One row per country: #1 film, biggest local hit, trailer views for both, median trailer views | Marquee map, poster wall |
 | `exposition_countries.csv` | 93 | Each country's #1 film (most weeks at #1, ties broken alphabetically) with its numeric ISO code for the map | `build_story_data.mjs` |
-| `top10_films.csv` | 10 | The films with the most weeks at #1, added up across all countries | Netflix Top 10 row |
+| `top10_films.csv` | 10 | The US's top 10 films of 2023, ranked by points summed over every week (10 for #1 down to 1 for #10), with trailer views and countries reached | Netflix Top 10 row |
 
 ### How the data was built
 

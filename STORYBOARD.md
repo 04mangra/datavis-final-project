@@ -43,11 +43,12 @@ trending lists and "top picks" from critics and creators. It's easy to assume th
 everyone is watching are the same films everyone is talking about online. That's the belief
 we start with, and the one we set out to test.
 
-**Visualization.** The story opens on a familiar moment: picking a movie on Netflix and
-settling it with whatever has the most buzz online. Then comes a Netflix-style row of the
-2023 Top 10, the films that spent the most weeks at #1 across 93 countries. It looks like
-the Netflix home screen, so it's familiar right away, and it ends on a question: *How many
-of these did your feed ever show you?*
+**Visualization.** The story opens on a familiar moment: facing Netflix's wall of posters
+and picking whatever has the most buzz online. Then comes a Netflix-style row of the US's
+top 10 films of 2023, ranked by points summed over every week of the US Top 10. They are
+mostly global blockbusters whose trailers have millions of views. The intro then turns to
+the rest of the world (does the buzz reflect what people actually watch there?) and the row
+ends on a question: *How many of these did your feed ever show you?*
 
 ### 2. Rising action: everyone's watching the same thing... right?
 
@@ -115,7 +116,7 @@ movie lovers to go beyond what's trending and explore more of the world's cinema
 
 **Visualization.** The main message as a headline, three takeaways, and the marquee map
 again, now free to explore by country. The story ends with "Six hidden hits to look up":
-cinema tickets for one-country hits from Vietnam, Croatia, South Korea, Ukraine, Egypt and
+cinema tickets for one-country hits from Vietnam, Croatia, South Korea, Ukraine, Thailand and
 Japan, turning the message into something readers can act on.
 
 Takeaways:
