@@ -12,14 +12,19 @@ Authors: Julia Zaki & Pooja Mangra.
   data marks with {#each}.
 - Scrollama for the scroll steps; topojson-client + world-atlas for the map.
 - Import from `src/lib` with the `#lib/...` alias.
+- Static site (`@sveltejs/adapter-static`, every page prerendered). Every pushed commit on
+  `main` deploys to GitHub Pages (`.github/workflows/deploy.yml`) at
+  https://04mangra.github.io/datavis-final-project/. Paths to `static/` files must go
+  through `asset()` so they work under that base path.
 
 ## File layout
 - `src/routes/+page.svelte`: the whole story (the site has one page). Section order:
-  intro + Netflix Top 10 row, marquee map, icebergs, theater, poster wall, "Not trending"
-  phone, conclusion + watchlist, data sources & authors.
-- `src/lib/story/`: one component per scene (`MarqueeMap`, `Icebergs`, `Theater`,
+  intro + US Netflix Top 10 row, marquee map (on a red carpet), three-film comparison, theater seats (red carpet), poster wall, "Not trending" phone, conclusion
+  (explorable map, takeaways, ticket watchlist), data sources & authors.
+- `src/lib/story/`: one component per scene (`MarqueeMap`, `Theater`,
   `Posters`, `Phone`, `Top10Row`), `Scrolly` (sticky graphic + text boxes) and
-  `colors.js` (palette, glow scale, `formatViews`).
+  `colors.js` (the red sequential palette `SEQ_REDS`, its class breaks and helpers
+  `shareRed`, `weeksRed`, `viewsRed`, plus `formatViews`).
 - `static/data/`: CSVs the page loads. `static/posters`, `static/thumbs`, `static/top10`:
   downloaded images, committed so no API key is needed to run the site.
 - `pipeline/`: Python and Node scripts that fetch and build the data. Raw API responses
@@ -33,9 +38,15 @@ Authors: Julia Zaki & Pooja Mangra.
 - One change per scroll step.
 - Look: Pudding-style text boxes over sticky graphics; cream page (#fbf3e4), big, fun and
   loud type (Bungee, Bungee Shade, Walter Turncoat, Source Serif 4). Credits stay quiet.
-- Color has one meaning everywhere: gold = global film, blue = local film, brightness =
-  trailer views (log scale, 200K to 60M, `glowColor` in `colors.js`), dashed = no trailer.
-  Gold is under 3:1 contrast on cream, so it always comes with a label or tooltip.
+- One color rule everywhere: a single red sequential scale (`SEQ_REDS`, six classes),
+  where darker always means more. Each chart's legend names what "more" is:
+  - map, top film: how many countries share that film (`SHARE_BREAKS`)
+  - map, biggest local hit: weeks in that country's Top 10 (`WEEK_BREAKS`)
+  - theater: YouTube trailer views (`VIEW_BREAKS`, log-spaced, 0.6M to 60M)
+- No data is light gray (`#e2ddd5`); on the map, hatched = no local film in that
+  country's Top 10. Pale gold marks only "where the three were made" on the map's origin
+  step, always with a label. No trailer = an empty seat in the theater, "no trailer" on
+  the phone.
 - Every number in the text must come from the data files. Recheck it when data changes.
 
 ## Data constraints
@@ -53,7 +64,7 @@ booleans before use.
   country it charted in.
 - `most_viewed_views` is blank in 5,588 rows. Use `trailer_status` to say why: ok,
   no_trailer, no_tmdb_match, video_unavailable, views_hidden. Blank views mean
-  "no trailer", never 0. Keep these films in counts and draw them dashed.
+  "no trailer", never 0. Keep these films in counts and show them as "no trailer" (an empty seat in the theater).
 - Trailer views: the most-viewed official YouTube trailer per film (TMDB videos, type
   Trailer, official, language en / original / untagged). Same value in every row of a
   film. Pulled November 2026, so they are lifetime totals, not 2023 views.
@@ -72,6 +83,7 @@ booleans before use.
 ## Git workflow
 - Two people push to `final-project`. Run `git fetch` before pushing; if the branch is
   behind, rebase onto the remote and check the page still loads before pushing.
+- The live site only updates when `main` changes. Ask before pushing to `main`.
 - After checking each working feature, remind us to commit. Prefer small,
   single-purpose commits with clear messages.
 - If restoring an old version, explain what will be discarded first.

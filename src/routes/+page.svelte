@@ -8,7 +8,6 @@
 	import Phone from '#lib/story/Phone.svelte';
 	import Posters from '#lib/story/Posters.svelte';
 	import Top10Row from '#lib/story/Top10Row.svelte';
-	import Icebergs from '#lib/story/Icebergs.svelte';
 	import { formatViews } from '#lib/story/colors.js';
 
 	let countries = $state([]);
@@ -215,19 +214,6 @@
 		{/if}
 
 	</div>
-
-	<!-- After the map: the three local hits as icebergs (views above water, weeks below). -->
-	<section class="scene" id="icebergs">
-		<Icebergs />
-		<div class="scene-box">
-			<h2>Popular, but invisible online</h2>
-			<p>
-				Each of these films was its country's biggest local hit. Above the water: how many people watched its trailer. Below:
-				how many weeks it stayed in the Top 10.
-			</p>
-			<p class="pull"><em>Hustler vs Scammer</em> went the deepest, but its tip barely breaks the surface.</p>
-		</div>
-	</section>
 
 	<!-- Between the map and the theater: three local hits side by side, Netflix style. -->
 	{#if compare.length === 3}
@@ -510,46 +496,6 @@
 			padding-left: calc(20rem + 4vw);
 			padding-right: 1.5vw;
 		}
-	}
-	/* The iceberg scene: full screen, blue sea and sky. */
-	.scene {
-		position: relative;
-		width: 100vw;
-		height: 100vh;
-		min-height: 40rem;
-		margin-inline: calc(50% - 50vw);
-		/* One unit of the 1440x900 iceberg drawing, which scales to fit the scene
-		   (preserveAspectRatio meet), so the box can follow the drawing. */
-		container-type: size;
-		--u: min(100cqw / 1440, 100cqh / 900);
-	}
-	.scene-box {
-		position: absolute;
-		/* waterline is 50 units above centre; start 40 units below it, under its labels */
-		top: calc(50% - 10 * var(--u));
-		left: calc(50% - 696 * var(--u)); /* lines up with the waterline labels */
-		max-width: 22rem;
-		padding: 1.25rem 1.5rem;
-		background: #fff;
-		border-left: 4px solid #1f6fd1;
-		box-shadow: 6px 6px 0 rgb(11 42 85 / 0.15);
-		color: #221f1f;
-		line-height: 1.5;
-	}
-	.scene-box h2 {
-		margin: 0 0 0.75rem;
-		font-size: clamp(1.4rem, 2.4vw, 2rem);
-		color: #0b2a55;
-	}
-	.scene-box p {
-		margin: 0 0 0.75rem;
-	}
-	.scene-box p:last-child {
-		margin-bottom: 0;
-	}
-	.scene-box .pull {
-		font-weight: 700;
-		color: #1f6fd1;
 	}
 	/* The comparison page: the intro's Netflix look (black, Helvetica, Netflix red). */
 	.compare {

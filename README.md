@@ -8,6 +8,8 @@ that have already gone global.
 
 By **Julia Zaki & Pooja Mangra**, data visualization final project.
 
+**Live site:** https://04mangra.github.io/datavis-final-project/
+
 - **Audience:** movie lovers in the US who find films through trailers and trending lists.
 - **Research question:** does a film's popularity on Netflix match its popularity online,
   and how does that differ across countries?
@@ -23,15 +25,17 @@ change per step. There are two charts; every other scene is an illustration.
 
 | Step | Scene | What it shows |
 |---|---|---|
-| Exposition | Netflix-style Top 10 row | The US's top films of 2023: mostly global blockbusters with millions of trailer views. Then: what about the rest of the world? |
-| Rising action | **Chart 1: marquee world map** | Each country's #1 film, lit by trailer views. Switching to each country's biggest *local* hit turns much of the map dark |
-| Climax | Icebergs | *Trolls* (US only, 7 weeks, 36.4M views) vs. *Hustler vs Scammer* (Vietnam only, 25 weeks, 16K views): tip = trailer views, body = weeks in the Top 10 |
-| Not just a few films | **Chart 2: theater seats** | All 2,676 films, one seat each. Front rows are one-country hits, back rows are hits in 31+ countries; seats glow by trailer views. Toggle: local films only |
-| Falling action | Poster wall, "Not trending" phone | Where this happens, and the local hits the algorithm never surfaced |
-| Conclusion | Explorable map, watchlist | Takeaways, the map free to explore, and six hidden hits to look up |
+| Exposition | Netflix-style Top 10 row | The US's top 10 films of 2023: mostly global blockbusters with millions of trailer views. Then: what about the rest of the world? |
+| Rising action | **Chart 1: marquee world map** (on a red carpet) | Each country's top film, darker the more countries share it. The three biggest (*Paw Patrol*, *F9*, *The Grinch*) were all made in the US and top 42 of 93 countries. Then each country's biggest *local* hit, darker the more weeks it spent in the Top 10 |
+| Climax | Netflix-style comparison page | India's, Vietnam's and the US's biggest local hits side by side. *Hustler vs Scammer* lasted 25 weeks in Vietnam with 16K trailer views; *Sing 2* has 49.7M and *Tu Jhoothi Main Makkaar* 78.2M |
+| Not just a few films | **Chart 2: theater seats** (red carpet) | All 2,676 films, one seat each. Front rows are one-country hits, back rows are hits in 31+ countries; darker seat = more trailer views, empty seat = no trailer. Empty seats thin out toward the back (36% to 10%) |
+| Falling action | Poster wall, "Not trending" phone | South Korea, Poland and Vietnam watch quietly; India is the exception (63% local films, 16.7M median views). Then the local hits the algorithm never surfaced |
+| Conclusion | Explorable map, ticket watchlist | Takeaways, the map free to explore (top film / biggest local hit), and six hidden hits to look up |
 
-Color means the same thing everywhere: **gold** = global film, **blue** = local film,
-**brightness** = trailer views (log scale), **dashed** = no trailer found.
+**Color:** one red scale everywhere, and darker always means more. Each legend says what
+"more" is: countries sharing the film or weeks in the Top 10 on the map, trailer views in
+the theater (log scale, 0.6M to 60M). Light gray = no data, hatched = no local film in
+that country's Top 10, empty seat = no trailer found.
 
 ## Run it
 
@@ -49,9 +53,13 @@ npm run dev        # open http://localhost:5173
 No API keys are needed to run the site: all data and images are committed.
 
 ```sh
-npm run build      # production build
+npm run build      # static production build in build/
 npm run preview    # serve the build locally
 ```
+
+The site is a static build (`@sveltejs/adapter-static`). Every push to `main` rebuilds it
+and publishes it to GitHub Pages with `BASE_PATH=/datavis-final-project`; locally the base
+path is empty.
 
 ## Project layout
 
@@ -60,10 +68,11 @@ npm run preview    # serve the build locally
 | [`STORYBOARD.md`](STORYBOARD.md) | Our storyboard: research question, audience, message, and each step of the story with how the visualization shows it |
 | [`CLAUDE.md`](CLAUDE.md) | Project rules for our AI coding assistant (Claude Code), which it reads at the start of every session: stack, story rules, data constraints, git workflow, definition of done |
 | `src/routes/+page.svelte` | The whole story (the site has one page) |
-| `src/lib/story/` | One component per scene: `MarqueeMap`, `Icebergs`, `Theater`, `Posters`, `Phone`, `Top10Row`, plus `Scrolly` and `colors.js` |
+| `src/lib/story/` | One component per scene: `MarqueeMap`, `Theater`, `Posters`, `Phone`, `Top10Row`, plus `Scrolly` and `colors.js` (the red palette and its class breaks) |
 | `static/data/` | The CSV files the page loads (see below) |
 | `static/posters/`, `static/thumbs/`, `static/top10/` | Film posters and trailer thumbnails |
 | `pipeline/` | Scripts that fetch and build the data; raw API responses are cached in `pipeline/raw/` |
+| `.github/workflows/deploy.yml` | Builds the site and publishes it to GitHub Pages on every push to `main` |
 | [`prototype-1/`](prototype-1/) | Our first version (genre map) and the data only it used |
 
 ## Built with
@@ -73,6 +82,7 @@ npm run preview    # serve the build locally
 | Library | Version | Used for |
 |---|---|---|
 | [SvelteKit](https://svelte.dev/docs/kit) | 3.0 | App framework and dev server |
+| [adapter-static](https://svelte.dev/docs/kit/adapter-static) | 4.0 | Prerendered static build for GitHub Pages |
 | [Svelte](https://svelte.dev) | 5.57 | Components, with runes (`$state`, `$derived`, `$props`) |
 | [Vite](https://vite.dev) | 8.3 | Build tool behind SvelteKit |
 | [D3](https://d3js.org) | 7.9 | Scales, color interpolation, map projection, CSV loading, Delaunay hover |
@@ -110,8 +120,8 @@ This product uses the TMDB API but is not endorsed or certified by TMDB.
 | File | Rows | What it is | Used by |
 |---|---|---|---|
 | `final_project_data.csv` | 49,290 | The master table: one row per country × week × rank in 2023 (93 countries × 53 weeks × 10 ranks; 2,676 films). Each film's genre, origin, language and local flag, plus its most-viewed trailer (`most_viewed_video_id`, `most_viewed_views`, `trailer_status`) | Build scripts |
-| `story_films.csv` | 2,676 | One row per film: countries charted in, weeks in the Top 10, trailer views, local or not | Theater, phone, watchlist |
-| `story_countries.csv` | 93 | One row per country: #1 film, biggest local hit, trailer views for both, median trailer views | Marquee map, poster wall |
+| `story_films.csv` | 2,676 | One row per film: countries charted in, weeks in the Top 10, trailer views, local or not | Theater, watchlist |
+| `story_countries.csv` | 93 | One row per country: #1 film, biggest local hit, trailer views for both, median trailer views | Marquee map, comparison page |
 | `exposition_countries.csv` | 93 | Each country's #1 film (most weeks at #1, ties broken alphabetically) with its numeric ISO code for the map | `build_story_data.mjs` |
 | `top10_films.csv` | 10 | The US's top 10 films of 2023, ranked by points summed over every week (10 for #1 down to 1 for #10), with trailer views and countries reached | Netflix Top 10 row |
 

@@ -23,16 +23,20 @@ By Julia Zaki & Pooja Mangra
 
 A long scrolling story in the style of The Pudding: text boxes scroll over a sticky graphic,
 and each step changes only one thing. There are only two charts (the marquee world map and
-the theater seats); every other scene is an illustration.
+the theater seats); every other scene is an illustration. Both charts sit on a red carpet,
+like a movie premiere.
 
-Color means the same thing in every scene:
+Color follows one rule in every scene: a single red scale where **darker always means
+more**, and each chart's legend says what "more" is.
 
-| Color | Meaning |
+| Where | Darker red means |
 |---|---|
-| Gold | Global film |
-| Blue | Local film (made in the country whose Top 10 it is in) |
-| Brightness | YouTube trailer views (log scale, 200K to 60M) |
-| Dashed outline | No trailer found |
+| Map, top film | More countries share that film as their top film |
+| Map, biggest local hit | More weeks in that country's Top 10 |
+| Theater seats | More YouTube trailer views (log scale, 0.6M to 60M+) |
+
+Light gray = no data. Hatched = no local film in that country's Top 10. An empty seat =
+no trailer found.
 
 ## The story, step by step
 
@@ -57,14 +61,15 @@ familiar global blockbusters, and they're just as big online. But when we look a
 country watches from its own film industry, the picture changes. Many of the films people
 love most at home barely exist online.
 
-**Visualization (Chart 1).** A world map styled as a cinema marquee shows each country's
-#1 film, glowing brighter the more trailer views it got. At first almost every country is
-lit. As the reader scrolls, the map switches to each country's biggest local hit, and much
-of it goes dark. Vietnam and the US are called out to compare directly.
+**Visualization (Chart 1).** A world map styled as a cinema marquee, on a red carpet,
+shows each country's top film of the year. The darker a country, the more countries share
+its top film, and hovering shows which film it is. The next step points out that the three
+biggest patches, *Paw Patrol: The Movie*, *F9* and *The Grinch*, were all made in the US:
+they are the top film in 42 of 93 countries, with 28.9M, 55.9M and 52.4M trailer views.
+Then the map switches to each country's biggest local hit, now shaded by how many weeks it
+spent in that country's Top 10. India, Vietnam and the US are picked out for the next scene.
 
-- Only 30 different films hold the #1 spot; the median #1 film has 28.9M trailer views.
-- 59 of 93 countries had a local film in their Top 10. Their median is 0.84M views, about
-  34× less, and 20 have no trailer at all.
+- 59 of 93 countries had a local film in their Top 10; 18 of those hits stayed 7 weeks or more.
 
 ### 3. Climax: popular, but invisible online
 
@@ -73,11 +78,13 @@ almost unnoticed on the internet. Meanwhile, a film that is popular in just one 
 the US, can have millions of online views simply because of where it's from. Being popular
 isn't the same as being viral.
 
-**Visualization.** Two icebergs fill the screen. The tip above the water shows trailer views;
-the body below shows weeks in the Top 10.
+**Visualization.** A Netflix-style page puts three countries' biggest local hits side by
+side, each with its poster, its weeks in the Top 10 and its trailer views, and ends on the
+title line: *Popular, but not viral.*
 
-- *Trolls*: a hit only in the US, 7 weeks, a big tip of 36.4M views.
-- *Hustler vs Scammer*: a hit only in Vietnam, 25 weeks, a tiny tip of 16K views.
+- *Tu Jhoothi Main Makkaar* (India): 9 weeks, 78.2M views.
+- *Sing 2* (US): 13 weeks, 49.7M views.
+- *Hustler vs Scammer* (Vietnam): 25 weeks, the longest run of any local hit, but only 16K views.
 
 ### 4. It's not just a few films
 
@@ -87,12 +94,15 @@ group, stay mostly invisible.
 
 **Visualization (Chart 2).** A theater seen from the stage gives every Top 10 film one seat:
 2,676 seats. Front rows are films that were a hit in one country; back rows are hits in 31+
-countries. Each seat glows by its trailer views. A legend under the stage explains the
-seats, and a switch shows local films only.
+countries. The darker the seat, the more trailer views it has; an empty seat means no
+trailer at all. A legend under the stage explains the seats, and hovering a seat shows the
+film.
 
 - 1,119 films were a Top 10 hit in just one country. Their median trailer has 0.9M views,
   and 36% have no trailer we could find.
-- Films in 11 to 30 countries have a median of 4.7M views, about 5× more.
+- Moving back, the empty seats thin out: 36%, 29%, 24%, 19%, and just 10% at the back.
+- Films in 11 to 30 countries have a median of 4.7M views, about 5× more; at 31+ countries
+  it levels off at 3.6M.
 
 ### 5. Falling action: where does this happen, and what's hidden from you?
 
@@ -102,8 +112,9 @@ of us. What we see as "trending" is only the small part of world cinema that has
 gone global.
 
 **Visualization.** A theater lobby wall shows four countries as film posters, each starring
-its biggest local hit. South Korea, Poland and Vietnam sit in dim light; India, whose films
-get far more trailer views, is in the spotlight. Then a phone shows a "Not trending" page:
+its biggest local hit. South Korea, Poland and Vietnam sit in dim light; India is in the
+spotlight with *Tu Jhoothi Main Makkaar*: 63% of its Top 10 films are Indian and their
+trailers have a median of 16.7M views, so local doesn't always mean invisible. Then a phone shows a "Not trending" page:
 local hits that ran for weeks but have few or no trailer views. The text explains why:
 feeds push what's already big, and all 20 non-English films in the US Top 10 were already
 hits in 30 to 93 countries.
@@ -115,7 +126,8 @@ share of it. Some of the most-loved films are hiding in plain sight. We hope thi
 movie lovers to go beyond what's trending and explore more of the world's cinema and art.
 
 **Visualization.** The main message as a headline, three takeaways, and the marquee map
-again, now free to explore by country. The story ends with "Six hidden hits to look up":
+again, now free to explore by country (switching between top film and biggest local hit).
+The story ends with "Six hidden hits to look up":
 cinema tickets for one-country hits from Vietnam, Croatia, South Korea, Ukraine, Thailand and
 Japan, turning the message into something readers can act on.
 
