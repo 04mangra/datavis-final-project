@@ -81,3 +81,7 @@ booleans before use.
 - Every scene renders at 1440×900 with no overlapping text; check with a screenshot.
 - Numbers in the text match the data files.
 - Data sources and authors are named in the credits.
+
+## Working with us
+- Never make assumptions. Before building anything, ask clarifying questions about every
+  open decision (content, data choices, design, behaviour), and wait for the answers.
