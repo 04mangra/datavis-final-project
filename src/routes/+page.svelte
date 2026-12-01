@@ -663,6 +663,17 @@
 	.panel.wide .panel-text p {
 		margin-inline: auto;
 	}
+	/* "Who watches quietly?": the text gets one full screen of cream, centred both ways,
+	   with the poster wall directly below. */
+	#posters {
+		margin-top: 0;
+		gap: 0;
+	}
+	#posters .panel-text {
+		min-height: 100vh;
+		display: grid;
+		place-content: center;
+	}
 	.conclusion {
 		margin: 12rem 0 6rem;
 		display: grid;

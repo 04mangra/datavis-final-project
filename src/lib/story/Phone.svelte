@@ -16,12 +16,12 @@
 		{ title: 'Adipurush', views: 93959386, tone: '#b06ad6', vid: 'scNmYjoR-qM' }
 	];
 	const hidden = [
-		{ title: 'Face Off 6', country: 'Vietnam', weeks: 13, views: 195682, tone: '#2f6fae', vid: 'L-XhraxUsAs' },
-		{ title: 'Girls to Buy', country: 'Poland', weeks: 10, views: 469057, tone: '#4a86c2', vid: 'Yjs8Q16pKnI' },
-		{ title: 'İllegal Hayatlar', country: 'Turkey', weeks: 8, views: null, tone: '#365f8c' },
-		{ title: 'Jagun Jagun', country: 'Nigeria', weeks: 7, views: null, tone: '#2f6fae' },
-		{ title: 'Kutsal Damacana 4', country: 'Turkey', weeks: 7, views: 150264, tone: '#4a86c2', vid: 'BMznIv8jL9s' },
-		{ title: 'Moo 2', country: 'Thailand', weeks: 7, views: null, tone: '#365f8c' }
+		{ title: 'Face Off 6', country: 'Vietnam', weeks: 13, views: 195682, tone: '#b81d24', vid: 'L-XhraxUsAs' },
+		{ title: 'Girls to Buy', country: 'Poland', weeks: 10, views: 469057, tone: '#c4483e', vid: 'Yjs8Q16pKnI' },
+		{ title: 'İllegal Hayatlar', country: 'Turkey', weeks: 8, views: null, tone: '#7c0206' },
+		{ title: 'Jagun Jagun', country: 'Nigeria', weeks: 7, views: null, tone: '#b81d24' },
+		{ title: 'Kutsal Damacana 4', country: 'Turkey', weeks: 7, views: 150264, tone: '#c4483e', vid: 'BMznIv8jL9s' },
+		{ title: 'Moo 2', country: 'Thailand', weeks: 7, views: null, tone: '#7c0206' }
 	];
 	const items = $derived(variant === 'trending' ? trending : hidden);
 </script>
@@ -103,7 +103,7 @@
 		transform: rotate(4deg);
 		box-shadow:
 			0 0 0 3px #3a3530,
-			0 0 0 16px #4ba3ff,
+			0 0 0 16px #e50914,
 			20px 24px 0 16px rgb(34 31 31 / 0.18);
 	}
 	.side-btn {
@@ -236,7 +236,7 @@
 		font-size: 0.85rem;
 	}
 	.weeks {
-		color: #1f6fd1;
+		color: #b81d24;
 		font-weight: 800;
 		font-size: 0.78rem;
 	}

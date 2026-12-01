@@ -7,16 +7,18 @@
 	//                   their top film (darker = more), before gold/blue is introduced
 	//   mode 'origin'-> spotlight on the three most-shared top films; everything else greys out
 	//                   and the countries they were made in turn gold
-	//   mode 'top'   -> each country's top film of 2023 (most rank points: 10 for #1 ... 1 for #10)
+	//   (a country's top film = most rank points over 2023: 10 for #1 ... 1 for #10)
+	//   Any other mode value (e.g. the old 'top') falls back to the 'intro' look, so the map
+	//   is always drawn in the single-hue reds.
 	//   mode 'local' -> each country's biggest local hit (the local film with the most weeks in
 	//                   its Top 10), shaded red by those weeks (darker = more)
 	import * as d3 from 'd3';
 	import * as topojson from 'topojson-client';
 	import world from 'world-atlas/countries-50m.json';
-	import { glowColor, glowAmount, formatViews, GOLD, BLUE, GOLD_LIT, BLUE_LIT, DIM, SEQ_REDS, SHARE_LABELS, shareRed, WEEK_LABELS, weeksRed } from './colors.js';
+	import { formatViews, SEQ_REDS, SHARE_LABELS, shareRed, WEEK_LABELS, weeksRed } from './colors.js';
 
-	/** @type {{ countries: any[], films?: any[], mode?: 'intro'|'origin'|'top'|'local', highlight?: string[], explore?: boolean }} */
-	let { countries, films = [], mode = $bindable('top'), highlight = [], explore = false } = $props();
+	/** @type {{ countries: any[], films?: any[], mode?: 'intro'|'origin'|'local', highlight?: string[], explore?: boolean }} */
+	let { countries, films = [], mode = $bindable('intro'), highlight = [], explore = false } = $props();
 
 	// Sign geometry (SVG units)
 	const W = 1200;
@@ -77,20 +79,17 @@
 	}
 
 	const ORIGIN_GOLD = '#f6d77a';
-	const redMode = $derived(mode === 'intro' || mode === 'origin' || mode === 'local');
 
 	function fillFor(c) {
-		if (!c) return redMode ? NO_DATA_INTRO : '#f3eee5'; // not one of the 93 countries in this data
+		if (!c) return NO_DATA_INTRO; // not one of the 93 countries in this data
 		const v = view(c);
 		if (!v.has) return mode === 'local' ? 'url(#no-local)' : '#cfc5b5'; // no local hit
-		if (mode === 'intro') return shareRed(shareCount.get(c.top_film)) ?? NO_DATA_INTRO;
 		if (mode === 'local') return weeksRed(+v.weeks) ?? NO_DATA_INTRO;
 		if (mode === 'origin') {
 			if (originIso.has(c.country_iso2)) return ORIGIN_GOLD;
 			return top3Films.has(c.top_film) ? shareRed(shareCount.get(c.top_film)) : NO_DATA_INTRO;
 		}
-		const f = glowColor(v.views, v.local);
-		return f === 'none' ? DIM : f;
+		return shareRed(shareCount.get(c.top_film)) ?? NO_DATA_INTRO; // 'intro' (and any other value)
 	}
 
 	const CALLOUT_DX = { IN: -150, VN: 90 };
@@ -121,7 +120,7 @@
 	// countries and sits in empty space nearby; the origin step adds where it was made.
 	const SHARED_ANCHOR = { AU: [-10, 100], EG: [-40, 125], GB: [-135, -45] };
 	const shared = $derived.by(() => {
-		if (mode !== 'intro' && mode !== 'origin') return [];
+		if (mode === 'local') return [];
 		return top3.map(([film, n]) => {
 			const mine = countries.filter((c) => c.top_film === film);
 			const lead = mine.find((c) => SHARED_ANCHOR[c.country_iso2]) ?? mine[0];
@@ -170,17 +169,13 @@
 <figure class="marquee-map" bind:this={wrap}>
 	{#if explore}
 		<div class="toggle" role="radiogroup" aria-label="What the map shows">
-			<button role="radio" aria-checked={mode === 'top'} class:on={mode === 'top'} onclick={() => (mode = 'top')}>Top film</button>
+			<button role="radio" aria-checked={mode === 'intro'} class:on={mode === 'intro'} onclick={() => (mode = 'intro')}>Top film</button>
 			<button role="radio" aria-checked={mode === 'local'} class:on={mode === 'local'} onclick={() => (mode = 'local')}>Biggest local hit</button>
 		</div>
 	{/if}
 
 	<svg viewBox="0 0 {W} {H}" role="img" aria-label="World map inside a cinema marquee. Each country is lit by the YouTube trailer views of its film.">
 		<defs>
-			<filter id="map-glow" x="-10%" y="-10%" width="120%" height="120%">
-				<feGaussianBlur stdDeviation="3" result="b" />
-				<feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
-			</filter>
 			<linearGradient id="frame-red" x1="0" y1="0" x2="0" y2="1">
 				<stop offset="0" stop-color="#c8262e" />
 				<stop offset="1" stop-color="#9c1820" />
@@ -224,7 +219,6 @@
 		<g>
 			{#each features as f (f.properties.name)}
 				{@const c = byIso.get(f.id)}
-				{@const t = c && view(c).has && mode !== 'intro' ? glowAmount(view(c).views) : null}
 				<path
 					d={path(f)}
 					fill={fillFor(c)}
@@ -234,7 +228,6 @@
 					class:netflix={!!c}
 					class:faded={faded(c)}
 					class:hot={hovered && c === hovered}
-					filter={t != null && t > 0.75 ? 'url(#map-glow)' : null}
 					role={c ? 'button' : undefined}
 					tabindex={c ? 0 : undefined}
 					aria-label={c ? `${c.country_name}: ${view(c).has ? view(c).film : 'no local hit'}` : undefined}
@@ -291,12 +284,9 @@
 				<span class="film">{hv.film}</span>
 				{#if mode === 'local'}
 					<span>Local hit · {hv.weeks} {+hv.weeks === 1 ? 'week' : 'weeks'} in the Top 10</span>
-				{:else if redMode}
+				{:else}
 					{@const n = shareCount.get(hovered.top_film)}
 					<span>Top film in {n} {n === 1 ? 'country' : 'countries'} · {hv.weeks} weeks in the Top 10</span>
-				{:else}
-					<span>{hv.local ? 'Local film' : 'Global film'} · {hv.weeks} weeks in the Top 10</span>
-					<span class="views">Trailer: {formatViews(hv.views)}</span>
 				{/if}
 			{:else}
 				<span>No local film made its Top 10</span>
@@ -314,7 +304,7 @@
 					{/each}
 				</span>
 				<span class="ramp-wrap"><span class="swatch hatch"></span>no local film in its Top 10</span>
-			{:else if redMode}
+			{:else}
 				<strong>Countries sharing this top film</strong>
 				<span class="steps-key" aria-label="Six classes from 1 country to 16 or more countries">
 					{#each SEQ_REDS as col, k (col)}
@@ -325,15 +315,9 @@
 					<span class="ramp-wrap"><span class="swatch" style="background:{ORIGIN_GOLD}"></span>where the three were made</span>
 					<span class="ramp-wrap"><span class="swatch" style="background:{NO_DATA_INTRO}"></span>other countries</span>
 				{/if}
-			{:else}
-				<strong>YouTube trailer views</strong>
-				<span class="ramp-wrap"><span class="ramp" style="background:linear-gradient(90deg,{DIM},{GOLD},{GOLD_LIT})"></span>global film</span>
-				<span class="ramp-wrap"><span class="ramp" style="background:linear-gradient(90deg,{DIM},{BLUE},{BLUE_LIT})"></span>local film</span>
-				<span class="ends">dim = 200K or fewer · bright = 60M or more</span>
-				{#if mode === 'local'}<span class="ramp-wrap"><span class="swatch"></span>no local hit</span>{/if}
 			{/if}
 			{#if mode !== 'origin'}
-				<span class="ramp-wrap"><span class="swatch nodata" style={redMode ? `background:${NO_DATA_INTRO}` : ''}></span>not in the data</span>
+				<span class="ramp-wrap"><span class="swatch nodata" style="background:{NO_DATA_INTRO}"></span>not in the data</span>
 			{/if}
 		</span>
 	</figcaption>
@@ -500,9 +484,6 @@
 	.swatch.nodata {
 		background: #f3eee5;
 		border: 1px solid #d6ccbc;
-	}
-	.ends {
-		color: #5a524a;
 	}
 	.toggle {
 		display: inline-flex;

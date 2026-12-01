@@ -6,7 +6,7 @@
 		{ country: 'South Korea', film: 'Kill Boksoon', tmdb: 849869, local: 37, median: '2.4M', lit: false, tilt: -3 },
 		{ country: 'Poland', film: 'Girls to Buy', tmdb: 881764, local: 13, median: '2.8M', lit: false, tilt: 2 },
 		{ country: 'Vietnam', film: 'Hustler vs Scammer', tmdb: 1057914, local: 15, median: '3.0M', lit: false, tilt: -1.5 },
-		{ country: 'India', film: 'Mission Majnu', tmdb: 778946, local: 63, median: '16.7M', lit: true, tilt: 3 }
+		{ country: 'India', film: 'Tu Jhoothi Main Makkaar', tmdb: 611359, local: 63, median: '16.7M', lit: true, tilt: 3 }
 	];
 	// Real film posters (downloaded by pipeline/fetch_posters.py). A poster whose
 	// image is missing falls back to the typographic design.
