@@ -16,6 +16,8 @@ By **Julia Zaki & Pooja Mangra**, data visualization final project.
 
 ## The story
 
+The full storyboard, with the idea behind each step, is in [`storyboard.md`](storyboard.md).
+
 The page scrolls like a Pudding story: text boxes pass over a sticky graphic, with one
 change per step. There are two charts; every other scene is an illustration.
 
@@ -50,6 +52,19 @@ No API keys are needed to run the site: all data and images are committed.
 npm run build      # production build
 npm run preview    # serve the build locally
 ```
+
+## Project layout
+
+| Path | What it holds |
+|---|---|
+| [`storyboard.md`](storyboard.md) | Our storyboard: research question, audience, message, and each step of the story with how the visualization shows it |
+| `CLAUDE.md` | Project rules for our AI coding assistant (Claude Code): stack, story rules, data constraints, git workflow, definition of done. Kept local (gitignored), not in this repo |
+| `src/routes/+page.svelte` | The whole story (the site has one page) |
+| `src/lib/story/` | One component per scene: `MarqueeMap`, `Icebergs`, `Theater`, `Posters`, `Phone`, `Top10Row`, plus `Scrolly` and `colors.js` |
+| `static/data/` | The CSV files the page loads (see below) |
+| `static/posters/`, `static/thumbs/`, `static/top10/` | Film posters and trailer thumbnails |
+| `pipeline/` | Scripts that fetch and build the data; raw API responses are cached in `pipeline/raw/` |
+| [`prototype-1/`](prototype-1/) | Our first version (genre map) and the data only it used |
 
 ## Built with
 
