@@ -104,24 +104,27 @@
 	<p class="dek">The Netflix hits your feed never showed you</p>
 	<div class="hero-text">
 		<p>
-			We've all been there. You cozy up by the TV, ready to spend your night off immersed in an exciting new movie. But when
+			You cozy up by the TV, ready to spend your night off immersed in an exciting new movie. But when
 			you open up Netflix, there's a never-ending wall of movie posters fighting for your attention.
 		</p>
 		<p>
-			If you're anything like me, a quick scroll through social media usually settles it. Between critics' recommendations and
-			trending trailers, I tend to pick whatever I've heard the most buzz about.
+			If you're anything like me, your next pick is probably the one with the most buzz. You scroll through social media, 
+			check out critics' recommendations, and watch trending trailers. 
+			The film that everyone is talking about is usually the one you end up watching.
+			
+			In places like the USA, the most popular films are often global blockbusters, with trailers that have millions of views.
+			
 		</p>
 		<p>
-			But does buzz match what people actually watch? Netflix publishes a Top 10 for every country, so I added them up. Here
-			are the films that spent the most weeks at #1 across 93 countries in 2023:
+			But what about the rest of the world? Does the social media buzz reflect what people are actually watching in other countries? Or are there hidden gems that never make it to your feed?
 		</p>
 	</div>
 </header>
 
-<!-- Step 1b: The 2023 Top 10, Netflix style. -->
+<!-- Step 1b: The 2023 US Top 10, Netflix style. -->
 <section class="top10" aria-labelledby="top10-title">
 	<div class="top10-head">
-		<h2 id="top10-title">Top 10 Movies on Netflix in 2023</h2>
+		<h2 id="top10-title">Top 10 Movies in the US on Netflix in 2023</h2>
 	</div>
 	{#if top10.length}
 		<Top10Row films={top10} />

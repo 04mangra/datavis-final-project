@@ -1,0 +1,710 @@
+{
+  "adult": false,
+  "backdrop_path": "/v2LilmCylr3bL9TCZSj6syjowZh.jpg",
+  "belongs_to_collection": null,
+  "budget": 50000000,
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "homepage": "https://www.amancalledotto.movie",
+  "id": 937278,
+  "imdb_id": "tt7405458",
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_title": "A Man Called Otto",
+  "overview": "When a lively young family moves in next door, grumpy widower Otto Anderson meets his match in a quick-witted, pregnant woman named Marisol, leading to an unlikely friendship that turns his world upside down.",
+  "popularity": 9.7487,
+  "poster_path": "/130H1gap9lFfiTF9iDrqNIkFvC9.jpg",
+  "production_companies": [
+    {
+      "id": 4171,
+      "logo_path": "/cdwjRVcXP9zws9gkiim0KkBNs9N.png",
+      "name": "Playtone",
+      "origin_country": "US"
+    },
+    {
+      "id": 6181,
+      "logo_path": "/gYyww91VI1jdH89xpZgFFc8zN3F.png",
+      "name": "SF Studios",
+      "origin_country": "SE"
+    },
+    {
+      "id": 191075,
+      "logo_path": null,
+      "name": "Artistic Films",
+      "origin_country": "US"
+    },
+    {
+      "id": 5,
+      "logo_path": "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
+      "name": "Columbia Pictures",
+      "origin_country": "US"
+    },
+    {
+      "id": 23644,
+      "logo_path": "/wF4SeLFv2qjKQa3oS1eaGyS4Hms.png",
+      "name": "2DUX\u00b2",
+      "origin_country": "US"
+    },
+    {
+      "id": 22213,
+      "logo_path": "/qx9K6bFWJupwde0xQDwOvXkOaL8.png",
+      "name": "TSG Entertainment",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "SE",
+      "name": "Sweden"
+    },
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "release_date": "2022-12-28",
+  "revenue": 113360085,
+  "runtime": 126,
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "Spanish",
+      "iso_639_1": "es",
+      "name": "Espa\u00f1ol"
+    },
+    {
+      "english_name": "Portuguese",
+      "iso_639_1": "pt",
+      "name": "Portugu\u00eas"
+    }
+  ],
+  "status": "Released",
+  "tagline": "Fall in love with the grumpiest man in America.",
+  "title": "A Man Called Otto",
+  "video": false,
+  "vote_average": 7.736,
+  "vote_count": 3905,
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/v2LilmCylr3bL9TCZSj6syjowZh.jpg",
+        "vote_average": 6.722,
+        "vote_count": 9,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9ZznETDyfPWVugRiv0jfGrkRftw.jpg",
+        "vote_average": 6.722,
+        "vote_count": 6,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kHwVieve8p8EtLZ9iFbc0W7pjme.jpg",
+        "vote_average": 4.3,
+        "vote_count": 10,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/lTwZYbFueuH8f8gUSd7FwNIrEG8.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wUvnilQQ6LWNvSHrYZb5x4ALjL1.jpg",
+        "vote_average": 1.75,
+        "vote_count": 6,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3XEGCIZmezCGhrVMCWF0y6EfWmi.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9V3CbM7ETqmZukcOZiWu3xKc1do.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/fr8TKm0e228vaXNgL0AKrkuqzLA.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/oOclLatyYQLiur11WgvB3vuz8cd.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yyEuUm0JQyZA3hI2TwGQJQJctVc.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/axod1dmTteSVp2DMilzRmuMXto1.jpg",
+        "vote_average": 1.222,
+        "vote_count": 3,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2niw3n5507FplW0MwqL1w9hV8u1.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/7OwZXA4VS3s8dOPyK78kGWQzWeb.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eHXAya4hpy6nJkjvDdQaalgGmRy.jpg",
+        "vote_average": 0.958,
+        "vote_count": 4,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/giBTa6VLY9Fre8bVoUS0ctEC0KR.jpg",
+        "vote_average": 0.5,
+        "vote_count": 4,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/sedXGgJ2yv07hAn8WFiBs3xHQN6.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/qzRZZ8tVGZj0PQMUBSyWvZeKDHR.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ouzhM5RhW8q9aYbYTpqFNU7y0US.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1687,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4XcKyjNnvzTazbNpdu50B95n0pM.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 3000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/b2Xq3qJBPrtAnx2EGu3icDkOGSs.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ukS4iTZ163T1xta8lInsqSZ4SWw.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/usEcgl3b4dILbXAzzSA0PtQdFab.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2048
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/Uva7BJeDM5X5XYJyao0wNsYIuN.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 2048
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iMXvZHv4snrDWAQKkonRU7qixvM.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/gK5aqv7dlanbjxpYZCiujzbiw6t.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/l7ITTiVlqH9f73XitSHQVZ4EGBH.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1vxUPtqzrWc4HN99IM4DBdIDJ70.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/8ERj7cinypeKFGXjUsEmYMlO00H.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1152,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/rSOYFJaFgHrodWKDABzNZb2TaLc.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2048
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/wiRgoVaSDZn2w6yf6mMQreUfh57.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/axo1y4kyexK7E3CUoe3B4S94Ahx.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/rbKVZBCjPhvnL89qV0xqPfcWoEd.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/9s9L76oOnut00ppRCYwdIEFb3cB.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/1uRm3omKNoiiK9aqKVXY4Dvu5oF.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/CI1nmUsOXi13IuwCCZJUYJYVat.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1034,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/j1oMNJr45NtGtQfdrHfmlkoKG2T.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1838
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 2160,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ezEY6KJOaMQ2OYv8C3mkpLiXh3J.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 3840
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 1.219,
+        "height": 1296,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/7wD947mwPtkyoQ8jFZy1Y88ALid.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1580
+      },
+      {
+        "aspect_ratio": 1.219,
+        "height": 1296,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/h8Yjnpv6pTSa0Ael2LDSW0Cpow8.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1580
+      },
+      {
+        "aspect_ratio": 2.201,
+        "height": 293,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/f0s5pgiadLIR63WLPeM46WW4uEH.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 645
+      },
+      {
+        "aspect_ratio": 2.242,
+        "height": 537,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/aj1BFiwllnESeo4f0uIPycwwc50.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1204
+      },
+      {
+        "aspect_ratio": 2.247,
+        "height": 1144,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/86jfjlw012hoqLTsUjjVJPMtZqb.png",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2571
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/130H1gap9lFfiTF9iDrqNIkFvC9.jpg",
+        "vote_average": 7.466,
+        "vote_count": 15,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1350,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/nnbd9z3SrXB82eEMCzNf0lVf4Z6.jpg",
+        "vote_average": 5.25,
+        "vote_count": 8,
+        "width": 900
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/cz5m4ypkrdd4NewPMsPQmFKzI5u.jpg",
+        "vote_average": 3.334,
+        "vote_count": 2,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/5WqadyMgkzZGgh4jxA8fndwAwsQ.jpg",
+        "vote_average": 2.066,
+        "vote_count": 5,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/1Wq9BJXw77p4IL7LAsihgWkqQJz.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/tJaQsVq6l75OTJIhVqoHgEX7SD9.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pGiZ5xCZu1t1zDHPesPcmoBBJha.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/j8cnu68k6YioWX4qDccw0zphm13.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/8iutNrR0MGXPZP09V6hqieP0Ff0.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/vFHJoBtTR8hcSPShfWsNoEOxkub.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.675,
+        "height": 1805,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/26goNRLcZbPVKpcZ6FFiQA2IuLW.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1218
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/uPWRGXtlKy4hnpeZBbWKHWX4j79.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/Wy0YyX1vN3KrE4E4djbr5vElBC.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.701,
+        "height": 1426,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/6sAUKiBgvH6Qv5vP9RrZMXps5MX.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/oJbMv30VGOYlCoJXtAVLzzjQpOJ.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/nJVhxy1Fu6CUjT25Q3ilxgPH2is.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/doUeH9qUXREnCrLtblRIptg8TOO.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 3000,
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "file_path": "/pKNbFMuSBi3v1H488wwv3bURsJy.jpg",
+        "vote_average": 0.0,
+        "vote_count": 0,
+        "width": 2000
+      }
+    ]
+  }
+}

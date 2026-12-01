@@ -1,8 +1,8 @@
 """
-Build the "Top 10 Movies on Netflix in 2023" row for the story's opening.
+Build the "Top 10 Movies in the US" row for the story's opening.
 
-    output/final_project_data.csv --rank films by country-weeks at #1-->
-        top 10 films + countries reached + trailer views
+    output/final_project_data.csv --rank films by US rank points-->
+        top 10 films + weeks in the US Top 10 + countries reached + trailer views
         + TMDB poster (portrait) and textless backdrop (landscape)
     --> output/top10_films.csv and static/top10/{tmdb_id}-{poster,backdrop}.jpg
 
@@ -37,9 +37,10 @@ IMAGE_DIR = REPO_ROOT / "static" / "top10"
 TMDB_IMG = "https://image.tmdb.org/t/p"
 POSTER_SIZE, BACKDROP_SIZE = "w500", "w1280"
 TOP_N = 10
+COUNTRY = "US"  # whose weekly Top 10 is ranked
 
 COLUMNS = [
-    "rank", "tmdb_id", "title", "weeks_at_1", "n_countries",
+    "rank", "tmdb_id", "title", "points", "weeks_in_top10", "weeks_at_1", "n_countries",
     "most_viewed_views", "most_viewed_video_id", "trailer_status",
     "poster", "backdrop",
 ]
@@ -48,18 +49,29 @@ log = logging.getLogger("build_top10")
 
 
 def rank_films(rows):
-    """Top films by country-weeks at #1; ties broken by countries reached, then title."""
-    at_one, countries, info = Counter(), defaultdict(set), {}
+    """Top films in COUNTRY's weekly Top 10 by rank points.
+
+    Each week a film earns 11 - rank points (10 at #1 down to 1 at #10), summed over
+    the year. Ties are broken by weeks in the Top 10, then title. n_countries counts
+    every country whose Top 10 the film reached, worldwide.
+    """
+    points, weeks, at_one, countries, info = Counter(), Counter(), Counter(), defaultdict(set), {}
     for row in rows:
         tid = row["tmdb_id"].strip()
         if not tid:
             continue
         countries[tid].add(row["country_iso2"])
+        if row["country_iso2"] != COUNTRY:
+            continue
         info.setdefault(tid, row)
-        if row["weekly_rank"].strip() == "1":
+        rank = int(row["weekly_rank"])
+        points[tid] += 11 - rank
+        weeks[tid] += 1
+        if rank == 1:
             at_one[tid] += 1
-    ranked = sorted(at_one, key=lambda t: (-at_one[t], -len(countries[t]), info[t]["show_title"]))
-    return [(t, at_one[t], len(countries[t]), info[t]) for t in ranked[:TOP_N]]
+    ranked = sorted(points, key=lambda t: (-points[t], -weeks[t], info[t]["show_title"]))
+    return [{"tmdb_id": t, "points": points[t], "weeks_in_top10": weeks[t], "weeks_at_1": at_one[t],
+             "n_countries": len(countries[t]), "row": info[t]} for t in ranked[:TOP_N]]
 
 
 def fetch_details(tmdb_id, auth_params, auth_headers):
@@ -119,7 +131,8 @@ def main():
 
     auth_params, auth_headers = tmdb_auth(tmdb_key)
     out = []
-    for rank, (tid, weeks_at_1, n_countries, row) in enumerate(top, 1):
+    for rank, film in enumerate(top, 1):
+        tid, row = film["tmdb_id"], film["row"]
         try:
             details = fetch_details(tid, auth_params, auth_headers)
         except APIError as e:
@@ -131,14 +144,16 @@ def main():
         has_backdrop = download(pick_backdrop(details), BACKDROP_SIZE, backdrop_file)
         out.append({
             "rank": rank, "tmdb_id": tid, "title": row["show_title"],
-            "weeks_at_1": weeks_at_1, "n_countries": n_countries,
+            "points": film["points"], "weeks_in_top10": film["weeks_in_top10"],
+            "weeks_at_1": film["weeks_at_1"], "n_countries": film["n_countries"],
             "most_viewed_views": row["most_viewed_views"] or None,
             "most_viewed_video_id": row["most_viewed_video_id"] or None,
             "trailer_status": row["trailer_status"],
             "poster": f"/top10/{poster_file.name}" if has_poster else None,
             "backdrop": f"/top10/{backdrop_file.name}" if has_backdrop else None,
         })
-        log.info("%2d. %s (%d weeks at #1)", rank, row["show_title"], weeks_at_1)
+        log.info("%2d. %s (%d points, %d weeks in the %s Top 10)",
+                 rank, row["show_title"], film["points"], film["weeks_in_top10"], COUNTRY)
 
     tmp = OUTPUT_CSV.with_name(OUTPUT_CSV.name + ".tmp")
     with tmp.open("w", newline="", encoding="utf-8") as f:

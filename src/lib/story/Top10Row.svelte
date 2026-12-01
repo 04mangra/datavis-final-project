@@ -4,7 +4,7 @@
 	// and a link to the film's most-viewed YouTube trailer.
 	import { formatViews } from './colors.js';
 
-	/** @type {{ films: { rank: number, tmdb_id: string, title: string, weeks_at_1: number, n_countries: number, views: number | null, video_id: string, poster: string, backdrop: string }[] }} */
+	/** @type {{ films: { rank: number, tmdb_id: string, title: string, n_countries: number, views: number | null, video_id: string, poster: string, backdrop: string }[] }} */
 	let { films } = $props();
 
 	/** @type {HTMLDivElement | undefined} */
@@ -38,8 +38,7 @@
 						<h3>{f.title}</h3>
 						<ul class="chips">
 							<li>{f.views == null ? 'No trailer found' : formatViews(f.views).replace('views', 'trailer views')}</li>
-							<li>Top 10 in {f.n_countries} countries</li>
-							<li>#1 for {f.weeks_at_1} country-weeks</li>
+							<li>Top 10 in {f.n_countries === 1 ? 'only the US' : `${f.n_countries} countries`}</li>
 						</ul>
 						{#if f.video_id}
 							<a
@@ -108,6 +107,8 @@
 		letter-spacing: -0.04em;
 		color: transparent;
 		-webkit-text-stroke: 3px #f5f5f1;
+		/* keeps the outline readable over bright images */
+		filter: drop-shadow(0 0 6px rgb(0 0 0 / 0.75));
 		pointer-events: none;
 	}
 	.frame {
