@@ -16,7 +16,7 @@ By **Julia Zaki & Pooja Mangra**, data visualization final project.
 
 ## The story
 
-The full storyboard, with the idea behind each step, is in [`storyboard.md`](storyboard.md).
+The full storyboard, with the idea behind each step, is in [`STORYBOARD.md`](STORYBOARD.md).
 
 The page scrolls like a Pudding story: text boxes pass over a sticky graphic, with one
 change per step. There are two charts; every other scene is an illustration.
@@ -57,7 +57,7 @@ npm run preview    # serve the build locally
 
 | Path | What it holds |
 |---|---|
-| [`storyboard.md`](storyboard.md) | Our storyboard: research question, audience, message, and each step of the story with how the visualization shows it |
+| [`STORYBOARD.md`](STORYBOARD.md) | Our storyboard: research question, audience, message, and each step of the story with how the visualization shows it |
 | [`CLAUDE.md`](CLAUDE.md) | Project rules for our AI coding assistant (Claude Code), which it reads at the start of every session: stack, story rules, data constraints, git workflow, definition of done |
 | `src/routes/+page.svelte` | The whole story (the site has one page) |
 | `src/lib/story/` | One component per scene: `MarqueeMap`, `Icebergs`, `Theater`, `Posters`, `Phone`, `Top10Row`, plus `Scrolly` and `colors.js` |
