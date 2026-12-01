@@ -103,8 +103,16 @@
 	<p class="dek">The Netflix hits your feed never showed you</p>
 	<div class="hero-text">
 		<p>
-			If you're anything like me, your social media feed is full of movie recommendations. From viral trailers to critics'
-			top 10 movie picks for the holidays, I'm always keeping a mental list of what to watch next.
+			We've all been there. You cozy up by the TV, ready to spend your night off immersed in an exciting new movie. But when
+			you open up Netflix, there's a never-ending wall of movie posters fighting for your attention.
+		</p>
+		<p>
+			If you're anything like me, a quick scroll through social media usually settles it. Between critics' recommendations and
+			trending trailers, I tend to pick whatever I've heard the most buzz about.
+		</p>
+		<p>
+			But does buzz match what people actually watch? Netflix publishes a Top 10 for every country, so I added them up. Here
+			are the films that spent the most weeks at #1 across 93 countries in 2023:
 		</p>
 	</div>
 </header>
@@ -113,12 +121,14 @@
 <section class="top10" aria-labelledby="top10-title">
 	<div class="top10-head">
 		<h2 id="top10-title">Top 10 Movies on Netflix in 2023</h2>
-		<p>Ranked by how many weeks each film was #1, added up across 93 countries' weekly Top 10s.</p>
 		<p class="top10-note">This is what the world watched together. But every country also had hits of its own that never made a list like this one, and never showed up in your feed.</p>
 	</div>
 	{#if top10.length}
 		<Top10Row films={top10} />
 	{/if}
+	<div class="hero-text top10-after">
+		<p class="feed-question">How many of these did your feed ever show you?</p>
+	</div>
 </section>
 
 <main>
@@ -275,8 +285,10 @@
 		font-size: 1.1rem;
 		overflow-x: clip;
 	}
+	/* Pale tint of Netflix red #e50914, with dark text so selections read on black and cream. */
 	.story :global(::selection) {
-		background: #ffd23f;
+		background: #f7c1c3;
+		color: #221f1f;
 	}
 	main {
 		max-width: 80rem;
@@ -291,14 +303,13 @@
 	}
 	/* Opening section: Netflix palette on black. The rest of the page is still cream. */
 	.hero {
-		min-height: 100vh;
 		background: #000;
 		color: #f5f5f1;
 		display: flex;
 		flex-direction: column;
 		align-items: center;
 		justify-content: center;
-		padding: 5rem 1.5rem 3rem;
+		padding: 9rem 1.5rem 0;
 		text-align: center;
 	}
 	.hero-text {
@@ -333,8 +344,14 @@
 	.top10 {
 		background: #000;
 		color: #f5f5f1;
-		padding: 6rem 0 12rem;
+		padding: 3rem 0 12rem;
 		font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+	}
+	/* The closing question sits under the row, in the same column as the opening text. */
+	.top10-after {
+		margin: 5rem auto 0;
+		padding: 0 1.5rem;
+		box-sizing: content-box;
 	}
 	.top10-head {
 		padding: 0 3.5rem 1.5rem;
@@ -346,10 +363,9 @@
 		font-weight: 700;
 		line-height: 1.1;
 	}
-	.top10-head p {
-		margin: 0;
-		color: #b3b3ae;
-		font-size: 0.95rem;
+	.feed-question {
+		font-size: 1.35rem;
+		font-weight: 700;
 	}
 	.section-title {
 		max-width: 56rem;
@@ -447,6 +463,10 @@
 		box-shadow: 6px 6px 0 rgb(29 26 23 / 0.12);
 	}
 	.top10-note {
+		max-width: 48rem;
+		margin: 0;
+		color: #b3b3ae;
+		font-size: 0.95rem;
 		font-style: italic;
 	}
 	/* Closing watchlist: ticket stubs, so the takeaway becomes something to do. */
