@@ -1,5 +1,6 @@
 <script>
 	import { onMount } from 'svelte';
+	import { asset } from '$app/paths';
 	import * as d3 from 'd3';
 	import Scrolly from '#lib/story/Scrolly.svelte';
 	import MarqueeMap from '#lib/story/MarqueeMap.svelte';
@@ -16,9 +17,9 @@
 
 	// The comparison page after the map: these countries' biggest local hits, from the data.
 	const COMPARE = [
-		{ iso: 'IN', poster: '/posters/611359.jpg' },
-		{ iso: 'VN', poster: '/posters/1057914.jpg' },
-		{ iso: 'US', poster: '/top10/438695-poster.jpg' }
+		{ iso: 'IN', poster: asset('/posters/611359.jpg') },
+		{ iso: 'VN', poster: asset('/posters/1057914.jpg') },
+		{ iso: 'US', poster: asset('/top10/438695-poster.jpg') }
 	];
 	const compare = $derived(
 		COMPARE.map(({ iso, poster }) => {
@@ -74,9 +75,9 @@
 
 	onMount(async () => {
 		const [c, f, t] = await Promise.all([
-			d3.csv('/data/story_countries.csv'),
-			d3.csv('/data/story_films.csv'),
-			d3.csv('/data/top10_films.csv')
+			d3.csv(asset('/data/story_countries.csv')),
+			d3.csv(asset('/data/story_films.csv')),
+			d3.csv(asset('/data/top10_films.csv'))
 		]);
 		top10 = t.map((d) => ({
 			...d,
@@ -84,7 +85,10 @@
 			weeks_at_1: +d.weeks_at_1,
 			n_countries: +d.n_countries,
 			views: n(d.most_viewed_views),
-			video_id: d.most_viewed_video_id
+			video_id: d.most_viewed_video_id,
+			// image paths in the CSV are site-root paths; prefix the base path for GitHub Pages
+			poster: d.poster && asset(d.poster),
+			backdrop: d.backdrop && asset(d.backdrop)
 		}));
 		countries = c.map((d) => ({
 			...d,

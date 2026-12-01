@@ -3,6 +3,7 @@
 	//   variant 'trending' -> the most-viewed trailers (what the internet recommends)
 	//   variant 'hidden'   -> one-country hits with many Top 10 weeks and few views
 	// Numbers come from static/data/story_films.csv.
+	import { asset } from '$app/paths';
 	import { formatViews } from './colors.js';
 
 	let { variant = 'trending' } = $props();
@@ -47,7 +48,7 @@
 					<li>
 						<!-- Real trailer thumbnail (static/thumbs, from pipeline/fetch_posters.py); the
 						     gradient underneath shows if the file is missing or there is no trailer. -->
-						<div class="thumb" class:none={!it.vid} style="--tone:{it.tone};{it.vid ? `--img:url(/thumbs/${it.vid}.jpg)` : ''}">
+						<div class="thumb" class:none={!it.vid} style="--tone:{it.tone};{it.vid ? `background-image:url(${asset(`/thumbs/${it.vid}.jpg`)}), linear-gradient(135deg, ${it.tone}, #221f1f 150%)` : ''}">
 							{#if it.vid}
 								<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" /></svg>
 							{:else}
@@ -197,9 +198,12 @@
 		border-radius: 6px;
 		display: grid;
 		place-items: center;
-		background:
-			var(--img, none) center / cover no-repeat,
-			linear-gradient(135deg, var(--tone), #221f1f 150%);
+		/* the thumbnail image is set inline (so its URL resolves from the page, not this
+		   stylesheet); the gradient shows if the file is missing */
+		background: linear-gradient(135deg, var(--tone), #221f1f 150%);
+		background-size: cover;
+		background-position: center;
+		background-repeat: no-repeat;
 		color: #fff;
 		overflow: hidden;
 	}

@@ -1,4 +1,5 @@
 <script>
+	import { asset } from '$app/paths';
 	// Illustration: four country posters on a theater lobby wall. Spotlight strength and
 	// poster brightness = the median trailer views of that country's Top 10 films; the
 	// billing block carries the stats. Numbers from static/data/story_countries.csv.
@@ -30,7 +31,7 @@
 						<div class="poster" class:photo={ready && !missing[p.tmdb]}>
 							{#if ready && !missing[p.tmdb]}
 								<img
-									src="/posters/{p.tmdb}.jpg"
+									src={asset(`/posters/${p.tmdb}.jpg`)}
 									alt="Poster for {p.film}"
 									onerror={() => (missing = { ...missing, [p.tmdb]: true })}
 								/>
