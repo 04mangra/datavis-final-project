@@ -58,7 +58,7 @@ npm run preview    # serve the build locally
 | Path | What it holds |
 |---|---|
 | [`storyboard.md`](storyboard.md) | Our storyboard: research question, audience, message, and each step of the story with how the visualization shows it |
-| `CLAUDE.md` | Project rules for our AI coding assistant (Claude Code): stack, story rules, data constraints, git workflow, definition of done. Kept local (gitignored), not in this repo |
+| [`CLAUDE.md`](CLAUDE.md) | Project rules for our AI coding assistant (Claude Code), which it reads at the start of every session: stack, story rules, data constraints, git workflow, definition of done |
 | `src/routes/+page.svelte` | The whole story (the site has one page) |
 | `src/lib/story/` | One component per scene: `MarqueeMap`, `Icebergs`, `Theater`, `Posters`, `Phone`, `Top10Row`, plus `Scrolly` and `colors.js` |
 | `static/data/` | The CSV files the page loads (see below) |

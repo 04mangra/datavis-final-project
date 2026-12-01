@@ -29,5 +29,3 @@ vite.config.ts.timestamp-*
 pipeline/.venv/
 __pycache__/
 
-# claude
-CLAUDE.md
